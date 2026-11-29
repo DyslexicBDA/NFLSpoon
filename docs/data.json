@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:41:43.376088+00:00",
+  "generated_at": "2026-11-29T01:05:08.505407+00:00",
   "current_week": 12,
   "season": "2026",
   "leagues": [
@@ -530,8 +530,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -554,7 +554,7 @@
                 "ppg": 6.81,
                 "recent_ppg": 2.23
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -1186,8 +1186,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -1210,7 +1210,7 @@
                 "ppg": 2.93,
                 "recent_ppg": 2.93
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -1804,8 +1804,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -1828,7 +1828,7 @@
                 "ppg": 15.53,
                 "recent_ppg": 7.83
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -1883,32 +1883,31 @@
             },
             {
               "slot": "RB",
-              "player_id": "12512",
-              "name": "Quinshon Judkins",
+              "player_id": "5892",
+              "name": "David Montgomery",
               "position": "RB",
-              "team": "CLE",
-              "bye_week": 11,
+              "team": "HOU",
+              "bye_week": 8,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 45,
+              "search_rank": 42,
               "weekly_points": {
-                "1": 7.0,
-                "2": 9.8,
-                "3": 9.9,
-                "4": 21.6,
-                "5": 8.0,
+                "1": 28.9,
+                "2": 4.4,
+                "3": 6.8,
+                "4": 4.3,
+                "5": 1.1,
                 "6": 0.0,
-                "7": 23.4,
-                "8": 6.9,
-                "9": 5.5,
-                "10": 16.1,
-                "11": 0.0,
+                "7": 0.0,
+                "8": 0.0,
+                "9": 0.0,
+                "11": 15.4,
                 "12": 0.0
               },
-              "season_points": 108.2,
-              "games_played": 12,
-              "ppg": 9.02,
-              "recent_ppg": 5.37,
+              "season_points": 60.9,
+              "games_played": 11,
+              "ppg": 5.54,
+              "recent_ppg": 5.13,
               "status": "OK"
             },
             {
@@ -2039,8 +2038,8 @@
               "position": "WR",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Foot",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 38,
               "weekly_points": {
                 "1": 10.5,
@@ -2060,58 +2059,36 @@
               "games_played": 12,
               "ppg": 12.51,
               "recent_ppg": 8.53,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "CHI",
-                "name": "Chicago Bears",
-                "position": "DEF",
-                "team": "CHI",
-                "bye_week": 10,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 999999,
-                "weekly_points": {
-                  "4": 7.0,
-                  "5": 2.0,
-                  "6": 15.0,
-                  "7": 5.0,
-                  "9": 16.0,
-                  "11": 18.0,
-                  "12": 3.0
-                },
-                "season_points": 66.0,
-                "games_played": 7,
-                "ppg": 9.43,
-                "recent_ppg": 12.33
-              }
+              "status": "OK"
             },
             {
               "slot": "FLEX",
-              "player_id": "5892",
-              "name": "David Montgomery",
+              "player_id": "12512",
+              "name": "Quinshon Judkins",
               "position": "RB",
-              "team": "HOU",
-              "bye_week": 8,
+              "team": "CLE",
+              "bye_week": 11,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 42,
+              "search_rank": 45,
               "weekly_points": {
-                "1": 28.9,
-                "2": 4.4,
-                "3": 6.8,
-                "4": 4.3,
-                "5": 1.1,
+                "1": 7.0,
+                "2": 9.8,
+                "3": 9.9,
+                "4": 21.6,
+                "5": 8.0,
                 "6": 0.0,
-                "7": 0.0,
-                "8": 0.0,
-                "9": 0.0,
-                "11": 15.4,
+                "7": 23.4,
+                "8": 6.9,
+                "9": 5.5,
+                "10": 16.1,
+                "11": 0.0,
                 "12": 0.0
               },
-              "season_points": 60.9,
-              "games_played": 11,
-              "ppg": 5.54,
-              "recent_ppg": 5.13,
+              "season_points": 108.2,
+              "games_played": 12,
+              "ppg": 9.02,
+              "recent_ppg": 5.37,
               "status": "OK"
             },
             {
@@ -2335,7 +2312,7 @@
               "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
             {
               "slot": "TE",
@@ -2343,13 +2320,6 @@
               "status": "OUT",
               "detail": "Knee",
               "suggested_swap": null
-            },
-            {
-              "slot": "FLEX",
-              "player_name": "Tetairoa McMillan",
-              "status": "QUESTIONABLE",
-              "detail": "Foot",
-              "suggested_swap": "Chicago Bears"
             }
           ],
           "waiver_suggestions": [
@@ -2487,8 +2457,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -2511,7 +2481,7 @@
                 "ppg": 7.89,
                 "recent_ppg": 3.8
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -3082,8 +3052,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -3106,7 +3076,7 @@
                 "ppg": 7.48,
                 "recent_ppg": 1.87
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -3724,8 +3694,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -3748,7 +3718,7 @@
                 "ppg": 8.06,
                 "recent_ppg": 2.1
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -4320,8 +4290,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -4344,7 +4314,7 @@
                 "ppg": 3.7,
                 "recent_ppg": 3.7
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -4893,8 +4863,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -4917,7 +4887,7 @@
                 "ppg": 12.48,
                 "recent_ppg": 1.27
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -6037,8 +6007,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -6061,7 +6031,7 @@
                 "ppg": 6.05,
                 "recent_ppg": 4.5
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -6492,7 +6462,7 @@
               "position": "WR",
               "team": "NE",
               "bye_week": 11,
-              "injury_status": "Out",
+              "injury_status": "IR",
               "injury_body_part": "Hamstring",
               "search_rank": 17,
               "weekly_points": {
@@ -6623,8 +6593,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -6647,7 +6617,7 @@
                 "ppg": 12.48,
                 "recent_ppg": 1.27
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -6926,8 +6896,8 @@
               "position": "WR",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Foot",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 38,
               "weekly_points": {
                 "1": 10.5,
@@ -6947,26 +6917,7 @@
               "games_played": 12,
               "ppg": 12.51,
               "recent_ppg": 8.53,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "8134",
-                "name": "Khalil Shakir",
-                "position": "WR",
-                "team": "BUF",
-                "bye_week": 7,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 120,
-                "weekly_points": {
-                  "5": 11.0,
-                  "10": 7.5,
-                  "12": 6.3
-                },
-                "season_points": 24.8,
-                "games_played": 3,
-                "ppg": 8.27,
-                "recent_ppg": 8.27
-              }
+              "status": "OK"
             },
             {
               "slot": "K",
@@ -7109,20 +7060,13 @@
               "status": "OUT"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
             {
               "slot": "WR",
               "player_name": "Christian Watson",
               "status": "OUT",
               "detail": "Concussion",
-              "suggested_swap": "Khalil Shakir"
-            },
-            {
-              "slot": "FLEX",
-              "player_name": "Tetairoa McMillan",
-              "status": "QUESTIONABLE",
-              "detail": "Foot",
               "suggested_swap": "Khalil Shakir"
             }
           ],
@@ -7223,8 +7167,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -7247,7 +7191,7 @@
                 "ppg": 4.94,
                 "recent_ppg": 4.5
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -7809,8 +7753,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -7833,7 +7777,7 @@
                 "ppg": 7.48,
                 "recent_ppg": 1.87
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -8444,8 +8388,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -8468,7 +8412,7 @@
                 "ppg": 5.76,
                 "recent_ppg": 7.2
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -8998,8 +8942,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -9022,7 +8966,7 @@
                 "ppg": 7.89,
                 "recent_ppg": 3.8
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -9628,8 +9572,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -9652,7 +9596,7 @@
                 "ppg": 8.06,
                 "recent_ppg": 2.1
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -10226,8 +10170,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -10250,7 +10194,7 @@
                 "ppg": 5.42,
                 "recent_ppg": 1.4
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -10828,8 +10772,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -10852,7 +10796,7 @@
                 "ppg": 6.92,
                 "recent_ppg": 3.83
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -10967,31 +10911,7 @@
               "ppg": 6.08,
               "recent_ppg": 4.73,
               "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "9753",
-                "name": "Zach Charbonnet",
-                "position": "RB",
-                "team": "SEA",
-                "bye_week": 11,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 101,
-                "weekly_points": {
-                  "4": 0.0,
-                  "5": 0.0,
-                  "6": 0.0,
-                  "7": 0.0,
-                  "8": 5.9,
-                  "9": 9.6,
-                  "10": 9.4,
-                  "11": 0.0,
-                  "12": 0.0
-                },
-                "season_points": 24.9,
-                "games_played": 9,
-                "ppg": 2.77,
-                "recent_ppg": 3.13
-              }
+              "suggested_swap": null
             },
             {
               "slot": "RB",
@@ -11142,61 +11062,30 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "12490",
-              "name": "Bhayshul Tuten",
+              "player_id": "9753",
+              "name": "Zach Charbonnet",
               "position": "RB",
-              "team": "JAX",
-              "bye_week": 7,
-              "injury_status": "Out",
-              "injury_body_part": "Ankle",
-              "search_rank": 44,
+              "team": "SEA",
+              "bye_week": 11,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 101,
               "weekly_points": {
-                "1": 9.8,
-                "2": 14.2,
-                "3": 17.0,
-                "4": 11.1,
-                "5": 11.6,
-                "6": 24.7,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0,
                 "7": 0.0,
-                "8": 29.9,
-                "9": 8.9,
-                "10": 20.3,
-                "11": 8.3,
+                "8": 5.9,
+                "9": 9.6,
+                "10": 9.4,
+                "11": 0.0,
                 "12": 0.0
               },
-              "season_points": 155.8,
-              "games_played": 12,
-              "ppg": 12.98,
-              "recent_ppg": 9.53,
-              "status": "OUT",
-              "suggested_swap": {
-                "player_id": "1466",
-                "name": "Travis Kelce",
-                "position": "TE",
-                "team": "KC",
-                "bye_week": 5,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 89,
-                "weekly_points": {
-                  "1": 10.1,
-                  "2": 25.1,
-                  "3": 13.9,
-                  "4": 3.5,
-                  "5": 0.0,
-                  "6": 9.3,
-                  "7": 8.4,
-                  "8": 11.7,
-                  "9": 17.3,
-                  "10": 5.0,
-                  "11": 25.4,
-                  "12": 11.1
-                },
-                "season_points": 140.8,
-                "games_played": 12,
-                "ppg": 11.73,
-                "recent_ppg": 13.83
-              }
+              "season_points": 24.9,
+              "games_played": 9,
+              "ppg": 2.77,
+              "recent_ppg": 3.13,
+              "status": "OK"
             },
             {
               "slot": "K",
@@ -11243,6 +11132,35 @@
             }
           ],
           "bench": [
+            {
+              "player_id": "12490",
+              "name": "Bhayshul Tuten",
+              "position": "RB",
+              "team": "JAX",
+              "bye_week": 7,
+              "injury_status": "Out",
+              "injury_body_part": "Ankle",
+              "search_rank": 44,
+              "weekly_points": {
+                "1": 9.8,
+                "2": 14.2,
+                "3": 17.0,
+                "4": 11.1,
+                "5": 11.6,
+                "6": 24.7,
+                "7": 0.0,
+                "8": 29.9,
+                "9": 8.9,
+                "10": 20.3,
+                "11": 8.3,
+                "12": 0.0
+              },
+              "season_points": 155.8,
+              "games_played": 12,
+              "ppg": 12.98,
+              "recent_ppg": 9.53,
+              "status": "OUT"
+            },
             {
               "player_id": "1466",
               "name": "Travis Kelce",
@@ -11326,49 +11244,16 @@
               "ppg": 11.57,
               "recent_ppg": 9.81,
               "status": "OK"
-            },
-            {
-              "player_id": "9753",
-              "name": "Zach Charbonnet",
-              "position": "RB",
-              "team": "SEA",
-              "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 101,
-              "weekly_points": {
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0,
-                "7": 0.0,
-                "8": 5.9,
-                "9": 9.6,
-                "10": 9.4,
-                "11": 0.0,
-                "12": 0.0
-              },
-              "season_points": 24.9,
-              "games_played": 9,
-              "ppg": 2.77,
-              "recent_ppg": 3.13,
-              "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
             {
               "slot": "RB",
               "player_name": "Saquon Barkley",
               "status": "QUESTIONABLE",
               "detail": "Neck",
-              "suggested_swap": "Zach Charbonnet"
-            },
-            {
-              "slot": "FLEX",
-              "player_name": "Bhayshul Tuten",
-              "status": "OUT",
-              "detail": "Ankle",
-              "suggested_swap": "Travis Kelce"
+              "suggested_swap": null
             }
           ],
           "waiver_suggestions": [
@@ -11468,8 +11353,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -11492,7 +11377,7 @@
                 "ppg": 15.53,
                 "recent_ppg": 7.83
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
@@ -12067,8 +11952,8 @@
               "position": "TE",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 355,
               "weekly_points": {
                 "1": 4.8,
@@ -12091,7 +11976,7 @@
                 "ppg": 5.3,
                 "recent_ppg": 5.3
               },
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "7567",
