@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:40:24.515524+00:00",
+  "generated_at": "2026-12-03T17:56:16.330961+00:00",
   "current_week": 13,
   "season": "2026",
   "leagues": [
@@ -773,34 +773,7 @@
               "ppg": 4.27,
               "recent_ppg": 4.27,
               "status": "BYE",
-              "suggested_swap": {
-                "player_id": "12506",
-                "name": "Harold Fannin Jr.",
-                "position": "TE",
-                "team": "CLE",
-                "bye_week": 11,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 63,
-                "weekly_points": {
-                  "1": 4.1,
-                  "2": 10.4,
-                  "3": 24.1,
-                  "4": 11.7,
-                  "5": 1.4,
-                  "6": 1.9,
-                  "7": 13.1,
-                  "8": 23.4,
-                  "9": 12.2,
-                  "10": 16.1,
-                  "11": 0.0,
-                  "12": 10.9
-                },
-                "season_points": 129.3,
-                "games_played": 12,
-                "ppg": 10.78,
-                "recent_ppg": 9.0
-              }
+              "suggested_swap": null
             },
             {
               "slot": "FLEX",
@@ -922,8 +895,8 @@
               "position": "TE",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Concussion",
               "search_rank": 63,
               "weekly_points": {
                 "1": 4.1,
@@ -943,7 +916,7 @@
               "games_played": 12,
               "ppg": 10.78,
               "recent_ppg": 9.0,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "12529",
@@ -1099,7 +1072,7 @@
               "player_name": "Mark Andrews",
               "status": "BYE",
               "detail": "Bye week",
-              "suggested_swap": "Harold Fannin Jr."
+              "suggested_swap": null
             }
           ],
           "waiver_suggestions": [
@@ -1463,8 +1436,8 @@
               "position": "WR",
               "team": "SF",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Achilles",
               "search_rank": 60,
               "weekly_points": {
                 "1": 16.9,
@@ -1484,36 +1457,6 @@
               "games_played": 12,
               "ppg": 9.82,
               "recent_ppg": 9.6,
-              "status": "OK"
-            },
-            {
-              "slot": "FLEX",
-              "player_id": "8150",
-              "name": "Kyren Williams",
-              "position": "RB",
-              "team": "LAR",
-              "bye_week": 11,
-              "injury_status": "Questionable",
-              "injury_body_part": "Toe",
-              "search_rank": 13,
-              "weekly_points": {
-                "1": 15.5,
-                "2": 15.7,
-                "3": 21.8,
-                "4": 36.7,
-                "5": 19.6,
-                "6": 9.7,
-                "7": 18.1,
-                "8": 12.9,
-                "9": 9.1,
-                "10": 5.2,
-                "11": 0.0,
-                "12": 16.5
-              },
-              "season_points": 180.8,
-              "games_played": 12,
-              "ppg": 15.07,
-              "recent_ppg": 7.23,
               "status": "QUESTIONABLE",
               "suggested_swap": {
                 "player_id": "4199",
@@ -1542,6 +1485,36 @@
                 "ppg": 10.06,
                 "recent_ppg": 12.6
               }
+            },
+            {
+              "slot": "FLEX",
+              "player_id": "8150",
+              "name": "Kyren Williams",
+              "position": "RB",
+              "team": "LAR",
+              "bye_week": 11,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 13,
+              "weekly_points": {
+                "1": 15.5,
+                "2": 15.7,
+                "3": 21.8,
+                "4": 36.7,
+                "5": 19.6,
+                "6": 9.7,
+                "7": 18.1,
+                "8": 12.9,
+                "9": 9.1,
+                "10": 5.2,
+                "11": 0.0,
+                "12": 16.5
+              },
+              "season_points": 180.8,
+              "games_played": 12,
+              "ppg": 15.07,
+              "recent_ppg": 7.23,
+              "status": "OK"
             },
             {
               "slot": "K",
@@ -1573,19 +1546,23 @@
             },
             {
               "slot": "DEF",
-              "player_id": "0",
-              "name": "0 D/ST",
+              "player_id": "BUF",
+              "name": "Buffalo Bills",
               "position": "DEF",
-              "team": "0",
-              "bye_week": null,
+              "team": "BUF",
+              "bye_week": 7,
               "injury_status": null,
               "injury_body_part": null,
               "search_rank": 999999,
-              "weekly_points": {},
-              "season_points": 0.0,
-              "games_played": 0,
-              "ppg": null,
-              "recent_ppg": null,
+              "weekly_points": {
+                "4": 5.0,
+                "10": 14.0,
+                "11": 10.0
+              },
+              "season_points": 29.0,
+              "games_played": 3,
+              "ppg": 9.67,
+              "recent_ppg": 9.67,
               "status": "OK"
             }
           ],
@@ -1700,35 +1677,15 @@
               "ppg": 8.75,
               "recent_ppg": 9.7,
               "status": "OK"
-            },
-            {
-              "player_id": "BUF",
-              "name": "Buffalo Bills",
-              "position": "DEF",
-              "team": "BUF",
-              "bye_week": 7,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 999999,
-              "weekly_points": {
-                "4": 5.0,
-                "10": 14.0,
-                "11": 10.0
-              },
-              "season_points": 29.0,
-              "games_played": 3,
-              "ppg": 9.67,
-              "recent_ppg": 9.67,
-              "status": "OK"
             }
           ],
           "alert_count": 1,
           "alerts": [
             {
               "slot": "FLEX",
-              "player_name": "Kyren Williams",
+              "player_name": "Mike Evans",
               "status": "QUESTIONABLE",
-              "detail": "Toe",
+              "detail": "Achilles",
               "suggested_swap": "Aaron Jones Sr."
             }
           ],
@@ -2228,8 +2185,8 @@
               "position": "RB",
               "team": "CAR",
               "bye_week": 5,
-              "injury_status": "IR",
-              "injury_body_part": "Abdomen",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 88,
               "weekly_points": {
                 "1": 7.2,
@@ -2249,36 +2206,7 @@
               "games_played": 12,
               "ppg": 0.78,
               "recent_ppg": 0.0,
-              "status": "OUT"
-            },
-            {
-              "player_id": "12517",
-              "name": "Colston Loveland",
-              "position": "TE",
-              "team": "CHI",
-              "bye_week": 10,
-              "injury_status": "Out",
-              "injury_body_part": "Knee",
-              "search_rank": 37,
-              "weekly_points": {
-                "1": 0.0,
-                "2": 1.3,
-                "3": 7.1,
-                "4": 11.7,
-                "5": 3.9,
-                "6": 18.5,
-                "7": 19.9,
-                "8": 11.5,
-                "9": 9.4,
-                "10": 0.0,
-                "11": 11.9,
-                "12": -0.5
-              },
-              "season_points": 94.7,
-              "games_played": 12,
-              "ppg": 7.89,
-              "recent_ppg": 3.8,
-              "status": "OUT"
+              "status": "OK"
             },
             {
               "player_id": "13287",
@@ -2315,8 +2243,8 @@
               "position": "RB",
               "team": "HOU",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Foot",
               "search_rank": 42,
               "weekly_points": {
                 "1": 28.9,
@@ -2335,7 +2263,7 @@
               "games_played": 11,
               "ppg": 6.16,
               "recent_ppg": 7.43,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "7523",
@@ -2644,54 +2572,26 @@
             },
             {
               "slot": "RB",
-              "player_id": "12527",
-              "name": "Ashton Jeanty",
+              "player_id": "8132",
+              "name": "Tyler Allgeier",
               "position": "RB",
-              "team": "LV",
-              "bye_week": 13,
+              "team": "ARI",
+              "bye_week": 14,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 12,
+              "search_rank": 89,
               "weekly_points": {
-                "1": 32.7,
-                "2": 10.3,
-                "3": 12.3,
-                "4": 18.6,
-                "5": 10.7,
-                "6": 15.8,
-                "7": 21.6,
-                "8": 10.3,
-                "9": 7.0,
-                "10": 10.4,
-                "11": 30.9,
-                "12": 13.8
+                "5": 3.6,
+                "6": 5.8,
+                "7": 7.9,
+                "9": 6.6,
+                "10": 1.4
               },
-              "season_points": 194.4,
-              "games_played": 12,
-              "ppg": 16.2,
-              "recent_ppg": 18.37,
-              "status": "BYE",
-              "suggested_swap": {
-                "player_id": "8132",
-                "name": "Tyler Allgeier",
-                "position": "RB",
-                "team": "ARI",
-                "bye_week": 14,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 89,
-                "weekly_points": {
-                  "5": 3.6,
-                  "6": 5.8,
-                  "7": 7.9,
-                  "9": 6.6,
-                  "10": 1.4
-                },
-                "season_points": 25.3,
-                "games_played": 5,
-                "ppg": 5.06,
-                "recent_ppg": 5.3
-              }
+              "season_points": 25.3,
+              "games_played": 5,
+              "ppg": 5.06,
+              "recent_ppg": 5.3,
+              "status": "OK"
             },
             {
               "slot": "WR",
@@ -2731,8 +2631,8 @@
               "position": "WR",
               "team": "NYG",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Heel",
               "search_rank": 27,
               "weekly_points": {
                 "1": 12.9,
@@ -2752,7 +2652,8 @@
               "games_played": 12,
               "ppg": 13.95,
               "recent_ppg": 12.53,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": null
             },
             {
               "slot": "TE",
@@ -2791,8 +2692,8 @@
               "position": "WR",
               "team": "TEN",
               "bye_week": 9,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Shoulder",
               "search_rank": 61,
               "weekly_points": {
                 "1": 7.8,
@@ -2809,7 +2710,8 @@
               "games_played": 9,
               "ppg": 9.03,
               "recent_ppg": 12.97,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": null
             },
             {
               "slot": "FLEX",
@@ -2843,59 +2745,47 @@
             },
             {
               "slot": "K",
-              "player_id": "6083",
-              "name": "Matt Gay",
+              "player_id": "11539",
+              "name": "Jake Bates",
               "position": "K",
-              "team": "LV",
-              "bye_week": 13,
+              "team": "DET",
+              "bye_week": 6,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 239,
+              "search_rank": 148,
               "weekly_points": {
-                "4": 16.0,
-                "5": 5.0,
-                "6": 12.0,
-                "7": 8.0,
-                "8": 10.0,
-                "9": 7.0,
-                "10": 8.0,
-                "11": 6.0,
-                "12": 13.0
+                "1": 7.0,
+                "2": 7.0,
+                "3": 7.0,
+                "5": 10.0,
+                "10": 5.0,
+                "11": 8.0
               },
-              "season_points": 85.0,
-              "games_played": 9,
-              "ppg": 9.44,
-              "recent_ppg": 9.0,
-              "status": "BYE",
-              "suggested_swap": null
+              "season_points": 44.0,
+              "games_played": 6,
+              "ppg": 7.33,
+              "recent_ppg": 7.67,
+              "status": "OK"
             },
             {
               "slot": "DEF",
-              "player_id": "JAX",
-              "name": "Jacksonville Jaguars",
+              "player_id": "GB",
+              "name": "Green Bay Packers",
               "position": "DEF",
-              "team": "JAX",
-              "bye_week": 7,
+              "team": "GB",
+              "bye_week": 11,
               "injury_status": null,
               "injury_body_part": null,
               "search_rank": 999999,
               "weekly_points": {
-                "1": 16.0,
-                "2": 3.0,
-                "3": 18.0,
                 "4": 9.0,
-                "5": 4.0,
-                "6": 1.0,
-                "7": 0.0,
-                "8": 22.0,
-                "10": 4.0,
-                "11": 4.0,
-                "12": 8.0
+                "5": 23.0,
+                "10": 4.0
               },
-              "season_points": 89.0,
-              "games_played": 11,
-              "ppg": 8.09,
-              "recent_ppg": 5.33,
+              "season_points": 36.0,
+              "games_played": 3,
+              "ppg": 12.0,
+              "recent_ppg": 12.0,
               "status": "OK"
             }
           ],
@@ -2927,6 +2817,35 @@
               "games_played": 12,
               "ppg": 8.5,
               "recent_ppg": 5.97,
+              "status": "BYE"
+            },
+            {
+              "player_id": "12527",
+              "name": "Ashton Jeanty",
+              "position": "RB",
+              "team": "LV",
+              "bye_week": 13,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 12,
+              "weekly_points": {
+                "1": 32.7,
+                "2": 10.3,
+                "3": 12.3,
+                "4": 18.6,
+                "5": 10.7,
+                "6": 15.8,
+                "7": 21.6,
+                "8": 10.3,
+                "9": 7.0,
+                "10": 10.4,
+                "11": 30.9,
+                "12": 13.8
+              },
+              "season_points": 194.4,
+              "games_played": 12,
+              "ppg": 16.2,
+              "recent_ppg": 18.37,
               "status": "BYE"
             },
             {
@@ -2983,39 +2902,10 @@
               "ppg": 3.65,
               "recent_ppg": 0.0,
               "status": "QUESTIONABLE"
-            },
-            {
-              "player_id": "8132",
-              "name": "Tyler Allgeier",
-              "position": "RB",
-              "team": "ARI",
-              "bye_week": 14,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 89,
-              "weekly_points": {
-                "5": 3.6,
-                "6": 5.8,
-                "7": 7.9,
-                "9": 6.6,
-                "10": 1.4
-              },
-              "season_points": 25.3,
-              "games_played": 5,
-              "ppg": 5.06,
-              "recent_ppg": 5.3,
-              "status": "OK"
             }
           ],
           "alert_count": 3,
           "alerts": [
-            {
-              "slot": "RB",
-              "player_name": "Ashton Jeanty",
-              "status": "BYE",
-              "detail": "Bye week",
-              "suggested_swap": "Tyler Allgeier"
-            },
             {
               "slot": "WR",
               "player_name": "Tee Higgins",
@@ -3024,10 +2914,17 @@
               "suggested_swap": null
             },
             {
-              "slot": "K",
-              "player_name": "Matt Gay",
-              "status": "BYE",
-              "detail": "Bye week",
+              "slot": "WR",
+              "player_name": "Malik Nabers",
+              "status": "QUESTIONABLE",
+              "detail": "Heel",
+              "suggested_swap": null
+            },
+            {
+              "slot": "FLEX",
+              "player_name": "Carnell Tate",
+              "status": "QUESTIONABLE",
+              "detail": "Shoulder",
               "suggested_swap": null
             }
           ],
@@ -3154,9 +3051,9 @@
               "ppg": 8.36,
               "recent_ppg": 13.0,
               "drop_candidate": {
-                "name": "Matt Gay",
-                "ppg": 9.44,
-                "recent_ppg": 9.0
+                "name": "Jake Bates",
+                "ppg": 7.33,
+                "recent_ppg": 7.67
               },
               "status": "OK"
             },
@@ -3222,8 +3119,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": "Questionable",
-              "injury_body_part": "Undisclosed",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 22,
               "weekly_points": {
                 "1": 38.26,
@@ -3243,8 +3140,7 @@
               "games_played": 12,
               "ppg": 14.0,
               "recent_ppg": 14.88,
-              "status": "QUESTIONABLE",
-              "suggested_swap": null
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -3644,15 +3540,8 @@
               "status": "BYE"
             }
           ],
-          "alert_count": 3,
+          "alert_count": 2,
           "alerts": [
-            {
-              "slot": "QB",
-              "player_name": "Caleb Williams",
-              "status": "QUESTIONABLE",
-              "detail": "Undisclosed",
-              "suggested_swap": null
-            },
             {
               "slot": "RB",
               "player_name": "Braelon Allen",
@@ -3944,8 +3833,8 @@
               "position": "WR",
               "team": "GB",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
               "search_rank": 118,
               "weekly_points": {
                 "1": 15.5,
@@ -3965,7 +3854,35 @@
               "games_played": 12,
               "ppg": 15.07,
               "recent_ppg": 5.63,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "4983",
+                "name": "DJ Moore",
+                "position": "WR",
+                "team": "BUF",
+                "bye_week": 7,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 49,
+                "weekly_points": {
+                  "1": 22.0,
+                  "2": -0.1,
+                  "3": 12.7,
+                  "4": 2.7,
+                  "5": 0.0,
+                  "6": 0.0,
+                  "7": 0.0,
+                  "8": 16.6,
+                  "9": 6.6,
+                  "10": 20.4,
+                  "11": 23.1,
+                  "12": 3.5
+                },
+                "season_points": 107.5,
+                "games_played": 12,
+                "ppg": 8.96,
+                "recent_ppg": 15.67
+              }
             },
             {
               "slot": "WR",
@@ -4263,8 +4180,16 @@
               "status": "OK"
             }
           ],
-          "alert_count": 0,
-          "alerts": [],
+          "alert_count": 1,
+          "alerts": [
+            {
+              "slot": "WR",
+              "player_name": "Matthew Golden",
+              "status": "QUESTIONABLE",
+              "detail": "Ankle",
+              "suggested_swap": "DJ Moore"
+            }
+          ],
           "waiver_suggestions": [
             {
               "player_id": "4943",
@@ -4566,24 +4491,7 @@
               "ppg": 10.42,
               "recent_ppg": 18.7,
               "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "11628",
-                "name": "Marvin Harrison Jr.",
-                "position": "WR",
-                "team": "HOU",
-                "bye_week": 8,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 73,
-                "weekly_points": {
-                  "6": 6.4,
-                  "7": 7.6
-                },
-                "season_points": 14.0,
-                "games_played": 2,
-                "ppg": 7.0,
-                "recent_ppg": 7.0
-              }
+              "suggested_swap": null
             },
             {
               "slot": "WR",
@@ -4791,8 +4699,8 @@
               "position": "WR",
               "team": "HOU",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Hamstring",
               "search_rank": 73,
               "weekly_points": {
                 "6": 6.4,
@@ -4802,7 +4710,7 @@
               "games_played": 2,
               "ppg": 7.0,
               "recent_ppg": 7.0,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "12522",
@@ -4856,7 +4764,7 @@
               "player_name": "DeVonta Smith",
               "status": "QUESTIONABLE",
               "detail": "Back",
-              "suggested_swap": "Marvin Harrison Jr."
+              "suggested_swap": null
             }
           ],
           "waiver_suggestions": [
@@ -5071,34 +4979,33 @@
             },
             {
               "slot": "RB",
-              "player_id": "12490",
-              "name": "Bhayshul Tuten",
+              "player_id": "7543",
+              "name": "Travis Etienne Jr.",
               "position": "RB",
-              "team": "JAX",
-              "bye_week": 7,
-              "injury_status": "Questionable",
-              "injury_body_part": "Ankle",
-              "search_rank": 44,
+              "team": "NO",
+              "bye_week": 8,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 34,
               "weekly_points": {
-                "1": 9.8,
-                "2": 14.2,
-                "3": 17.0,
-                "4": 11.1,
-                "5": 11.6,
-                "6": 24.7,
+                "1": 14.8,
+                "2": 7.1,
+                "3": 9.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0,
                 "7": 0.0,
-                "8": 29.9,
-                "9": 8.9,
-                "10": 20.3,
-                "11": 8.3,
-                "12": 0.0
+                "8": 0.0,
+                "9": 0.0,
+                "10": 6.4,
+                "11": 7.6,
+                "12": 11.9
               },
-              "season_points": 155.8,
+              "season_points": 56.8,
               "games_played": 12,
-              "ppg": 12.98,
-              "recent_ppg": 9.53,
-              "status": "QUESTIONABLE",
-              "suggested_swap": null
+              "ppg": 4.73,
+              "recent_ppg": 8.63,
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -5107,8 +5014,8 @@
               "position": "RB",
               "team": "MIA",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
               "search_rank": 385,
               "weekly_points": {
                 "4": 18.0,
@@ -5125,7 +5032,8 @@
               "games_played": 9,
               "ppg": 11.88,
               "recent_ppg": 14.17,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": null
             },
             {
               "slot": "WR",
@@ -5247,33 +5155,56 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "7543",
-              "name": "Travis Etienne Jr.",
+              "player_id": "12490",
+              "name": "Bhayshul Tuten",
               "position": "RB",
-              "team": "NO",
-              "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 34,
+              "team": "JAX",
+              "bye_week": 7,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
+              "search_rank": 44,
               "weekly_points": {
-                "1": 14.8,
-                "2": 7.1,
-                "3": 9.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0,
+                "1": 9.8,
+                "2": 14.2,
+                "3": 17.0,
+                "4": 11.1,
+                "5": 11.6,
+                "6": 24.7,
                 "7": 0.0,
-                "8": 0.0,
-                "9": 0.0,
-                "10": 6.4,
-                "11": 7.6,
-                "12": 11.9
+                "8": 29.9,
+                "9": 8.9,
+                "10": 20.3,
+                "11": 8.3,
+                "12": 0.0
               },
-              "season_points": 56.8,
+              "season_points": 155.8,
               "games_played": 12,
-              "ppg": 4.73,
-              "recent_ppg": 8.63,
-              "status": "OK"
+              "ppg": 12.98,
+              "recent_ppg": 9.53,
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "LAR",
+                "name": "Los Angeles Rams",
+                "position": "DEF",
+                "team": "LAR",
+                "bye_week": 11,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 999999,
+                "weekly_points": {
+                  "1": 2.0,
+                  "2": 13.0,
+                  "8": 12.0,
+                  "9": 17.0,
+                  "10": 18.0,
+                  "11": 0.0,
+                  "12": 12.0
+                },
+                "season_points": 74.0,
+                "games_played": 7,
+                "ppg": 10.57,
+                "recent_ppg": 10.0
+              }
             },
             {
               "slot": "FLEX",
@@ -5282,8 +5213,8 @@
               "position": "WR",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Hamstring",
               "search_rank": 111,
               "weekly_points": {
                 "8": 6.7,
@@ -5294,7 +5225,30 @@
               "games_played": 3,
               "ppg": 13.4,
               "recent_ppg": 13.4,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "LAR",
+                "name": "Los Angeles Rams",
+                "position": "DEF",
+                "team": "LAR",
+                "bye_week": 11,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 999999,
+                "weekly_points": {
+                  "1": 2.0,
+                  "2": 13.0,
+                  "8": 12.0,
+                  "9": 17.0,
+                  "10": 18.0,
+                  "11": 0.0,
+                  "12": 12.0
+                },
+                "season_points": 74.0,
+                "games_played": 7,
+                "ppg": 10.57,
+                "recent_ppg": 10.0
+              }
             },
             {
               "slot": "K",
@@ -5511,11 +5465,11 @@
               "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 4,
           "alerts": [
             {
               "slot": "RB",
-              "player_name": "Bhayshul Tuten",
+              "player_name": "Ollie Gordon II",
               "status": "QUESTIONABLE",
               "detail": "Ankle",
               "suggested_swap": null
@@ -5526,6 +5480,20 @@
               "status": "QUESTIONABLE",
               "detail": "Concussion",
               "suggested_swap": "Emeka Egbuka"
+            },
+            {
+              "slot": "FLEX",
+              "player_name": "Bhayshul Tuten",
+              "status": "QUESTIONABLE",
+              "detail": "Ankle",
+              "suggested_swap": "Los Angeles Rams"
+            },
+            {
+              "slot": "FLEX",
+              "player_name": "KC Concepcion Jr.",
+              "status": "QUESTIONABLE",
+              "detail": "Hamstring",
+              "suggested_swap": "Los Angeles Rams"
             }
           ],
           "waiver_suggestions": [
@@ -5782,27 +5750,46 @@
             },
             {
               "slot": "WR",
-              "player_id": "9500",
-              "name": "Josh Downs",
+              "player_id": "5947",
+              "name": "Jakobi Meyers",
               "position": "WR",
-              "team": "KC",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 111,
+              "team": "JAX",
+              "bye_week": 7,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
+              "search_rank": 77,
               "weekly_points": {
-                "3": 12.7,
-                "4": 4.6,
-                "5": 7.7,
-                "6": 8.7,
-                "11": 9.9,
-                "12": 2.3
+                "2": 3.8,
+                "4": 6.3,
+                "12": 12.0
               },
-              "season_points": 45.9,
-              "games_played": 6,
-              "ppg": 7.65,
-              "recent_ppg": 6.97,
-              "status": "OK"
+              "season_points": 22.1,
+              "games_played": 3,
+              "ppg": 7.37,
+              "recent_ppg": 7.37,
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "13296",
+                "name": "Caleb Douglas",
+                "position": "WR",
+                "team": "MIA",
+                "bye_week": 6,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 199,
+                "weekly_points": {
+                  "2": 3.9,
+                  "3": 0.0,
+                  "4": 0.0,
+                  "10": 10.1,
+                  "11": 5.0,
+                  "12": 7.9
+                },
+                "season_points": 26.9,
+                "games_played": 6,
+                "ppg": 4.48,
+                "recent_ppg": 7.67
+              }
             },
             {
               "slot": "WR",
@@ -5875,62 +5862,75 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "5947",
-              "name": "Jakobi Meyers",
-              "position": "WR",
-              "team": "JAX",
-              "bye_week": 7,
+              "player_id": "9753",
+              "name": "Zach Charbonnet",
+              "position": "RB",
+              "team": "SEA",
+              "bye_week": 11,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 77,
+              "search_rank": 101,
               "weekly_points": {
-                "2": 3.8,
-                "4": 6.3,
-                "12": 12.0
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0,
+                "7": 0.0,
+                "8": 5.9,
+                "9": 9.6,
+                "10": 9.4,
+                "11": 0.0,
+                "12": 10.0
               },
-              "season_points": 22.1,
-              "games_played": 3,
-              "ppg": 7.37,
-              "recent_ppg": 7.37,
+              "season_points": 34.9,
+              "games_played": 9,
+              "ppg": 3.88,
+              "recent_ppg": 6.47,
               "status": "OK"
             },
             {
               "slot": "K",
-              "player_id": "0",
-              "name": "0 D/ST",
-              "position": "DEF",
-              "team": "0",
-              "bye_week": null,
+              "player_id": "1945",
+              "name": "Chris Boswell",
+              "position": "K",
+              "team": "PIT",
+              "bye_week": 9,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 999999,
-              "weekly_points": {},
-              "season_points": 0.0,
-              "games_played": 0,
-              "ppg": null,
-              "recent_ppg": null,
+              "search_rank": 151,
+              "weekly_points": {
+                "1": 8.0,
+                "2": 4.0,
+                "3": 13.0,
+                "7": 11.0,
+                "8": 8.0
+              },
+              "season_points": 44.0,
+              "games_played": 5,
+              "ppg": 8.8,
+              "recent_ppg": 10.67,
               "status": "OK"
             },
             {
               "slot": "DEF",
-              "player_id": "NYJ",
-              "name": "New York Jets",
+              "player_id": "SF",
+              "name": "San Francisco 49ers",
               "position": "DEF",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "SF",
+              "bye_week": 8,
               "injury_status": null,
               "injury_body_part": null,
               "search_rank": 999999,
               "weekly_points": {
-                "7": 1.0,
-                "12": 14.0
+                "2": 10.0,
+                "6": 7.0,
+                "7": 0.0,
+                "9": 20.0
               },
-              "season_points": 15.0,
-              "games_played": 2,
-              "ppg": 7.5,
-              "recent_ppg": 7.5,
-              "status": "BYE",
-              "suggested_swap": null
+              "season_points": 37.0,
+              "games_played": 4,
+              "ppg": 9.25,
+              "recent_ppg": 9.0,
+              "status": "OK"
             }
           ],
           "bench": [
@@ -5956,31 +5956,6 @@
               "ppg": 16.21,
               "recent_ppg": 11.01,
               "status": "OK"
-            },
-            {
-              "player_id": "12185",
-              "name": "Spencer Shrader",
-              "position": "K",
-              "team": "IND",
-              "bye_week": 13,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 355,
-              "weekly_points": {
-                "4": 16.0,
-                "5": 21.0,
-                "6": 9.0,
-                "7": 3.0,
-                "8": 1.0,
-                "9": 16.0,
-                "10": 8.0,
-                "11": 1.0
-              },
-              "season_points": 75.0,
-              "games_played": 8,
-              "ppg": 9.38,
-              "recent_ppg": 8.33,
-              "status": "BYE"
             },
             {
               "player_id": "13296",
@@ -6031,40 +6006,37 @@
               "status": "QUESTIONABLE"
             },
             {
-              "player_id": "9753",
-              "name": "Zach Charbonnet",
-              "position": "RB",
-              "team": "SEA",
-              "bye_week": 11,
+              "player_id": "9500",
+              "name": "Josh Downs",
+              "position": "WR",
+              "team": "KC",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 101,
+              "search_rank": 111,
               "weekly_points": {
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0,
-                "7": 0.0,
-                "8": 5.9,
-                "9": 9.6,
-                "10": 9.4,
-                "11": 0.0,
-                "12": 10.0
+                "3": 12.7,
+                "4": 4.6,
+                "5": 7.7,
+                "6": 8.7,
+                "11": 9.9,
+                "12": 2.3
               },
-              "season_points": 34.9,
-              "games_played": 9,
-              "ppg": 3.88,
-              "recent_ppg": 6.47,
+              "season_points": 45.9,
+              "games_played": 6,
+              "ppg": 7.65,
+              "recent_ppg": 6.97,
               "status": "OK"
             }
           ],
           "alert_count": 1,
           "alerts": [
             {
-              "slot": "DEF",
-              "player_name": "New York Jets",
-              "status": "BYE",
-              "detail": "Bye week",
-              "suggested_swap": null
+              "slot": "WR",
+              "player_name": "Jakobi Meyers",
+              "status": "QUESTIONABLE",
+              "detail": "Ankle",
+              "suggested_swap": "Caleb Douglas"
             }
           ],
           "waiver_suggestions": [
@@ -6190,9 +6162,9 @@
               "ppg": 8.36,
               "recent_ppg": 13.0,
               "drop_candidate": {
-                "name": "Spencer Shrader",
-                "ppg": 9.38,
-                "recent_ppg": 8.33
+                "name": "Chris Boswell",
+                "ppg": 8.8,
+                "recent_ppg": 10.67
               },
               "status": "OK"
             },
@@ -6482,8 +6454,8 @@
               "position": "WR",
               "team": "JAX",
               "bye_week": 7,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
               "search_rank": 77,
               "weekly_points": {
                 "1": 12.2,
@@ -6494,7 +6466,26 @@
               "games_played": 3,
               "ppg": 9.33,
               "recent_ppg": 9.33,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "13296",
+                "name": "Caleb Douglas",
+                "position": "WR",
+                "team": "MIA",
+                "bye_week": 6,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 199,
+                "weekly_points": {
+                  "2": 3.9,
+                  "3": 0.0,
+                  "11": 5.0
+                },
+                "season_points": 8.9,
+                "games_played": 3,
+                "ppg": 2.97,
+                "recent_ppg": 2.97
+              }
             },
             {
               "slot": "K",
@@ -6652,8 +6643,16 @@
               "status": "OUT"
             }
           ],
-          "alert_count": 0,
-          "alerts": [],
+          "alert_count": 1,
+          "alerts": [
+            {
+              "slot": "FLEX",
+              "player_name": "Jakobi Meyers",
+              "status": "QUESTIONABLE",
+              "detail": "Ankle",
+              "suggested_swap": "Caleb Douglas"
+            }
+          ],
           "waiver_suggestions": [
             {
               "player_id": "12522",
@@ -6855,61 +6854,33 @@
             },
             {
               "slot": "RB",
-              "player_id": "12481",
-              "name": "Cam Skattebo",
+              "player_id": "8151",
+              "name": "Kenneth Walker III",
               "position": "RB",
-              "team": "NYG",
-              "bye_week": 8,
-              "injury_status": "Questionable",
-              "injury_body_part": "Calf",
-              "search_rank": 37,
+              "team": "KC",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 19,
               "weekly_points": {
-                "1": 14.1,
-                "2": 9.5,
-                "3": 13.0,
-                "4": 7.6,
-                "5": 7.1,
-                "6": 0.0,
-                "7": 19.1,
-                "8": 0.0,
-                "9": 0.0,
-                "10": 27.2,
-                "11": 5.8,
-                "12": 7.3
+                "1": 34.1,
+                "2": 23.8,
+                "3": 21.3,
+                "4": 30.9,
+                "5": 0.0,
+                "6": 27.9,
+                "7": 9.7,
+                "8": 12.4,
+                "9": 36.3,
+                "10": 0.0,
+                "11": 0.0,
+                "12": 0.0
               },
-              "season_points": 110.7,
+              "season_points": 196.4,
               "games_played": 12,
-              "ppg": 9.22,
-              "recent_ppg": 13.43,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "8151",
-                "name": "Kenneth Walker III",
-                "position": "RB",
-                "team": "KC",
-                "bye_week": 5,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 19,
-                "weekly_points": {
-                  "1": 34.1,
-                  "2": 23.8,
-                  "3": 21.3,
-                  "4": 30.9,
-                  "5": 0.0,
-                  "6": 27.9,
-                  "7": 9.7,
-                  "8": 12.4,
-                  "9": 36.3,
-                  "10": 0.0,
-                  "11": 0.0,
-                  "12": 0.0
-                },
-                "season_points": 196.4,
-                "games_played": 12,
-                "ppg": 16.37,
-                "recent_ppg": 0.0
-              }
+              "ppg": 16.37,
+              "recent_ppg": 0.0,
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -6997,8 +6968,8 @@
               "position": "WR",
               "team": "TEN",
               "bye_week": 9,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Shoulder",
               "search_rank": 61,
               "weekly_points": {
                 "1": 7.8,
@@ -7018,7 +6989,26 @@
               "games_played": 12,
               "ppg": 9.43,
               "recent_ppg": 11.97,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "8134",
+                "name": "Khalil Shakir",
+                "position": "WR",
+                "team": "BUF",
+                "bye_week": 7,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 120,
+                "weekly_points": {
+                  "5": 11.0,
+                  "10": 7.5,
+                  "12": 6.3
+                },
+                "season_points": 24.8,
+                "games_played": 3,
+                "ppg": 8.27,
+                "recent_ppg": 8.27
+              }
             },
             {
               "slot": "TE",
@@ -7053,8 +7043,8 @@
               "position": "RB",
               "team": "LAR",
               "bye_week": 11,
-              "injury_status": "Questionable",
-              "injury_body_part": "Toe",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 13,
               "weekly_points": {
                 "1": 15.5,
@@ -7074,26 +7064,7 @@
               "games_played": 12,
               "ppg": 15.07,
               "recent_ppg": 7.23,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "8134",
-                "name": "Khalil Shakir",
-                "position": "WR",
-                "team": "BUF",
-                "bye_week": 7,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 120,
-                "weekly_points": {
-                  "5": 11.0,
-                  "10": 7.5,
-                  "12": 6.3
-                },
-                "season_points": 24.8,
-                "games_played": 3,
-                "ppg": 8.27,
-                "recent_ppg": 8.27
-              }
+              "status": "OK"
             },
             {
               "slot": "FLEX",
@@ -7174,6 +7145,35 @@
           ],
           "bench": [
             {
+              "player_id": "12481",
+              "name": "Cam Skattebo",
+              "position": "RB",
+              "team": "NYG",
+              "bye_week": 8,
+              "injury_status": "Questionable",
+              "injury_body_part": "Calf",
+              "search_rank": 37,
+              "weekly_points": {
+                "1": 14.1,
+                "2": 9.5,
+                "3": 13.0,
+                "4": 7.6,
+                "5": 7.1,
+                "6": 0.0,
+                "7": 19.1,
+                "8": 0.0,
+                "9": 0.0,
+                "10": 27.2,
+                "11": 5.8,
+                "12": 7.3
+              },
+              "season_points": 110.7,
+              "games_played": 12,
+              "ppg": 9.22,
+              "recent_ppg": 13.43,
+              "status": "QUESTIONABLE"
+            },
+            {
               "player_id": "13424",
               "name": "Seth McGowan",
               "position": "RB",
@@ -7230,46 +7230,10 @@
               "ppg": 8.27,
               "recent_ppg": 8.27,
               "status": "OK"
-            },
-            {
-              "player_id": "8151",
-              "name": "Kenneth Walker III",
-              "position": "RB",
-              "team": "KC",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 19,
-              "weekly_points": {
-                "1": 34.1,
-                "2": 23.8,
-                "3": 21.3,
-                "4": 30.9,
-                "5": 0.0,
-                "6": 27.9,
-                "7": 9.7,
-                "8": 12.4,
-                "9": 36.3,
-                "10": 0.0,
-                "11": 0.0,
-                "12": 0.0
-              },
-              "season_points": 196.4,
-              "games_played": 12,
-              "ppg": 16.37,
-              "recent_ppg": 0.0,
-              "status": "OK"
             }
           ],
-          "alert_count": 4,
+          "alert_count": 3,
           "alerts": [
-            {
-              "slot": "RB",
-              "player_name": "Cam Skattebo",
-              "status": "QUESTIONABLE",
-              "detail": "Calf",
-              "suggested_swap": "Kenneth Walker III"
-            },
             {
               "slot": "WR",
               "player_name": "Christian Watson",
@@ -7278,18 +7242,18 @@
               "suggested_swap": "Khalil Shakir"
             },
             {
+              "slot": "WR",
+              "player_name": "Carnell Tate",
+              "status": "QUESTIONABLE",
+              "detail": "Shoulder",
+              "suggested_swap": "Khalil Shakir"
+            },
+            {
               "slot": "TE",
               "player_name": "Brenton Strange",
               "status": "QUESTIONABLE",
               "detail": "Concussion",
               "suggested_swap": null
-            },
-            {
-              "slot": "FLEX",
-              "player_name": "Kyren Williams",
-              "status": "QUESTIONABLE",
-              "detail": "Toe",
-              "suggested_swap": "Khalil Shakir"
             }
           ],
           "waiver_suggestions": [
@@ -7652,8 +7616,8 @@
               "position": "TE",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Concussion",
               "search_rank": 63,
               "weekly_points": {
                 "1": 4.1,
@@ -7672,7 +7636,8 @@
               "games_played": 11,
               "ppg": 9.56,
               "recent_ppg": 9.0,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": null
             },
             {
               "slot": "FLEX",
@@ -7912,7 +7877,7 @@
               "status": "BYE"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 3,
           "alerts": [
             {
               "slot": "QB",
@@ -7920,6 +7885,13 @@
               "status": "QUESTIONABLE",
               "detail": "Ankle",
               "suggested_swap": "Jared Goff"
+            },
+            {
+              "slot": "TE",
+              "player_name": "Harold Fannin Jr.",
+              "status": "QUESTIONABLE",
+              "detail": "Concussion",
+              "suggested_swap": null
             },
             {
               "slot": "FLEX",
@@ -8163,34 +8135,30 @@
             },
             {
               "slot": "RB",
-              "player_id": "5850",
-              "name": "Josh Jacobs",
+              "player_id": "12533",
+              "name": "Jacory Croskey-Merritt",
               "position": "RB",
-              "team": "GB",
-              "bye_week": 11,
-              "injury_status": "Questionable",
-              "injury_body_part": "Finger",
-              "search_rank": 20,
+              "team": "WAS",
+              "bye_week": 7,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 95,
               "weekly_points": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
+                "1": 12.6,
+                "2": 5.8,
+                "3": 5.3,
+                "4": 7.0,
+                "5": 14.2,
                 "6": 0.0,
-                "7": 20.1,
-                "8": 23.2,
-                "9": 0.5,
-                "10": 0.0,
-                "11": 0.0,
-                "12": 0.0
+                "7": 0.0,
+                "8": 0.0,
+                "12": 15.7
               },
-              "season_points": 43.8,
-              "games_played": 12,
-              "ppg": 3.65,
-              "recent_ppg": 0.0,
-              "status": "QUESTIONABLE",
-              "suggested_swap": null
+              "season_points": 60.6,
+              "games_played": 9,
+              "ppg": 6.73,
+              "recent_ppg": 5.23,
+              "status": "OK"
             },
             {
               "slot": "WR",
@@ -8224,32 +8192,19 @@
             },
             {
               "slot": "WR",
-              "player_id": "12501",
-              "name": "Matthew Golden",
+              "player_id": "12492",
+              "name": "Pat Bryant",
               "position": "WR",
-              "team": "GB",
-              "bye_week": 11,
+              "team": "DEN",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 118,
-              "weekly_points": {
-                "1": 15.5,
-                "2": 9.8,
-                "3": 21.0,
-                "4": 11.7,
-                "5": 20.3,
-                "6": 22.4,
-                "7": 9.9,
-                "8": 20.9,
-                "9": 32.4,
-                "10": 12.0,
-                "11": 0.0,
-                "12": 4.9
-              },
-              "season_points": 180.8,
-              "games_played": 12,
-              "ppg": 15.07,
-              "recent_ppg": 5.63,
+              "search_rank": 172,
+              "weekly_points": {},
+              "season_points": 0.0,
+              "games_played": 0,
+              "ppg": null,
+              "recent_ppg": null,
               "status": "OK"
             },
             {
@@ -8284,30 +8239,32 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "13346",
-              "name": "Denzel Boston",
+              "player_id": "12501",
+              "name": "Matthew Golden",
               "position": "WR",
-              "team": "CLE",
+              "team": "GB",
               "bye_week": 11,
               "injury_status": "Questionable",
-              "injury_body_part": "Quadriceps",
-              "search_rank": 153,
+              "injury_body_part": "Ankle",
+              "search_rank": 118,
               "weekly_points": {
-                "3": 8.1,
-                "4": 12.9,
-                "5": 13.6,
-                "6": 2.5,
-                "7": 5.7,
-                "8": 9.7,
-                "9": 15.8,
-                "10": 2.6,
+                "1": 15.5,
+                "2": 9.8,
+                "3": 21.0,
+                "4": 11.7,
+                "5": 20.3,
+                "6": 22.4,
+                "7": 9.9,
+                "8": 20.9,
+                "9": 32.4,
+                "10": 12.0,
                 "11": 0.0,
-                "12": 0.0
+                "12": 4.9
               },
-              "season_points": 70.9,
-              "games_played": 10,
-              "ppg": 7.09,
-              "recent_ppg": 0.87,
+              "season_points": 180.8,
+              "games_played": 12,
+              "ppg": 15.07,
+              "recent_ppg": 5.63,
               "status": "QUESTIONABLE",
               "suggested_swap": {
                 "player_id": "6804",
@@ -8337,30 +8294,58 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "12533",
-              "name": "Jacory Croskey-Merritt",
+              "player_id": "5850",
+              "name": "Josh Jacobs",
               "position": "RB",
-              "team": "WAS",
-              "bye_week": 7,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 95,
+              "team": "GB",
+              "bye_week": 11,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
+              "search_rank": 20,
               "weekly_points": {
-                "1": 12.6,
-                "2": 5.8,
-                "3": 5.3,
-                "4": 7.0,
-                "5": 14.2,
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
                 "6": 0.0,
-                "7": 0.0,
-                "8": 0.0,
-                "12": 15.7
+                "7": 20.1,
+                "8": 23.2,
+                "9": 0.5,
+                "10": 0.0,
+                "11": 0.0,
+                "12": 0.0
               },
-              "season_points": 60.6,
-              "games_played": 9,
-              "ppg": 6.73,
-              "recent_ppg": 5.23,
-              "status": "OK"
+              "season_points": 43.8,
+              "games_played": 12,
+              "ppg": 3.65,
+              "recent_ppg": 0.0,
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "6804",
+                "name": "Jordan Love",
+                "position": "QB",
+                "team": "GB",
+                "bye_week": 11,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 66,
+                "weekly_points": {
+                  "2": 13.8,
+                  "3": 19.48,
+                  "6": 21.24,
+                  "7": 17.96,
+                  "8": 22.52,
+                  "9": 36.18,
+                  "10": 11.8,
+                  "11": 0.0,
+                  "12": 10.62
+                },
+                "season_points": 153.6,
+                "games_played": 9,
+                "ppg": 17.07,
+                "recent_ppg": 7.47
+              }
             },
             {
               "slot": "K",
@@ -8416,6 +8401,57 @@
           ],
           "bench": [
             {
+              "player_id": "12489",
+              "name": "RJ Harvey",
+              "position": "RB",
+              "team": "DEN",
+              "bye_week": 10,
+              "injury_status": "IR",
+              "injury_body_part": "Knee",
+              "search_rank": 56,
+              "weekly_points": {
+                "1": 8.1,
+                "4": 19.3,
+                "5": 0.7,
+                "6": 14.6,
+                "7": 14.0,
+                "8": 0.0,
+                "9": 0.0
+              },
+              "season_points": 56.7,
+              "games_played": 7,
+              "ppg": 8.1,
+              "recent_ppg": 4.67,
+              "status": "OUT"
+            },
+            {
+              "player_id": "13346",
+              "name": "Denzel Boston",
+              "position": "WR",
+              "team": "CLE",
+              "bye_week": 11,
+              "injury_status": "Questionable",
+              "injury_body_part": "Quadriceps",
+              "search_rank": 153,
+              "weekly_points": {
+                "3": 8.1,
+                "4": 12.9,
+                "5": 13.6,
+                "6": 2.5,
+                "7": 5.7,
+                "8": 9.7,
+                "9": 15.8,
+                "10": 2.6,
+                "11": 0.0,
+                "12": 0.0
+              },
+              "season_points": 70.9,
+              "games_played": 10,
+              "ppg": 7.09,
+              "recent_ppg": 0.87,
+              "status": "QUESTIONABLE"
+            },
+            {
               "player_id": "6804",
               "name": "Jordan Love",
               "position": "QB",
@@ -8439,30 +8475,6 @@
               "games_played": 9,
               "ppg": 17.07,
               "recent_ppg": 7.47,
-              "status": "OK"
-            },
-            {
-              "player_id": "7600",
-              "name": "Pat Freiermuth",
-              "position": "TE",
-              "team": "PIT",
-              "bye_week": 9,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 230,
-              "weekly_points": {
-                "6": 3.1,
-                "7": 4.0,
-                "8": 11.6,
-                "9": 0.0,
-                "10": 11.5,
-                "11": 9.0,
-                "12": 1.1
-              },
-              "season_points": 40.3,
-              "games_played": 7,
-              "ppg": 5.76,
-              "recent_ppg": 7.2,
               "status": "OK"
             },
             {
@@ -8521,17 +8533,17 @@
           "alert_count": 2,
           "alerts": [
             {
-              "slot": "RB",
-              "player_name": "Josh Jacobs",
+              "slot": "FLEX",
+              "player_name": "Matthew Golden",
               "status": "QUESTIONABLE",
-              "detail": "Finger",
-              "suggested_swap": null
+              "detail": "Ankle",
+              "suggested_swap": "Jordan Love"
             },
             {
               "slot": "FLEX",
-              "player_name": "Denzel Boston",
+              "player_name": "Josh Jacobs",
               "status": "QUESTIONABLE",
-              "detail": "Quadriceps",
+              "detail": "Finger",
               "suggested_swap": "Jordan Love"
             }
           ],
@@ -8589,9 +8601,9 @@
               "ppg": 11.22,
               "recent_ppg": 14.97,
               "drop_candidate": {
-                "name": "Denzel Boston",
-                "ppg": 7.09,
-                "recent_ppg": 0.87
+                "name": "Pat Bryant",
+                "ppg": null,
+                "recent_ppg": null
               },
               "status": "OUT"
             },
@@ -8688,9 +8700,9 @@
               "ppg": 4.83,
               "recent_ppg": 8.77,
               "drop_candidate": {
-                "name": "Pat Freiermuth",
-                "ppg": 5.76,
-                "recent_ppg": 7.2
+                "name": "Sam LaPorta",
+                "ppg": 9.94,
+                "recent_ppg": 8.73
               },
               "status": "OK"
             }
@@ -8825,8 +8837,8 @@
               "position": "WR",
               "team": "NYG",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Heel",
               "search_rank": 27,
               "weekly_points": {
                 "1": 12.9,
@@ -8846,7 +8858,35 @@
               "games_played": 12,
               "ppg": 13.95,
               "recent_ppg": 12.53,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "13281",
+                "name": "Jordyn Tyson",
+                "position": "WR",
+                "team": "NO",
+                "bye_week": 8,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 62,
+                "weekly_points": {
+                  "1": 0.0,
+                  "2": 0.0,
+                  "3": 0.0,
+                  "4": 0.0,
+                  "5": 0.0,
+                  "6": 0.0,
+                  "7": 0.0,
+                  "8": 0.0,
+                  "9": 5.0,
+                  "10": 19.0,
+                  "11": 2.0,
+                  "12": 6.8
+                },
+                "season_points": 32.8,
+                "games_played": 12,
+                "ppg": 2.73,
+                "recent_ppg": 9.27
+              }
             },
             {
               "slot": "WR",
@@ -9132,7 +9172,7 @@
               "status": "OK"
             }
           ],
-          "alert_count": 3,
+          "alert_count": 4,
           "alerts": [
             {
               "slot": "RB",
@@ -9140,6 +9180,13 @@
               "status": "BYE",
               "detail": "Bye week",
               "suggested_swap": "Tyler Allgeier"
+            },
+            {
+              "slot": "WR",
+              "player_name": "Malik Nabers",
+              "status": "QUESTIONABLE",
+              "detail": "Heel",
+              "suggested_swap": "Jordyn Tyson"
             },
             {
               "slot": "TE",
@@ -9422,48 +9469,32 @@
             },
             {
               "slot": "WR",
-              "player_id": "7525",
-              "name": "DeVonta Smith",
+              "player_id": "11620",
+              "name": "Rome Odunze",
               "position": "WR",
-              "team": "PHI",
+              "team": "CHI",
               "bye_week": 10,
-              "injury_status": "Questionable",
-              "injury_body_part": "Back",
-              "search_rank": 33,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 65,
               "weekly_points": {
-                "1": 8.3,
-                "2": 27.7,
-                "3": 12.5,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 20.5,
-                "7": 0.0,
-                "8": 0.0,
-                "9": 0.0,
+                "1": 7.2,
+                "2": 7.3,
+                "3": 7.4,
+                "5": 5.0,
+                "6": 6.9,
+                "7": 10.9,
+                "8": 12.7,
+                "9": 16.0,
                 "10": 0.0,
-                "11": 9.1,
-                "12": 43.0
+                "11": 8.5,
+                "12": 26.7
               },
-              "season_points": 121.1,
-              "games_played": 12,
-              "ppg": 10.09,
-              "recent_ppg": 17.37,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "12540",
-                "name": "Chimere Dike",
-                "position": "WR",
-                "team": "TEN",
-                "bye_week": 9,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 175,
-                "weekly_points": {},
-                "season_points": 0.0,
-                "games_played": 0,
-                "ppg": null,
-                "recent_ppg": null
-              }
+              "season_points": 108.6,
+              "games_played": 11,
+              "ppg": 9.87,
+              "recent_ppg": 11.73,
+              "status": "OK"
             },
             {
               "slot": "WR",
@@ -9527,52 +9558,81 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "11620",
-              "name": "Rome Odunze",
+              "player_id": "7525",
+              "name": "DeVonta Smith",
               "position": "WR",
-              "team": "CHI",
+              "team": "PHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 65,
+              "injury_status": "Questionable",
+              "injury_body_part": "Back",
+              "search_rank": 33,
               "weekly_points": {
-                "1": 7.2,
-                "2": 7.3,
-                "3": 7.4,
-                "5": 5.0,
-                "6": 6.9,
-                "7": 10.9,
-                "8": 12.7,
-                "9": 16.0,
+                "1": 8.3,
+                "2": 27.7,
+                "3": 12.5,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 20.5,
+                "7": 0.0,
+                "8": 0.0,
+                "9": 0.0,
                 "10": 0.0,
-                "11": 8.5,
-                "12": 26.7
+                "11": 9.1,
+                "12": 43.0
               },
-              "season_points": 108.6,
-              "games_played": 11,
-              "ppg": 9.87,
-              "recent_ppg": 11.73,
-              "status": "OK"
+              "season_points": 121.1,
+              "games_played": 12,
+              "ppg": 10.09,
+              "recent_ppg": 17.37,
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "13337",
+                "name": "Emmett Johnson",
+                "position": "RB",
+                "team": "KC",
+                "bye_week": 5,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 113,
+                "weekly_points": {
+                  "10": 35.1,
+                  "11": 24.3,
+                  "12": 19.6
+                },
+                "season_points": 79.0,
+                "games_played": 3,
+                "ppg": 26.33,
+                "recent_ppg": 26.33
+              }
             },
             {
               "slot": "FLEX",
-              "player_id": "13337",
-              "name": "Emmett Johnson",
+              "player_id": "9224",
+              "name": "Chase Brown",
               "position": "RB",
-              "team": "KC",
-              "bye_week": 5,
+              "team": "CIN",
+              "bye_week": 6,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 113,
+              "search_rank": 14,
               "weekly_points": {
-                "10": 35.1,
-                "11": 24.3,
-                "12": 19.6
+                "1": 18.8,
+                "2": 11.2,
+                "3": 8.9,
+                "4": 19.1,
+                "5": 7.0,
+                "6": 0.0,
+                "7": 9.8,
+                "8": 16.1,
+                "9": 10.5,
+                "10": 28.3,
+                "11": 8.6,
+                "12": 4.0
               },
-              "season_points": 79.0,
-              "games_played": 3,
-              "ppg": 26.33,
-              "recent_ppg": 26.33,
+              "season_points": 142.3,
+              "games_played": 12,
+              "ppg": 11.86,
+              "recent_ppg": 13.63,
               "status": "OK"
             },
             {
@@ -9637,14 +9697,34 @@
               "position": "WR",
               "team": "TEN",
               "bye_week": 9,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Shoulder",
               "search_rank": 175,
               "weekly_points": {},
               "season_points": 0.0,
               "games_played": 0,
               "ppg": null,
               "recent_ppg": null,
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "13337",
+              "name": "Emmett Johnson",
+              "position": "RB",
+              "team": "KC",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 113,
+              "weekly_points": {
+                "10": 35.1,
+                "11": 24.3,
+                "12": 19.6
+              },
+              "season_points": 79.0,
+              "games_played": 3,
+              "ppg": 26.33,
+              "recent_ppg": 26.33,
               "status": "OK"
             },
             {
@@ -9682,8 +9762,8 @@
               "position": "RB",
               "team": "HOU",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Foot",
               "search_rank": 42,
               "weekly_points": {
                 "1": 28.9,
@@ -9703,36 +9783,7 @@
               "games_played": 12,
               "ppg": 5.65,
               "recent_ppg": 7.43,
-              "status": "OK"
-            },
-            {
-              "player_id": "9224",
-              "name": "Chase Brown",
-              "position": "RB",
-              "team": "CIN",
-              "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 14,
-              "weekly_points": {
-                "1": 18.8,
-                "2": 11.2,
-                "3": 8.9,
-                "4": 19.1,
-                "5": 7.0,
-                "6": 0.0,
-                "7": 9.8,
-                "8": 16.1,
-                "9": 10.5,
-                "10": 28.3,
-                "11": 8.6,
-                "12": 4.0
-              },
-              "season_points": 142.3,
-              "games_played": 12,
-              "ppg": 11.86,
-              "recent_ppg": 13.63,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "9484",
@@ -9767,11 +9818,11 @@
           "alert_count": 1,
           "alerts": [
             {
-              "slot": "WR",
+              "slot": "FLEX",
               "player_name": "DeVonta Smith",
               "status": "QUESTIONABLE",
               "detail": "Back",
-              "suggested_swap": "Chimere Dike"
+              "suggested_swap": "Emmett Johnson"
             }
           ],
           "waiver_suggestions": [
@@ -9984,7 +10035,27 @@
               "ppg": 19.18,
               "recent_ppg": 17.95,
               "status": "QUESTIONABLE",
-              "suggested_swap": null
+              "suggested_swap": {
+                "player_id": "11560",
+                "name": "Caleb Williams",
+                "position": "QB",
+                "team": "CHI",
+                "bye_week": 10,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 22,
+                "weekly_points": {
+                  "1": 37.26,
+                  "2": 8.72,
+                  "3": 0.0,
+                  "4": 0.0,
+                  "12": 25.3
+                },
+                "season_points": 71.28,
+                "games_played": 5,
+                "ppg": 14.26,
+                "recent_ppg": 8.43
+              }
             },
             {
               "slot": "RB",
@@ -10156,7 +10227,27 @@
               "ppg": 11.61,
               "recent_ppg": 16.83,
               "status": "QUESTIONABLE",
-              "suggested_swap": null
+              "suggested_swap": {
+                "player_id": "11560",
+                "name": "Caleb Williams",
+                "position": "QB",
+                "team": "CHI",
+                "bye_week": 10,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 22,
+                "weekly_points": {
+                  "1": 37.26,
+                  "2": 8.72,
+                  "3": 0.0,
+                  "4": 0.0,
+                  "12": 25.3
+                },
+                "season_points": 71.28,
+                "games_played": 5,
+                "ppg": 14.26,
+                "recent_ppg": 8.43
+              }
             },
             {
               "slot": "FLEX",
@@ -10233,8 +10324,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": "Questionable",
-              "injury_body_part": "Undisclosed",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -10247,7 +10338,7 @@
               "games_played": 5,
               "ppg": 14.26,
               "recent_ppg": 8.43,
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "13287",
@@ -10373,14 +10464,14 @@
               "player_name": "Brock Purdy",
               "status": "QUESTIONABLE",
               "detail": "Ankle",
-              "suggested_swap": null
+              "suggested_swap": "Caleb Williams"
             },
             {
               "slot": "FLEX",
               "player_name": "Deebo Samuel Sr.",
               "status": "QUESTIONABLE",
               "detail": "Shoulder",
-              "suggested_swap": null
+              "suggested_swap": "Caleb Williams"
             }
           ],
           "waiver_suggestions": [
@@ -10659,8 +10750,8 @@
               "position": "WR",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Hamstring",
               "search_rank": 111,
               "weekly_points": {
                 "1": 7.8,
@@ -10676,36 +10767,50 @@
               "games_played": 8,
               "ppg": 8.25,
               "recent_ppg": 7.67,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "11646",
+                "name": "Jalen Coker",
+                "position": "WR",
+                "team": "CAR",
+                "bye_week": 5,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 132,
+                "weekly_points": {
+                  "2": 14.6,
+                  "3": 3.8,
+                  "4": 0.0,
+                  "5": 0.0,
+                  "6": 15.7,
+                  "7": 1.9,
+                  "8": 9.6,
+                  "9": 6.6,
+                  "10": 0.3,
+                  "11": 8.7,
+                  "12": 28.2
+                },
+                "season_points": 89.4,
+                "games_played": 11,
+                "ppg": 8.13,
+                "recent_ppg": 12.4
+              }
             },
             {
               "slot": "WR",
-              "player_id": "8148",
-              "name": "Jameson Williams",
+              "player_id": "13394",
+              "name": "Josh Cameron",
               "position": "WR",
-              "team": "DET",
-              "bye_week": 6,
+              "team": "JAX",
+              "bye_week": 7,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 53,
-              "weekly_points": {
-                "1": 8.5,
-                "2": 5.3,
-                "3": 8.9,
-                "4": 16.2,
-                "5": 18.7,
-                "6": 0.0,
-                "7": 26.1,
-                "8": 17.0,
-                "9": 5.0,
-                "10": 9.0,
-                "11": 19.3,
-                "12": 14.0
-              },
-              "season_points": 148.0,
-              "games_played": 12,
-              "ppg": 12.33,
-              "recent_ppg": 14.1,
+              "search_rank": 656,
+              "weekly_points": {},
+              "season_points": 0.0,
+              "games_played": 0,
+              "ppg": null,
+              "recent_ppg": null,
               "status": "OK"
             },
             {
@@ -10740,19 +10845,32 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "13394",
-              "name": "Josh Cameron",
+              "player_id": "8148",
+              "name": "Jameson Williams",
               "position": "WR",
-              "team": "JAX",
-              "bye_week": 7,
+              "team": "DET",
+              "bye_week": 6,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 656,
-              "weekly_points": {},
-              "season_points": 0.0,
-              "games_played": 0,
-              "ppg": null,
-              "recent_ppg": null,
+              "search_rank": 53,
+              "weekly_points": {
+                "1": 8.5,
+                "2": 5.3,
+                "3": 8.9,
+                "4": 16.2,
+                "5": 18.7,
+                "6": 0.0,
+                "7": 26.1,
+                "8": 17.0,
+                "9": 5.0,
+                "10": 9.0,
+                "11": 19.3,
+                "12": 14.0
+              },
+              "season_points": 148.0,
+              "games_played": 12,
+              "ppg": 12.33,
+              "recent_ppg": 14.1,
               "status": "OK"
             },
             {
@@ -10979,8 +11097,16 @@
               "status": "BYE"
             }
           ],
-          "alert_count": 0,
-          "alerts": [],
+          "alert_count": 1,
+          "alerts": [
+            {
+              "slot": "WR",
+              "player_name": "KC Concepcion Jr.",
+              "status": "QUESTIONABLE",
+              "detail": "Hamstring",
+              "suggested_swap": "Jalen Coker"
+            }
+          ],
           "waiver_suggestions": [
             {
               "player_id": "12522",
@@ -11212,31 +11338,7 @@
               "ppg": 12.98,
               "recent_ppg": 9.53,
               "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "12495",
-                "name": "Ollie Gordon II",
-                "position": "RB",
-                "team": "MIA",
-                "bye_week": 6,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 385,
-                "weekly_points": {
-                  "4": 18.0,
-                  "5": 14.8,
-                  "6": 0.0,
-                  "7": 17.3,
-                  "8": 6.9,
-                  "9": 7.4,
-                  "10": 15.5,
-                  "11": 8.7,
-                  "12": 18.3
-                },
-                "season_points": 106.9,
-                "games_played": 9,
-                "ppg": 11.88,
-                "recent_ppg": 14.17
-              }
+              "suggested_swap": null
             },
             {
               "slot": "RB",
@@ -11482,8 +11584,8 @@
               "position": "RB",
               "team": "MIA",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
               "search_rank": 385,
               "weekly_points": {
                 "4": 18.0,
@@ -11500,7 +11602,7 @@
               "games_played": 9,
               "ppg": 11.88,
               "recent_ppg": 14.17,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "13294",
@@ -11587,7 +11689,7 @@
               "player_name": "Bhayshul Tuten",
               "status": "QUESTIONABLE",
               "detail": "Ankle",
-              "suggested_swap": "Ollie Gordon II"
+              "suggested_swap": null
             }
           ],
           "waiver_suggestions": [
@@ -11760,82 +11862,53 @@
           "starters": [
             {
               "slot": "QB",
-              "player_id": "11563",
-              "name": "Bo Nix",
+              "player_id": "4943",
+              "name": "Sam Darnold",
               "position": "QB",
-              "team": "DEN",
-              "bye_week": 10,
+              "team": "SEA",
+              "bye_week": 11,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 45,
+              "search_rank": 92,
               "weekly_points": {
-                "1": 6.44,
-                "7": 26.18,
-                "8": 19.28,
-                "9": 16.68,
-                "10": 0.0,
-                "11": 12.5,
-                "12": 3.46
+                "4": 14.32,
+                "5": 10.3
               },
-              "season_points": 84.54,
-              "games_played": 7,
-              "ppg": 12.08,
-              "recent_ppg": 5.32,
+              "season_points": 24.62,
+              "games_played": 2,
+              "ppg": 12.31,
+              "recent_ppg": 12.31,
               "status": "OK"
             },
             {
               "slot": "RB",
-              "player_id": "11576",
-              "name": "Braelon Allen",
+              "player_id": "12512",
+              "name": "Quinshon Judkins",
               "position": "RB",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "CLE",
+              "bye_week": 11,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 135,
+              "search_rank": 45,
               "weekly_points": {
-                "4": 8.7,
-                "5": 18.6,
-                "6": 12.4,
-                "7": 19.4,
-                "8": 23.3,
-                "9": 5.4,
-                "11": 9.4,
-                "12": 8.4
+                "1": 7.0,
+                "2": 9.8,
+                "3": 9.9,
+                "4": 21.6,
+                "5": 8.0,
+                "6": 0.0,
+                "7": 23.4,
+                "8": 6.9,
+                "9": 5.5,
+                "10": 16.1,
+                "11": 0.0,
+                "12": 8.6
               },
-              "season_points": 105.6,
-              "games_played": 8,
-              "ppg": 13.2,
-              "recent_ppg": 7.73,
-              "status": "BYE",
-              "suggested_swap": {
-                "player_id": "12512",
-                "name": "Quinshon Judkins",
-                "position": "RB",
-                "team": "CLE",
-                "bye_week": 11,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 45,
-                "weekly_points": {
-                  "1": 7.0,
-                  "2": 9.8,
-                  "3": 9.9,
-                  "4": 21.6,
-                  "5": 8.0,
-                  "6": 0.0,
-                  "7": 23.4,
-                  "8": 6.9,
-                  "9": 5.5,
-                  "10": 16.1,
-                  "11": 0.0,
-                  "12": 8.6
-                },
-                "season_points": 116.8,
-                "games_played": 12,
-                "ppg": 9.73,
-                "recent_ppg": 8.23
-              }
+              "season_points": 116.8,
+              "games_played": 12,
+              "ppg": 9.73,
+              "recent_ppg": 8.23,
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -11873,8 +11946,8 @@
               "position": "WR",
               "team": "SF",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Achilles",
               "search_rank": 60,
               "weekly_points": {
                 "1": 16.9,
@@ -11894,7 +11967,35 @@
               "games_played": 12,
               "ppg": 9.82,
               "recent_ppg": 9.6,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "7526",
+                "name": "Jaylen Waddle",
+                "position": "WR",
+                "team": "DEN",
+                "bye_week": 10,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 42,
+                "weekly_points": {
+                  "1": 1.2,
+                  "2": 21.8,
+                  "3": 6.4,
+                  "4": 14.5,
+                  "5": 4.8,
+                  "6": 6.4,
+                  "7": 8.8,
+                  "8": 14.9,
+                  "9": 3.2,
+                  "10": 0.0,
+                  "11": 9.1,
+                  "12": 10.3
+                },
+                "season_points": 101.4,
+                "games_played": 12,
+                "ppg": 8.45,
+                "recent_ppg": 6.47
+              }
             },
             {
               "slot": "WR",
@@ -12068,54 +12169,53 @@
           ],
           "bench": [
             {
-              "player_id": "12512",
-              "name": "Quinshon Judkins",
-              "position": "RB",
-              "team": "CLE",
-              "bye_week": 11,
+              "player_id": "11563",
+              "name": "Bo Nix",
+              "position": "QB",
+              "team": "DEN",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
               "search_rank": 45,
               "weekly_points": {
-                "1": 7.0,
-                "2": 9.8,
-                "3": 9.9,
-                "4": 21.6,
-                "5": 8.0,
-                "6": 0.0,
-                "7": 23.4,
-                "8": 6.9,
-                "9": 5.5,
-                "10": 16.1,
-                "11": 0.0,
-                "12": 8.6
+                "1": 6.44,
+                "7": 26.18,
+                "8": 19.28,
+                "9": 16.68,
+                "10": 0.0,
+                "11": 12.5,
+                "12": 3.46
               },
-              "season_points": 116.8,
-              "games_played": 12,
-              "ppg": 9.73,
-              "recent_ppg": 8.23,
+              "season_points": 84.54,
+              "games_played": 7,
+              "ppg": 12.08,
+              "recent_ppg": 5.32,
               "status": "OK"
             },
             {
-              "player_id": "12545",
-              "name": "Tyler Shough",
-              "position": "QB",
-              "team": "NO",
-              "bye_week": 8,
-              "injury_status": "Out",
-              "injury_body_part": "Shoulder - AC Joint",
-              "search_rank": 88,
+              "player_id": "11576",
+              "name": "Braelon Allen",
+              "position": "RB",
+              "team": "NYJ",
+              "bye_week": 13,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 135,
               "weekly_points": {
-                "5": 1.84,
-                "10": 10.98,
-                "11": 15.28,
-                "12": 14.22
+                "4": 8.7,
+                "5": 18.6,
+                "6": 12.4,
+                "7": 19.4,
+                "8": 23.3,
+                "9": 5.4,
+                "11": 9.4,
+                "12": 8.4
               },
-              "season_points": 42.32,
-              "games_played": 4,
-              "ppg": 10.58,
-              "recent_ppg": 13.49,
-              "status": "OUT"
+              "season_points": 105.6,
+              "games_played": 8,
+              "ppg": 13.2,
+              "recent_ppg": 7.73,
+              "status": "BYE"
             },
             {
               "player_id": "13274",
@@ -12173,11 +12273,11 @@
           "alert_count": 1,
           "alerts": [
             {
-              "slot": "RB",
-              "player_name": "Braelon Allen",
-              "status": "BYE",
-              "detail": "Bye week",
-              "suggested_swap": "Quinshon Judkins"
+              "slot": "WR",
+              "player_name": "Mike Evans",
+              "status": "QUESTIONABLE",
+              "detail": "Achilles",
+              "suggested_swap": "Jaylen Waddle"
             }
           ],
           "waiver_suggestions": [
