@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:09:18.902133+00:00",
+  "generated_at": "2026-12-04T20:29:52.182292+00:00",
   "current_week": 13,
   "season": "2026",
   "leagues": [
@@ -588,8 +588,8 @@
               "position": "QB",
               "team": "CIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
               "search_rank": 15,
               "weekly_points": {
                 "1": 13.16,
@@ -610,7 +610,31 @@
               "games_played": 13,
               "ppg": 22.18,
               "recent_ppg": 13.68,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "9758",
+                "name": "C.J. Stroud",
+                "position": "QB",
+                "team": "HOU",
+                "bye_week": 8,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 102,
+                "weekly_points": {
+                  "6": 25.98,
+                  "7": 17.52,
+                  "8": 0.0,
+                  "9": 48.36,
+                  "10": 21.44,
+                  "11": 24.46,
+                  "12": 24.54,
+                  "13": 0.0
+                },
+                "season_points": 162.3,
+                "games_played": 8,
+                "ppg": 20.29,
+                "recent_ppg": 16.33
+              }
             },
             {
               "slot": "RB",
@@ -619,8 +643,8 @@
               "position": "RB",
               "team": "BUF",
               "bye_week": 7,
-              "injury_status": "Questionable",
-              "injury_body_part": "Illness",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 5,
               "weekly_points": {
                 "1": 9.9,
@@ -641,28 +665,7 @@
               "games_played": 13,
               "ppg": 16.14,
               "recent_ppg": 12.23,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "13337",
-                "name": "Emmett Johnson",
-                "position": "RB",
-                "team": "KC",
-                "bye_week": 5,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 113,
-                "weekly_points": {
-                  "3": 1.7,
-                  "9": 9.4,
-                  "11": 24.3,
-                  "12": 19.6,
-                  "13": 6.0
-                },
-                "season_points": 61.0,
-                "games_played": 5,
-                "ppg": 12.2,
-                "recent_ppg": 16.63
-              }
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -1086,11 +1089,11 @@
           "alert_count": 3,
           "alerts": [
             {
-              "slot": "RB",
-              "player_name": "James Cook III",
+              "slot": "QB",
+              "player_name": "Joe Burrow",
               "status": "QUESTIONABLE",
-              "detail": "Illness",
-              "suggested_swap": "Emmett Johnson"
+              "detail": "Ankle",
+              "suggested_swap": "C.J. Stroud"
             },
             {
               "slot": "RB",
@@ -1650,8 +1653,8 @@
               "position": "WR",
               "team": "PIT",
               "bye_week": 9,
-              "injury_status": "Questionable",
-              "injury_body_part": "Groin",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 73,
               "weekly_points": {
                 "1": 8.0,
@@ -1669,7 +1672,7 @@
               "games_played": 10,
               "ppg": 7.85,
               "recent_ppg": 4.6,
-              "status": "QUESTIONABLE"
+              "status": "OK"
             },
             {
               "player_id": "5872",
@@ -5358,8 +5361,8 @@
               "position": "WR",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": "Questionable",
-              "injury_body_part": "Hamstring",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 111,
               "weekly_points": {
                 "8": 6.7,
@@ -5371,36 +5374,7 @@
               "games_played": 4,
               "ppg": 10.05,
               "recent_ppg": 11.17,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "12514",
-                "name": "Emeka Egbuka",
-                "position": "WR",
-                "team": "TB",
-                "bye_week": 10,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 38,
-                "weekly_points": {
-                  "1": 11.3,
-                  "2": 10.3,
-                  "3": 11.2,
-                  "4": 3.3,
-                  "5": 17.2,
-                  "6": 17.8,
-                  "7": 0.0,
-                  "8": 0.0,
-                  "9": 6.9,
-                  "10": 0.0,
-                  "11": 3.8,
-                  "12": 20.4,
-                  "13": 0.0
-                },
-                "season_points": 102.2,
-                "games_played": 13,
-                "ppg": 7.86,
-                "recent_ppg": 8.07
-              }
+              "status": "OK"
             },
             {
               "slot": "K",
@@ -5626,7 +5600,7 @@
               "status": "OK"
             }
           ],
-          "alert_count": 3,
+          "alert_count": 2,
           "alerts": [
             {
               "slot": "WR",
@@ -5640,13 +5614,6 @@
               "player_name": "Bhayshul Tuten",
               "status": "QUESTIONABLE",
               "detail": "Ankle",
-              "suggested_swap": "Emeka Egbuka"
-            },
-            {
-              "slot": "FLEX",
-              "player_name": "KC Concepcion Jr.",
-              "status": "QUESTIONABLE",
-              "detail": "Hamstring",
               "suggested_swap": "Emeka Egbuka"
             }
           ],
@@ -7653,8 +7620,8 @@
               "position": "QB",
               "team": "CIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Ankle",
               "search_rank": 15,
               "weekly_points": {
                 "1": 15.16,
@@ -7675,7 +7642,34 @@
               "games_played": 13,
               "ppg": 21.33,
               "recent_ppg": 13.01,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "3163",
+                "name": "Jared Goff",
+                "position": "QB",
+                "team": "DET",
+                "bye_week": 6,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 62,
+                "weekly_points": {
+                  "3": 19.36,
+                  "4": 20.48,
+                  "5": 28.94,
+                  "6": 0.0,
+                  "7": 18.02,
+                  "8": 10.04,
+                  "9": 6.3,
+                  "10": 22.42,
+                  "11": 20.36,
+                  "12": 16.82,
+                  "13": 0.0
+                },
+                "season_points": 162.74,
+                "games_played": 11,
+                "ppg": 14.79,
+                "recent_ppg": 12.39
+              }
             },
             {
               "slot": "RB",
@@ -8079,8 +8073,15 @@
               "status": "BYE"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 3,
           "alerts": [
+            {
+              "slot": "QB",
+              "player_name": "Joe Burrow",
+              "status": "QUESTIONABLE",
+              "detail": "Ankle",
+              "suggested_swap": "Jared Goff"
+            },
             {
               "slot": "TE",
               "player_name": "Harold Fannin Jr.",
@@ -9646,8 +9647,8 @@
               "position": "RB",
               "team": "BUF",
               "bye_week": 7,
-              "injury_status": "Questionable",
-              "injury_body_part": "Illness",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 5,
               "weekly_points": {
                 "1": 9.9,
@@ -9668,8 +9669,7 @@
               "games_played": 13,
               "ppg": 15.91,
               "recent_ppg": 12.23,
-              "status": "QUESTIONABLE",
-              "suggested_swap": null
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -10077,15 +10077,8 @@
               "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
-            {
-              "slot": "RB",
-              "player_name": "James Cook III",
-              "status": "QUESTIONABLE",
-              "detail": "Illness",
-              "suggested_swap": null
-            },
             {
               "slot": "WR",
               "player_name": "DeVonta Smith",
@@ -10408,8 +10401,8 @@
               "position": "WR",
               "team": "PIT",
               "bye_week": 9,
-              "injury_status": "Questionable",
-              "injury_body_part": "Groin",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 73,
               "weekly_points": {
                 "1": 8.0,
@@ -10429,26 +10422,7 @@
               "games_played": 12,
               "ppg": 7.88,
               "recent_ppg": 5.53,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "1479",
-                "name": "Keenan Allen",
-                "position": "WR",
-                "team": "SF",
-                "bye_week": 8,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 180,
-                "weekly_points": {
-                  "7": 6.1,
-                  "9": 6.6,
-                  "13": 0.0
-                },
-                "season_points": 12.7,
-                "games_played": 3,
-                "ppg": 4.23,
-                "recent_ppg": 4.23
-              }
+              "status": "OK"
             },
             {
               "slot": "TE",
@@ -10737,7 +10711,7 @@
               "status": "OUT"
             }
           ],
-          "alert_count": 3,
+          "alert_count": 2,
           "alerts": [
             {
               "slot": "QB",
@@ -10745,13 +10719,6 @@
               "status": "QUESTIONABLE",
               "detail": "Ankle",
               "suggested_swap": null
-            },
-            {
-              "slot": "WR",
-              "player_name": "DK Metcalf",
-              "status": "QUESTIONABLE",
-              "detail": "Groin",
-              "suggested_swap": "Keenan Allen"
             },
             {
               "slot": "FLEX",
@@ -11041,8 +11008,8 @@
               "position": "WR",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": "Questionable",
-              "injury_body_part": "Hamstring",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 111,
               "weekly_points": {
                 "1": 7.8,
@@ -11059,35 +11026,7 @@
               "games_played": 9,
               "ppg": 7.33,
               "recent_ppg": 3.77,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "11646",
-                "name": "Jalen Coker",
-                "position": "WR",
-                "team": "CAR",
-                "bye_week": 5,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 132,
-                "weekly_points": {
-                  "2": 14.6,
-                  "3": 3.8,
-                  "4": 0.0,
-                  "5": 0.0,
-                  "6": 15.7,
-                  "7": 1.9,
-                  "8": 9.6,
-                  "9": 6.6,
-                  "10": 0.3,
-                  "11": 8.7,
-                  "12": 28.2,
-                  "13": 0.0
-                },
-                "season_points": 89.4,
-                "games_played": 12,
-                "ppg": 7.45,
-                "recent_ppg": 12.3
-              }
+              "status": "OK"
             },
             {
               "slot": "WR",
@@ -11402,16 +11341,8 @@
               "status": "BYE"
             }
           ],
-          "alert_count": 1,
-          "alerts": [
-            {
-              "slot": "WR",
-              "player_name": "KC Concepcion Jr.",
-              "status": "QUESTIONABLE",
-              "detail": "Hamstring",
-              "suggested_swap": "Jalen Coker"
-            }
-          ],
+          "alert_count": 0,
+          "alerts": [],
           "waiver_suggestions": [
             {
               "player_id": "12522",
