@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:41:07.912414+00:00",
+  "generated_at": "2026-12-07T07:01:39.306389+00:00",
   "current_week": 13,
   "season": "2026",
   "leagues": [
@@ -36,12 +36,12 @@
               "injury_body_part": null,
               "search_rank": 503,
               "weekly_points": {
-                "13": 6.42
+                "13": 11.8
               },
-              "season_points": 6.42,
+              "season_points": 11.8,
               "games_played": 1,
-              "ppg": 6.42,
-              "recent_ppg": 6.42,
+              "ppg": 11.8,
+              "recent_ppg": 11.8,
               "status": "OK"
             },
             {
@@ -67,12 +67,12 @@
                 "10": 9.1,
                 "11": 4.9,
                 "12": 5.6,
-                "13": 0.0
+                "13": 11.7
               },
-              "season_points": 166.4,
+              "season_points": 178.1,
               "games_played": 13,
-              "ppg": 12.8,
-              "recent_ppg": 3.5,
+              "ppg": 13.7,
+              "recent_ppg": 7.4,
               "status": "OK"
             },
             {
@@ -129,12 +129,12 @@
                 "10": 16.4,
                 "11": 13.7,
                 "12": 15.4,
-                "13": 29.0
+                "13": 43.9
               },
-              "season_points": 169.7,
+              "season_points": 184.6,
               "games_played": 13,
-              "ppg": 13.05,
-              "recent_ppg": 19.37,
+              "ppg": 14.2,
+              "recent_ppg": 24.33,
               "status": "OK"
             },
             {
@@ -252,12 +252,12 @@
                 "10": 0.3,
                 "11": 8.7,
                 "12": 28.2,
-                "13": 0.0
+                "13": 2.0
               },
-              "season_points": 126.2,
+              "season_points": 128.2,
               "games_played": 13,
-              "ppg": 9.71,
-              "recent_ppg": 12.3,
+              "ppg": 9.86,
+              "recent_ppg": 12.97,
               "status": "OK"
             },
             {
@@ -361,12 +361,12 @@
                 "10": 0.0,
                 "11": 11.5,
                 "12": 18.3,
-                "13": 5.6
+                "13": 10.8
               },
-              "season_points": 60.2,
+              "season_points": 65.4,
               "games_played": 7,
-              "ppg": 8.6,
-              "recent_ppg": 11.8,
+              "ppg": 9.34,
+              "recent_ppg": 13.53,
               "status": "OK"
             },
             {
@@ -375,8 +375,8 @@
               "position": "RB",
               "team": "PIT",
               "bye_week": 9,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Out",
+              "injury_body_part": "Concussion",
               "search_rank": 65,
               "weekly_points": {
                 "1": 4.1,
@@ -385,45 +385,49 @@
                 "10": 5.4,
                 "11": 7.4,
                 "12": 6.4,
-                "13": 0.0
+                "13": 0.3
               },
-              "season_points": 29.7,
+              "season_points": 30.0,
               "games_played": 7,
-              "ppg": 4.24,
-              "recent_ppg": 4.6,
-              "status": "OK"
+              "ppg": 4.29,
+              "recent_ppg": 4.7,
+              "status": "OUT"
             }
           ],
           "alert_count": 0,
           "alerts": [],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": {
                 "name": "Joe Milton",
-                "ppg": 6.42,
-                "recent_ppg": 6.42
+                "ppg": 11.8,
+                "recent_ppg": 11.8
               },
               "status": "OK"
             },
@@ -486,45 +490,45 @@
               "ppg": 8.75,
               "recent_ppg": 13.63,
               "drop_candidate": {
-                "name": "Jaylen Warren",
-                "ppg": 12.8,
-                "recent_ppg": 3.5
+                "name": "Rico Dowdle",
+                "ppg": 4.29,
+                "recent_ppg": 4.7
               },
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Drew Stevens",
                 "ppg": 10.0,
                 "recent_ppg": 10.0
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -547,12 +551,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
                 "name": "Sam Roush",
                 "ppg": 0.0,
@@ -574,9 +578,9 @@
             "10": 114.12,
             "11": 123.3,
             "12": 164.36,
-            "13": 87.52
+            "13": 121.5
           },
-          "season_points": 1655.44
+          "season_points": 1689.42
         },
         {
           "roster_id": 10,
@@ -637,12 +641,12 @@
                 "10": 24.7,
                 "11": 17.2,
                 "12": 19.5,
-                "13": 1.9
+                "13": 14.3
               },
-              "season_points": 211.7,
+              "season_points": 224.1,
               "games_played": 13,
-              "ppg": 16.28,
-              "recent_ppg": 12.87,
+              "ppg": 17.24,
+              "recent_ppg": 17.0,
               "status": "OK"
             },
             {
@@ -668,12 +672,12 @@
                 "10": 0.0,
                 "11": 13.5,
                 "12": 0.7,
-                "13": 22.5
+                "13": 24.8
               },
-              "season_points": 95.4,
+              "season_points": 97.7,
               "games_played": 13,
-              "ppg": 7.34,
-              "recent_ppg": 12.23,
+              "ppg": 7.52,
+              "recent_ppg": 13.0,
               "status": "OK"
             },
             {
@@ -832,25 +836,28 @@
               "recent_ppg": 13.23,
               "status": "QUESTIONABLE",
               "suggested_swap": {
-                "player_id": "13337",
-                "name": "Emmett Johnson",
-                "position": "RB",
-                "team": "KC",
-                "bye_week": 5,
+                "player_id": "9758",
+                "name": "C.J. Stroud",
+                "position": "QB",
+                "team": "HOU",
+                "bye_week": 8,
                 "injury_status": null,
                 "injury_body_part": null,
-                "search_rank": 113,
+                "search_rank": 102,
                 "weekly_points": {
-                  "3": 1.7,
-                  "9": 9.4,
-                  "11": 24.3,
-                  "12": 19.6,
-                  "13": 6.0
+                  "6": 25.98,
+                  "7": 17.52,
+                  "8": 0.0,
+                  "9": 48.36,
+                  "10": 21.44,
+                  "11": 24.46,
+                  "12": 24.54,
+                  "13": 13.82
                 },
-                "season_points": 61.0,
-                "games_played": 5,
-                "ppg": 12.2,
-                "recent_ppg": 16.63
+                "season_points": 176.12,
+                "games_played": 8,
+                "ppg": 22.02,
+                "recent_ppg": 20.94
               }
             },
             {
@@ -869,12 +876,12 @@
                 "10": 7.0,
                 "11": 17.0,
                 "12": 11.0,
-                "13": 1.0
+                "13": 7.0
               },
-              "season_points": 65.0,
+              "season_points": 71.0,
               "games_played": 6,
-              "ppg": 10.83,
-              "recent_ppg": 9.67,
+              "ppg": 11.83,
+              "recent_ppg": 11.67,
               "status": "OK"
             },
             {
@@ -899,12 +906,12 @@
                 "10": 7.0,
                 "11": 16.0,
                 "12": 3.0,
-                "13": 0.0
+                "13": 7.0
               },
-              "season_points": 87.0,
+              "season_points": 94.0,
               "games_played": 12,
-              "ppg": 7.25,
-              "recent_ppg": 6.33,
+              "ppg": 7.83,
+              "recent_ppg": 8.67,
               "status": "OK"
             }
           ],
@@ -1055,12 +1062,12 @@
                 "10": 21.44,
                 "11": 24.46,
                 "12": 24.54,
-                "13": 0.0
+                "13": 13.82
               },
-              "season_points": 162.3,
+              "season_points": 176.12,
               "games_played": 8,
-              "ppg": 20.29,
-              "recent_ppg": 16.33,
+              "ppg": 22.02,
+              "recent_ppg": 20.94,
               "status": "OK"
             }
           ],
@@ -1078,37 +1085,41 @@
               "player_name": "Jameson Williams",
               "status": "QUESTIONABLE",
               "detail": "Arm",
-              "suggested_swap": "Emmett Johnson"
+              "suggested_swap": "C.J. Stroud"
             }
           ],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": {
-                "name": "C.J. Stroud",
-                "ppg": 20.29,
-                "recent_ppg": 16.33
+                "name": "Joe Burrow",
+                "ppg": 23.04,
+                "recent_ppg": 17.43
               },
               "status": "OK"
             },
@@ -1178,38 +1189,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Tyler Bass",
-                "ppg": 10.83,
-                "recent_ppg": 9.67
+                "ppg": 11.83,
+                "recent_ppg": 11.67
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -1232,12 +1243,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
                 "name": "Mark Andrews",
                 "ppg": 3.2,
@@ -1259,9 +1270,9 @@
             "10": 165.06,
             "11": 124.6,
             "12": 106.84,
-            "13": 90.04
+            "13": 117.74
           },
-          "season_points": 1727.94
+          "season_points": 1755.64
         },
         {
           "roster_id": 7,
@@ -1410,12 +1421,12 @@
                 "10": 24.4,
                 "11": 15.8,
                 "12": 16.2,
-                "13": 0.0
+                "13": 4.5
               },
-              "season_points": 148.0,
+              "season_points": 152.5,
               "games_played": 13,
-              "ppg": 11.38,
-              "recent_ppg": 10.67,
+              "ppg": 11.73,
+              "recent_ppg": 12.17,
               "status": "OK"
             },
             {
@@ -1441,12 +1452,12 @@
                 "10": 8.7,
                 "11": 14.8,
                 "12": 18.7,
-                "13": 12.3
+                "13": 13.4
               },
-              "season_points": 217.3,
+              "season_points": 218.4,
               "games_played": 13,
-              "ppg": 16.72,
-              "recent_ppg": 15.27,
+              "ppg": 16.8,
+              "recent_ppg": 15.63,
               "status": "OK"
             },
             {
@@ -1554,12 +1565,12 @@
                 "4": 5.0,
                 "10": 14.0,
                 "11": 10.0,
-                "13": 3.0
+                "13": 6.0
               },
-              "season_points": 32.0,
+              "season_points": 35.0,
               "games_played": 4,
-              "ppg": 8.0,
-              "recent_ppg": 9.0,
+              "ppg": 8.75,
+              "recent_ppg": 10.0,
               "status": "OK"
             }
           ],
@@ -1585,12 +1596,12 @@
                 "10": 12.5,
                 "11": 11.3,
                 "12": 14.0,
-                "13": 3.5
+                "13": 16.8
               },
-              "season_points": 114.2,
+              "season_points": 127.5,
               "games_played": 12,
-              "ppg": 9.52,
-              "recent_ppg": 9.6,
+              "ppg": 10.62,
+              "recent_ppg": 14.03,
               "status": "OK"
             },
             {
@@ -1612,12 +1623,12 @@
                 "10": 15.4,
                 "11": 1.2,
                 "12": 12.6,
-                "13": 0.0
+                "13": 9.9
               },
-              "season_points": 78.5,
+              "season_points": 88.4,
               "games_played": 10,
-              "ppg": 7.85,
-              "recent_ppg": 4.6,
+              "ppg": 8.84,
+              "recent_ppg": 7.9,
               "status": "OK"
             },
             {
@@ -1671,12 +1682,12 @@
                 "10": 7.5,
                 "11": 15.3,
                 "12": 6.3,
-                "13": 17.7
+                "13": 23.0
               },
-              "season_points": 114.0,
+              "season_points": 119.3,
               "games_played": 12,
-              "ppg": 9.5,
-              "recent_ppg": 13.1,
+              "ppg": 9.94,
+              "recent_ppg": 14.87,
               "status": "OK"
             }
           ],
@@ -1691,6 +1702,40 @@
             }
           ],
           "waiver_suggestions": [
+            {
+              "player_id": "9228",
+              "name": "Bryce Young",
+              "position": "QB",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 130,
+              "weekly_points": {
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
+              },
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
+              "drop_candidate": {
+                "name": "Jayden Daniels",
+                "ppg": 8.42,
+                "recent_ppg": 8.85
+              },
+              "status": "OK"
+            },
             {
               "player_id": "4943",
               "name": "Sam Darnold",
@@ -1714,33 +1759,6 @@
               "games_played": 8,
               "ppg": 15.79,
               "recent_ppg": 19.85,
-              "drop_candidate": {
-                "name": "Jayden Daniels",
-                "ppg": 8.42,
-                "recent_ppg": 8.85
-              },
-              "status": "OK"
-            },
-            {
-              "player_id": "12524",
-              "name": "Shedeur Sanders",
-              "position": "QB",
-              "team": "CLE",
-              "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 227,
-              "weekly_points": {
-                "3": 0.0,
-                "8": 0.08,
-                "9": 29.68,
-                "12": 0.0,
-                "13": 27.86
-              },
-              "season_points": 57.62,
-              "games_played": 5,
-              "ppg": 11.52,
-              "recent_ppg": 19.18,
               "drop_candidate": null,
               "status": "OK"
             },
@@ -1770,8 +1788,8 @@
               "recent_ppg": 16.47,
               "drop_candidate": {
                 "name": "DK Metcalf",
-                "ppg": 7.85,
-                "recent_ppg": 4.6
+                "ppg": 8.84,
+                "recent_ppg": 7.9
               },
               "status": "OUT"
             },
@@ -1810,38 +1828,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Evan McPherson",
                 "ppg": 6.82,
                 "recent_ppg": 7.33
               },
-              "status": "BYE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -1857,9 +1875,9 @@
             "10": 156.72,
             "11": 126.26,
             "12": 145.4,
-            "13": 64.3
+            "13": 72.9
           },
-          "season_points": 1769.6
+          "season_points": 1778.2
         },
         {
           "roster_id": 8,
@@ -1946,12 +1964,12 @@
                   "9": 0.0,
                   "11": 15.4,
                   "12": 6.9,
-                  "13": 0.0
+                  "13": 7.9
                 },
-                "season_points": 67.8,
+                "season_points": 75.7,
                 "games_played": 12,
-                "ppg": 5.65,
-                "recent_ppg": 7.43
+                "ppg": 6.31,
+                "recent_ppg": 10.07
               }
             },
             {
@@ -2039,12 +2057,12 @@
                 "10": 6.5,
                 "11": 19.1,
                 "12": 13.7,
-                "13": 2.7
+                "13": 22.4
               },
-              "season_points": 166.5,
+              "season_points": 186.2,
               "games_played": 13,
-              "ppg": 12.81,
-              "recent_ppg": 11.83,
+              "ppg": 14.32,
+              "recent_ppg": 18.4,
               "status": "OK"
             },
             {
@@ -2123,12 +2141,12 @@
                 "8": 14.9,
                 "9": 3.2,
                 "12": 10.3,
-                "13": 10.4
+                "13": 10.6
               },
-              "season_points": 102.7,
+              "season_points": 102.9,
               "games_played": 11,
-              "ppg": 9.34,
-              "recent_ppg": 7.97,
+              "ppg": 9.35,
+              "recent_ppg": 8.03,
               "status": "OK"
             },
             {
@@ -2210,12 +2228,12 @@
                 "10": 0.0,
                 "11": 0.0,
                 "12": 0.0,
-                "13": 0.6
+                "13": 2.8
               },
-              "season_points": 9.9,
+              "season_points": 12.1,
               "games_played": 13,
-              "ppg": 0.76,
-              "recent_ppg": 0.2,
+              "ppg": 0.93,
+              "recent_ppg": 0.93,
               "status": "OK"
             },
             {
@@ -2269,12 +2287,12 @@
                 "9": 0.0,
                 "11": 15.4,
                 "12": 6.9,
-                "13": 0.0
+                "13": 7.9
               },
-              "season_points": 67.8,
+              "season_points": 75.7,
               "games_played": 12,
-              "ppg": 5.65,
-              "recent_ppg": 7.43,
+              "ppg": 6.31,
+              "recent_ppg": 10.07,
               "status": "OK"
             },
             {
@@ -2349,28 +2367,32 @@
           ],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": {
                 "name": "Trevor Lawrence",
                 "ppg": 17.71,
@@ -2444,38 +2466,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Cam Little",
                 "ppg": 9.67,
                 "recent_ppg": 10.0
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -2498,12 +2520,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
                 "name": "Kyle Pitts Sr.",
                 "ppg": 3.22,
@@ -2525,9 +2547,9 @@
             "10": 204.76,
             "11": 141.6,
             "12": 120.52,
-            "13": 96.52
+            "13": 116.42
           },
-          "season_points": 1839.86
+          "season_points": 1859.76
         },
         {
           "roster_id": 9,
@@ -2610,12 +2632,12 @@
                 "7": 7.9,
                 "9": 6.6,
                 "10": 1.4,
-                "13": 14.0
+                "13": 21.8
               },
-              "season_points": 39.3,
+              "season_points": 47.1,
               "games_played": 6,
-              "ppg": 6.55,
-              "recent_ppg": 7.33,
+              "ppg": 7.85,
+              "recent_ppg": 9.93,
               "status": "OK"
             },
             {
@@ -2763,12 +2785,12 @@
                 "10": 7.8,
                 "11": 0.0,
                 "12": 3.3,
-                "13": 4.6
+                "13": 14.1
               },
-              "season_points": 100.6,
+              "season_points": 110.1,
               "games_played": 13,
-              "ppg": 7.74,
-              "recent_ppg": 2.63,
+              "ppg": 8.47,
+              "recent_ppg": 5.8,
               "status": "OK"
             },
             {
@@ -2957,28 +2979,32 @@
           ],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": {
                 "name": "Matthew Stafford",
                 "ppg": 13.06,
@@ -3052,38 +3078,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Jake Bates",
                 "ppg": 7.29,
                 "recent_ppg": 6.67
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -3106,16 +3132,16 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
-                "name": "Dalton Kincaid",
-                "ppg": 7.74,
-                "recent_ppg": 2.63
+                "name": "Tyler Warren",
+                "ppg": 7.85,
+                "recent_ppg": 5.17
               },
               "status": "OK"
             }
@@ -3133,9 +3159,9 @@
             "10": 85.88,
             "11": 125.38,
             "12": 135.92,
-            "13": 116.24
+            "13": 133.54
           },
-          "season_points": 1679.86
+          "season_points": 1697.16
         },
         {
           "roster_id": 2,
@@ -3149,8 +3175,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 38.26,
@@ -3171,7 +3197,8 @@
               "games_played": 13,
               "ppg": 15.01,
               "recent_ppg": 23.93,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": null
             },
             {
               "slot": "RB",
@@ -3220,12 +3247,12 @@
                 "4": 19.3,
                 "5": 0.7,
                 "7": 17.0,
-                "13": 6.2
+                "13": 17.6
               },
-              "season_points": 51.3,
+              "season_points": 62.7,
               "games_played": 6,
-              "ppg": 8.55,
-              "recent_ppg": 7.97,
+              "ppg": 10.45,
+              "recent_ppg": 11.77,
               "status": "OK"
             },
             {
@@ -3242,12 +3269,12 @@
                 "10": 5.1,
                 "11": 5.7,
                 "12": 10.4,
-                "13": 0.0
+                "13": 6.5
               },
-              "season_points": 21.2,
+              "season_points": 27.7,
               "games_played": 4,
-              "ppg": 5.3,
-              "recent_ppg": 5.37,
+              "ppg": 6.92,
+              "recent_ppg": 7.53,
               "status": "QUESTIONABLE",
               "suggested_swap": null
             },
@@ -3382,12 +3409,12 @@
                 "10": 12.0,
                 "11": 3.0,
                 "12": 4.0,
-                "13": 6.0
+                "13": 13.0
               },
-              "season_points": 114.0,
+              "season_points": 121.0,
               "games_played": 13,
-              "ppg": 8.77,
-              "recent_ppg": 4.33,
+              "ppg": 9.31,
+              "recent_ppg": 6.67,
               "status": "OK"
             },
             {
@@ -3412,12 +3439,12 @@
                 "10": 21.0,
                 "11": 0.0,
                 "12": 21.0,
-                "13": 11.0
+                "13": 5.0
               },
-              "season_points": 128.0,
+              "season_points": 122.0,
               "games_played": 12,
-              "ppg": 10.67,
-              "recent_ppg": 10.67,
+              "ppg": 10.17,
+              "recent_ppg": 8.67,
               "status": "OK"
             }
           ],
@@ -3570,8 +3597,15 @@
               "status": "BYE"
             }
           ],
-          "alert_count": 1,
+          "alert_count": 2,
           "alerts": [
+            {
+              "slot": "QB",
+              "player_name": "Caleb Williams",
+              "status": "QUESTIONABLE",
+              "detail": "Finger",
+              "suggested_swap": null
+            },
             {
               "slot": "WR",
               "player_name": "Tank Dell",
@@ -3582,28 +3616,32 @@
           ],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": null,
               "status": "OK"
             },
@@ -3673,38 +3711,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Will Reichard",
-                "ppg": 8.77,
-                "recent_ppg": 4.33
+                "ppg": 9.31,
+                "recent_ppg": 6.67
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -3727,12 +3765,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
                 "name": "Tucker Kraft",
                 "ppg": 7.72,
@@ -3754,9 +3792,9 @@
             "10": 96.9,
             "11": 84.44,
             "12": 149.2,
-            "13": 112.26
+            "13": 131.16
           },
-          "season_points": 1780.4
+          "season_points": 1799.3
         },
         {
           "roster_id": 5,
@@ -3812,12 +3850,12 @@
                 "10": 34.2,
                 "11": 26.0,
                 "12": 44.0,
-                "13": 4.0
+                "13": 13.2
               },
-              "season_points": 254.8,
+              "season_points": 264.0,
               "games_played": 13,
-              "ppg": 19.6,
-              "recent_ppg": 24.67,
+              "ppg": 20.31,
+              "recent_ppg": 27.73,
               "status": "OK"
             },
             {
@@ -3903,12 +3941,12 @@
                   "10": 20.4,
                   "11": 23.1,
                   "12": 3.5,
-                  "13": 1.8
+                  "13": 7.5
                 },
-                "season_points": 109.3,
+                "season_points": 115.0,
                 "games_played": 13,
-                "ppg": 8.41,
-                "recent_ppg": 9.47
+                "ppg": 8.85,
+                "recent_ppg": 11.37
               }
             },
             {
@@ -4045,12 +4083,12 @@
                 "10": 7.0,
                 "11": 6.0,
                 "12": 17.0,
-                "13": 0.0
+                "13": 3.0
               },
-              "season_points": 122.0,
+              "season_points": 125.0,
               "games_played": 13,
-              "ppg": 9.38,
-              "recent_ppg": 7.67,
+              "ppg": 9.62,
+              "recent_ppg": 8.67,
               "status": "OK"
             },
             {
@@ -4209,12 +4247,12 @@
                 "10": 20.4,
                 "11": 23.1,
                 "12": 3.5,
-                "13": 1.8
+                "13": 7.5
               },
-              "season_points": 109.3,
+              "season_points": 115.0,
               "games_played": 13,
-              "ppg": 8.41,
-              "recent_ppg": 9.47,
+              "ppg": 8.85,
+              "recent_ppg": 11.37,
               "status": "OK"
             }
           ],
@@ -4230,28 +4268,32 @@
           ],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": {
                 "name": "Jordan Love",
                 "ppg": 19.51,
@@ -4325,38 +4367,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Ka'imi Fairbairn",
-                "ppg": 9.38,
-                "recent_ppg": 7.67
+                "ppg": 9.62,
+                "recent_ppg": 8.67
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -4379,12 +4421,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
                 "name": "Mike Gesicki",
                 "ppg": 3.9,
@@ -4406,9 +4448,9 @@
             "10": 165.9,
             "11": 132.66,
             "12": 153.62,
-            "13": 109.26
+            "13": 121.46
           },
-          "season_points": 1763.36
+          "season_points": 1775.56
         },
         {
           "roster_id": 6,
@@ -4526,12 +4568,12 @@
                 "10": 0.0,
                 "11": 34.9,
                 "12": 15.2,
-                "13": 5.3
+                "13": 16.3
               },
-              "season_points": 103.5,
+              "season_points": 114.5,
               "games_played": 11,
-              "ppg": 9.41,
-              "recent_ppg": 18.47,
+              "ppg": 10.41,
+              "recent_ppg": 22.13,
               "status": "OK"
             },
             {
@@ -4557,12 +4599,12 @@
                 "10": 0.0,
                 "11": 9.1,
                 "12": 47.0,
-                "13": 10.9
+                "13": 16.0
               },
-              "season_points": 136.0,
+              "season_points": 141.1,
               "games_played": 13,
-              "ppg": 10.46,
-              "recent_ppg": 22.33,
+              "ppg": 10.85,
+              "recent_ppg": 24.03,
               "status": "OK"
             },
             {
@@ -4650,12 +4692,12 @@
                 "10": 1.5,
                 "11": 0.0,
                 "12": 42.0,
-                "13": 6.0
+                "13": 15.6
               },
-              "season_points": 164.2,
+              "season_points": 173.8,
               "games_played": 13,
-              "ppg": 12.63,
-              "recent_ppg": 16.0,
+              "ppg": 13.37,
+              "recent_ppg": 19.2,
               "status": "OK"
             },
             {
@@ -4681,12 +4723,12 @@
                 "10": 5.9,
                 "11": 4.7,
                 "12": 13.5,
-                "13": 7.5
+                "13": 11.5
               },
-              "season_points": 58.5,
+              "season_points": 62.5,
               "games_played": 13,
-              "ppg": 4.5,
-              "recent_ppg": 8.57,
+              "ppg": 4.81,
+              "recent_ppg": 9.9,
               "status": "OK"
             },
             {
@@ -4776,19 +4818,19 @@
               "position": "WR",
               "team": "HOU",
               "bye_week": 8,
-              "injury_status": "Questionable",
-              "injury_body_part": "Hamstring",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 73,
               "weekly_points": {
                 "6": 6.4,
                 "7": 7.6,
-                "13": 0.0
+                "13": 8.8
               },
-              "season_points": 14.0,
+              "season_points": 22.8,
               "games_played": 3,
-              "ppg": 4.67,
-              "recent_ppg": 4.67,
-              "status": "QUESTIONABLE"
+              "ppg": 7.6,
+              "recent_ppg": 7.6,
+              "status": "OK"
             },
             {
               "player_id": "12522",
@@ -4850,28 +4892,32 @@
           ],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": null,
               "status": "OK"
             },
@@ -4901,8 +4947,8 @@
               "recent_ppg": 16.47,
               "drop_candidate": {
                 "name": "Marvin Harrison Jr.",
-                "ppg": 4.67,
-                "recent_ppg": 4.67
+                "ppg": 7.6,
+                "recent_ppg": 7.6
               },
               "status": "OUT"
             },
@@ -4941,38 +4987,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Jason Myers",
                 "ppg": 6.6,
                 "recent_ppg": 2.67
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -4995,12 +5041,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
                 "name": "Brock Bowers",
                 "ppg": 11.52,
@@ -5022,9 +5068,9 @@
             "10": 198.22,
             "11": 179.0,
             "12": 223.84,
-            "13": 72.9
+            "13": 102.6
           },
-          "season_points": 1963.9
+          "season_points": 1993.6
         },
         {
           "roster_id": 1,
@@ -5314,12 +5360,12 @@
                 "9": 9.0,
                 "10": 0.0,
                 "11": 16.0,
-                "13": 8.0
+                "13": 9.0
               },
-              "season_points": 82.0,
+              "season_points": 83.0,
               "games_played": 9,
-              "ppg": 9.11,
-              "recent_ppg": 8.0,
+              "ppg": 9.22,
+              "recent_ppg": 8.33,
               "status": "OK"
             }
           ],
@@ -5500,6 +5546,40 @@
           ],
           "waiver_suggestions": [
             {
+              "player_id": "9228",
+              "name": "Bryce Young",
+              "position": "QB",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 130,
+              "weekly_points": {
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
+              },
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
+              "drop_candidate": {
+                "name": "Lamar Jackson",
+                "ppg": 6.93,
+                "recent_ppg": 0.0
+              },
+              "status": "OK"
+            },
+            {
               "player_id": "4943",
               "name": "Sam Darnold",
               "position": "QB",
@@ -5522,33 +5602,6 @@
               "games_played": 8,
               "ppg": 15.79,
               "recent_ppg": 19.85,
-              "drop_candidate": {
-                "name": "Lamar Jackson",
-                "ppg": 6.93,
-                "recent_ppg": 0.0
-              },
-              "status": "OK"
-            },
-            {
-              "player_id": "12524",
-              "name": "Shedeur Sanders",
-              "position": "QB",
-              "team": "CLE",
-              "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 227,
-              "weekly_points": {
-                "3": 0.0,
-                "8": 0.08,
-                "9": 29.68,
-                "12": 0.0,
-                "13": 27.86
-              },
-              "season_points": 57.62,
-              "games_played": 5,
-              "ppg": 11.52,
-              "recent_ppg": 19.18,
               "drop_candidate": null,
               "status": "OK"
             },
@@ -5618,38 +5671,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Brandon Aubrey",
                 "ppg": 8.38,
                 "recent_ppg": 6.33
               },
-              "status": "BYE"
+              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -5665,9 +5718,9 @@
             "10": 149.02,
             "11": 134.36,
             "12": 141.06,
-            "13": 104.9
+            "13": 105.9
           },
-          "season_points": 1680.8
+          "season_points": 1681.8
         },
         {
           "roster_id": 3,
@@ -5697,12 +5750,12 @@
                 "10": 27.34,
                 "11": 14.16,
                 "12": 5.54,
-                "13": 15.04
+                "13": 28.68
               },
-              "season_points": 280.76,
+              "season_points": 294.4,
               "games_played": 13,
-              "ppg": 21.6,
-              "recent_ppg": 11.58,
+              "ppg": 22.65,
+              "recent_ppg": 16.13,
               "status": "OK"
             },
             {
@@ -5874,26 +5927,19 @@
             },
             {
               "slot": "K",
-              "player_id": "1945",
-              "name": "Chris Boswell",
-              "position": "K",
-              "team": "PIT",
-              "bye_week": 9,
+              "player_id": "0",
+              "name": "0 D/ST",
+              "position": "DEF",
+              "team": "0",
+              "bye_week": null,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 151,
-              "weekly_points": {
-                "1": 8.0,
-                "2": 4.0,
-                "3": 13.0,
-                "7": 11.0,
-                "8": 8.0,
-                "13": 0.0
-              },
-              "season_points": 44.0,
-              "games_played": 6,
-              "ppg": 7.33,
-              "recent_ppg": 6.33,
+              "search_rank": 999999,
+              "weekly_points": {},
+              "season_points": 0.0,
+              "games_played": 0,
+              "ppg": null,
+              "recent_ppg": null,
               "status": "OK"
             },
             {
@@ -5937,13 +5983,39 @@
                 "10": 16.38,
                 "11": 6.4,
                 "12": 10.24,
-                "13": 18.68
+                "13": 28.68
               },
-              "season_points": 115.92,
+              "season_points": 125.92,
               "games_played": 7,
-              "ppg": 16.56,
-              "recent_ppg": 11.77,
+              "ppg": 17.99,
+              "recent_ppg": 15.11,
               "status": "OK"
+            },
+            {
+              "player_id": "12185",
+              "name": "Spencer Shrader",
+              "position": "K",
+              "team": "IND",
+              "bye_week": 13,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 355,
+              "weekly_points": {
+                "4": 16.0,
+                "5": 21.0,
+                "6": 9.0,
+                "7": 3.0,
+                "8": 1.0,
+                "9": 16.0,
+                "10": 8.0,
+                "11": 1.0,
+                "13": 0.0
+              },
+              "season_points": 75.0,
+              "games_played": 9,
+              "ppg": 8.33,
+              "recent_ppg": 3.0,
+              "status": "BYE"
             },
             {
               "player_id": "13296",
@@ -5961,12 +6033,12 @@
                 "10": 10.1,
                 "11": 5.0,
                 "12": 7.9,
-                "13": 8.4
+                "13": 11.0
               },
-              "season_points": 35.3,
+              "season_points": 37.9,
               "games_played": 7,
-              "ppg": 5.04,
-              "recent_ppg": 7.1,
+              "ppg": 5.41,
+              "recent_ppg": 7.97,
               "status": "OK"
             },
             {
@@ -6024,32 +6096,36 @@
           "alerts": [],
           "waiver_suggestions": [
             {
-              "player_id": "4943",
-              "name": "Sam Darnold",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "SEA",
-              "bye_week": 11,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 92,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 0.52,
-                "3": 27.66,
-                "4": 14.32,
-                "5": 10.3,
-                "6": 14.02,
-                "7": 14.98,
-                "8": 21.52,
-                "12": 23.04
+                "1": 39.44,
+                "2": 25.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 13.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 22.16,
+                "13": 21.2
               },
-              "season_points": 126.36,
-              "games_played": 8,
-              "ppg": 15.79,
-              "recent_ppg": 19.85,
+              "season_points": 235.0,
+              "games_played": 12,
+              "ppg": 19.58,
+              "recent_ppg": 20.11,
               "drop_candidate": {
-                "name": "Josh Allen",
-                "ppg": 21.6,
-                "recent_ppg": 11.58
+                "name": "Kirk Cousins",
+                "ppg": 17.99,
+                "recent_ppg": 15.11
               },
               "status": "OK"
             },
@@ -6079,8 +6155,8 @@
               "recent_ppg": 16.47,
               "drop_candidate": {
                 "name": "Caleb Douglas",
-                "ppg": 5.04,
-                "recent_ppg": 7.1
+                "ppg": 5.41,
+                "recent_ppg": 7.97
               },
               "status": "OUT"
             },
@@ -6119,38 +6195,38 @@
               "status": "BYE"
             },
             {
-              "player_id": "5119",
-              "name": "Jason Sanders",
+              "player_id": "4195",
+              "name": "Jake Elliott",
               "position": "K",
-              "team": "NYJ",
-              "bye_week": 13,
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 582,
+              "search_rank": 214,
               "weekly_points": {
-                "1": 14.0,
-                "2": 5.0,
-                "3": 5.0,
-                "4": 5.0,
-                "5": 7.0,
-                "6": 15.0,
-                "7": 4.0,
-                "8": 15.0,
-                "9": 15.0,
-                "10": 14.0,
-                "11": 11.0,
-                "12": 11.0
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
               },
-              "season_points": 121.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 10.08,
-              "recent_ppg": 12.0,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
-                "name": "Chris Boswell",
-                "ppg": 7.33,
-                "recent_ppg": 6.33
+                "name": "Spencer Shrader",
+                "ppg": 8.33,
+                "recent_ppg": 3.0
               },
-              "status": "BYE"
+              "status": "OK"
             },
             {
               "player_id": "12473",
@@ -6173,12 +6249,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 10.9,
-                "13": 0.0
+                "13": 4.7
               },
-              "season_points": 53.1,
+              "season_points": 57.8,
               "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
               "drop_candidate": {
                 "name": "Brenton Strange",
                 "ppg": 6.58,
@@ -6200,9 +6276,9 @@
             "10": 86.34,
             "11": 76.26,
             "12": 88.44,
-            "13": 71.54
+            "13": 85.18
           },
-          "season_points": 1344.36
+          "season_points": 1358.0
         }
       ]
     },
@@ -6311,12 +6387,12 @@
                 "10": 9.1,
                 "11": 4.9,
                 "12": 5.6,
-                "13": 0.0
+                "13": 11.7
               },
-              "season_points": 160.4,
+              "season_points": 172.1,
               "games_played": 13,
-              "ppg": 12.34,
-              "recent_ppg": 3.5,
+              "ppg": 13.24,
+              "recent_ppg": 7.4,
               "status": "OK"
             },
             {
@@ -6401,12 +6477,12 @@
                 "9": 5.8,
                 "10": 7.8,
                 "11": 0.0,
-                "13": 4.6
+                "13": 14.1
               },
-              "season_points": 78.7,
+              "season_points": 88.2,
               "games_played": 10,
-              "ppg": 7.87,
-              "recent_ppg": 4.13,
+              "ppg": 8.82,
+              "recent_ppg": 7.3,
               "status": "OK"
             },
             {
@@ -6432,12 +6508,12 @@
                 "10": 1.5,
                 "11": 0.0,
                 "12": 42.0,
-                "13": 6.0
+                "13": 15.6
               },
-              "season_points": 163.2,
+              "season_points": 172.8,
               "games_played": 13,
-              "ppg": 12.55,
-              "recent_ppg": 16.0,
+              "ppg": 13.29,
+              "recent_ppg": 19.2,
               "status": "OK"
             },
             {
@@ -6585,12 +6661,12 @@
                 "2": 3.9,
                 "3": 0.0,
                 "11": 5.0,
-                "13": 8.4
+                "13": 11.0
               },
-              "season_points": 17.3,
+              "season_points": 19.9,
               "games_played": 4,
-              "ppg": 4.33,
-              "recent_ppg": 4.47,
+              "ppg": 4.97,
+              "recent_ppg": 5.33,
               "status": "OK"
             },
             {
@@ -6633,8 +6709,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -6656,7 +6732,7 @@
                 "ppg": 16.1,
                 "recent_ppg": 15.77
               },
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -6709,16 +6785,50 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Cam Little",
                 "ppg": 7.56,
                 "recent_ppg": 7.67
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "Brock Bowers",
+                "ppg": 11.52,
+                "recent_ppg": 0.0
               },
               "status": "OK"
             },
@@ -6745,44 +6855,10 @@
               "recent_ppg": 10.1,
               "drop_candidate": {
                 "name": "Jaylen Warren",
-                "ppg": 12.34,
-                "recent_ppg": 3.5
+                "ppg": 13.24,
+                "recent_ppg": 7.4
               },
               "status": "OUT"
-            },
-            {
-              "player_id": "12473",
-              "name": "Mitchell Evans",
-              "position": "TE",
-              "team": "CAR",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 567,
-              "weekly_points": {
-                "1": 1.9,
-                "2": 2.3,
-                "3": 6.6,
-                "4": 1.8,
-                "6": 0.1,
-                "7": 5.9,
-                "8": 4.2,
-                "9": 4.0,
-                "10": 0.0,
-                "11": 15.4,
-                "12": 10.9,
-                "13": 0.0
-              },
-              "season_points": 53.1,
-              "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
-              "drop_candidate": {
-                "name": "Brock Bowers",
-                "ppg": 11.52,
-                "recent_ppg": 0.0
-              },
-              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -6798,9 +6874,9 @@
             "10": 86.22,
             "11": 66.66,
             "12": 153.36,
-            "13": 53.6
+            "13": 84.4
           },
-          "season_points": 1659.88
+          "season_points": 1690.68
         },
         {
           "roster_id": 10,
@@ -6822,12 +6898,12 @@
                 "10": 21.44,
                 "11": 21.46,
                 "12": 24.54,
-                "13": 0.0
+                "13": 12.82
               },
-              "season_points": 83.96,
+              "season_points": 96.78,
               "games_played": 5,
-              "ppg": 16.79,
-              "recent_ppg": 15.33,
+              "ppg": 19.36,
+              "recent_ppg": 19.61,
               "status": "OK"
             },
             {
@@ -6947,12 +7023,12 @@
                 "10": 6.5,
                 "11": 19.1,
                 "12": 13.7,
-                "13": 2.7
+                "13": 22.4
               },
-              "season_points": 166.5,
+              "season_points": 186.2,
               "games_played": 13,
-              "ppg": 12.81,
-              "recent_ppg": 11.83,
+              "ppg": 14.32,
+              "recent_ppg": 18.4,
               "status": "OK"
             },
             {
@@ -6966,12 +7042,12 @@
               "injury_body_part": null,
               "search_rank": 230,
               "weekly_points": {
-                "13": 1.5
+                "13": 4.0
               },
-              "season_points": 1.5,
+              "season_points": 4.0,
               "games_played": 1,
-              "ppg": 1.5,
-              "recent_ppg": 1.5,
+              "ppg": 4.0,
+              "recent_ppg": 4.0,
               "status": "OK"
             },
             {
@@ -7150,12 +7226,12 @@
                 "5": 11.0,
                 "10": 7.5,
                 "12": 6.3,
-                "13": 14.7
+                "13": 20.0
               },
-              "season_points": 39.5,
+              "season_points": 44.8,
               "games_played": 4,
-              "ppg": 9.88,
-              "recent_ppg": 9.5,
+              "ppg": 11.2,
+              "recent_ppg": 11.27,
               "status": "OK"
             },
             {
@@ -7201,8 +7277,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -7221,10 +7297,10 @@
               "recent_ppg": 20.6,
               "drop_candidate": {
                 "name": "C.J. Stroud",
-                "ppg": 16.79,
-                "recent_ppg": 15.33
+                "ppg": 19.36,
+                "recent_ppg": 19.61
               },
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -7251,8 +7327,8 @@
               "recent_ppg": 16.83,
               "drop_candidate": {
                 "name": "Khalil Shakir",
-                "ppg": 9.88,
-                "recent_ppg": 9.5
+                "ppg": 11.2,
+                "recent_ppg": 11.27
               },
               "status": "OUT"
             },
@@ -7277,16 +7353,50 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Jason Sanders",
                 "ppg": 7.33,
                 "recent_ppg": 7.33
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "Greg Dulcich",
+                "ppg": 4.0,
+                "recent_ppg": 4.0
               },
               "status": "OK"
             },
@@ -7317,40 +7427,6 @@
                 "recent_ppg": 4.37
               },
               "status": "OUT"
-            },
-            {
-              "player_id": "12473",
-              "name": "Mitchell Evans",
-              "position": "TE",
-              "team": "CAR",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 567,
-              "weekly_points": {
-                "1": 1.9,
-                "2": 2.3,
-                "3": 6.6,
-                "4": 1.8,
-                "6": 0.1,
-                "7": 5.9,
-                "8": 4.2,
-                "9": 4.0,
-                "10": 0.0,
-                "11": 15.4,
-                "12": 10.9,
-                "13": 0.0
-              },
-              "season_points": 53.1,
-              "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
-              "drop_candidate": {
-                "name": "Greg Dulcich",
-                "ppg": 1.5,
-                "recent_ppg": 1.5
-              },
-              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -7366,9 +7442,9 @@
             "10": 114.7,
             "11": 123.46,
             "12": 184.64,
-            "13": 115.2
+            "13": 150.22
           },
-          "season_points": 1776.04
+          "season_points": 1811.06
         },
         {
           "roster_id": 6,
@@ -7491,12 +7567,12 @@
                 "10": 19.4,
                 "11": 23.1,
                 "12": 3.5,
-                "13": 1.8
+                "13": 7.5
               },
-              "season_points": 107.3,
+              "season_points": 113.0,
               "games_played": 13,
-              "ppg": 8.25,
-              "recent_ppg": 9.47,
+              "ppg": 8.69,
+              "recent_ppg": 11.37,
               "status": "OK"
             },
             {
@@ -7824,8 +7900,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -7847,7 +7923,7 @@
                 "ppg": 22.2,
                 "recent_ppg": 16.76
               },
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -7900,16 +7976,50 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Evan McPherson",
                 "ppg": 6.82,
                 "recent_ppg": 7.33
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "Tyler Warren",
+                "ppg": 7.85,
+                "recent_ppg": 5.17
               },
               "status": "OK"
             },
@@ -7940,40 +8050,6 @@
                 "recent_ppg": 9.57
               },
               "status": "OUT"
-            },
-            {
-              "player_id": "12473",
-              "name": "Mitchell Evans",
-              "position": "TE",
-              "team": "CAR",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 567,
-              "weekly_points": {
-                "1": 1.9,
-                "2": 2.3,
-                "3": 6.6,
-                "4": 1.8,
-                "6": 0.1,
-                "7": 5.9,
-                "8": 4.2,
-                "9": 4.0,
-                "10": 0.0,
-                "11": 15.4,
-                "12": 10.9,
-                "13": 0.0
-              },
-              "season_points": 53.1,
-              "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
-              "drop_candidate": {
-                "name": "Tyler Warren",
-                "ppg": 7.85,
-                "recent_ppg": 5.17
-              },
-              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -7989,9 +8065,9 @@
             "10": 194.66,
             "11": 137.8,
             "12": 122.94,
-            "13": 63.24
+            "13": 68.94
           },
-          "season_points": 1743.78
+          "season_points": 1749.48
         },
         {
           "roster_id": 5,
@@ -8021,12 +8097,12 @@
                 "10": 23.34,
                 "11": 14.16,
                 "12": 5.54,
-                "13": 9.04
+                "13": 22.68
               },
-              "season_points": 258.76,
+              "season_points": 272.4,
               "games_played": 13,
-              "ppg": 19.9,
-              "recent_ppg": 9.58,
+              "ppg": 20.95,
+              "recent_ppg": 14.13,
               "status": "OK"
             },
             {
@@ -8111,12 +8187,12 @@
                 "10": 24.4,
                 "11": 14.8,
                 "12": 16.2,
-                "13": 0.0
+                "13": 4.5
               },
-              "season_points": 147.0,
+              "season_points": 151.5,
               "games_played": 13,
-              "ppg": 11.31,
-              "recent_ppg": 10.33,
+              "ppg": 11.65,
+              "recent_ppg": 11.83,
               "status": "OK"
             },
             {
@@ -8130,12 +8206,12 @@
               "injury_body_part": null,
               "search_rank": 172,
               "weekly_points": {
-                "13": 22.0
+                "13": 31.5
               },
-              "season_points": 22.0,
+              "season_points": 31.5,
               "games_played": 1,
-              "ppg": 22.0,
-              "recent_ppg": 22.0,
+              "ppg": 31.5,
+              "recent_ppg": 31.5,
               "status": "OK"
             },
             {
@@ -8302,12 +8378,12 @@
                 "10": -2.0,
                 "11": 7.0,
                 "12": 28.0,
-                "13": 0.0
+                "13": 7.0
               },
-              "season_points": 102.0,
+              "season_points": 109.0,
               "games_played": 11,
-              "ppg": 9.27,
-              "recent_ppg": 11.67,
+              "ppg": 9.91,
+              "recent_ppg": 14.0,
               "status": "OK"
             }
           ],
@@ -8329,12 +8405,12 @@
                 "7": 14.0,
                 "8": 0.0,
                 "9": 0.0,
-                "13": 6.2
+                "13": 17.6
               },
-              "season_points": 62.9,
+              "season_points": 74.3,
               "games_played": 8,
-              "ppg": 7.86,
-              "recent_ppg": 2.07,
+              "ppg": 9.29,
+              "recent_ppg": 5.87,
               "status": "OK"
             },
             {
@@ -8464,8 +8540,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -8483,38 +8559,11 @@
               "ppg": 19.68,
               "recent_ppg": 20.6,
               "drop_candidate": {
-                "name": "Josh Allen",
-                "ppg": 19.9,
-                "recent_ppg": 9.58
+                "name": "Jordan Love",
+                "ppg": 17.84,
+                "recent_ppg": 11.79
               },
-              "status": "OK"
-            },
-            {
-              "player_id": "4892",
-              "name": "Baker Mayfield",
-              "position": "QB",
-              "team": "TB",
-              "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 77,
-              "weekly_points": {
-                "1": 11.64,
-                "2": 13.18,
-                "3": 12.28,
-                "7": 6.66,
-                "8": 1.4,
-                "9": 9.72,
-                "11": 19.08,
-                "12": 16.92,
-                "13": 20.36
-              },
-              "season_points": 111.24,
-              "games_played": 9,
-              "ppg": 12.36,
-              "recent_ppg": 18.79,
-              "drop_candidate": null,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -8567,16 +8616,50 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Chase McLaughlin",
                 "ppg": 5.83,
                 "recent_ppg": 4.33
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "Sam LaPorta",
+                "ppg": 9.58,
+                "recent_ppg": 9.63
               },
               "status": "OK"
             },
@@ -8602,9 +8685,9 @@
               "ppg": 8.85,
               "recent_ppg": 10.1,
               "drop_candidate": {
-                "name": "RJ Harvey",
-                "ppg": 7.86,
-                "recent_ppg": 2.07
+                "name": "Josh Jacobs",
+                "ppg": 4.19,
+                "recent_ppg": 3.57
               },
               "status": "OUT"
             }
@@ -8622,9 +8705,9 @@
             "10": 139.04,
             "11": 88.16,
             "12": 115.24,
-            "13": 119.34
+            "13": 153.98
           },
-          "season_points": 1686.82
+          "season_points": 1721.46
         },
         {
           "roster_id": 3,
@@ -8645,12 +8728,12 @@
                 "8": 28.18,
                 "11": 8.4,
                 "12": 10.24,
-                "13": 12.68
+                "13": 22.68
               },
-              "season_points": 59.5,
+              "season_points": 69.5,
               "games_played": 4,
-              "ppg": 14.88,
-              "recent_ppg": 10.44,
+              "ppg": 17.38,
+              "recent_ppg": 13.77,
               "status": "OK"
             },
             {
@@ -8669,12 +8752,12 @@
                 "10": 1.4,
                 "11": 2.3,
                 "12": 16.6,
-                "13": 14.0
+                "13": 21.8
               },
-              "season_points": 46.7,
+              "season_points": 54.5,
               "games_played": 6,
-              "ppg": 7.78,
-              "recent_ppg": 10.97,
+              "ppg": 9.08,
+              "recent_ppg": 13.57,
               "status": "OK"
             },
             {
@@ -8700,12 +8783,12 @@
                 "10": 12.5,
                 "11": 11.3,
                 "12": 14.0,
-                "13": 3.5
+                "13": 16.8
               },
-              "season_points": 124.2,
+              "season_points": 137.5,
               "games_played": 13,
-              "ppg": 9.55,
-              "recent_ppg": 9.6,
+              "ppg": 10.58,
+              "recent_ppg": 14.03,
               "status": "OK"
             },
             {
@@ -8871,19 +8954,31 @@
             },
             {
               "slot": "K",
-              "player_id": "0",
-              "name": "0 D/ST",
-              "position": "DEF",
-              "team": "0",
-              "bye_week": null,
+              "player_id": "2747",
+              "name": "Jason Myers",
+              "position": "K",
+              "team": "SEA",
+              "bye_week": 11,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 999999,
-              "weekly_points": {},
-              "season_points": 0.0,
-              "games_played": 0,
-              "ppg": null,
-              "recent_ppg": null,
+              "search_rank": 124,
+              "weekly_points": {
+                "1": 7.0,
+                "2": 7.0,
+                "3": 9.0,
+                "4": 5.0,
+                "5": 23.0,
+                "6": 7.0,
+                "7": 8.0,
+                "8": 1.0,
+                "9": 6.0,
+                "10": 2.0,
+                "13": 0.0
+              },
+              "season_points": 75.0,
+              "games_played": 11,
+              "ppg": 6.82,
+              "recent_ppg": 2.67,
               "status": "OK"
             },
             {
@@ -9034,24 +9129,6 @@
               "status": "OK"
             },
             {
-              "player_id": "13545",
-              "name": "Trey Smack",
-              "position": "K",
-              "team": "GB",
-              "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 194,
-              "weekly_points": {
-                "13": 18.0
-              },
-              "season_points": 18.0,
-              "games_played": 1,
-              "ppg": 18.0,
-              "recent_ppg": 18.0,
-              "status": "OK"
-            },
-            {
               "player_id": "5995",
               "name": "Justice Hill",
               "position": "RB",
@@ -9088,8 +9165,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -9108,37 +9185,10 @@
               "recent_ppg": 20.6,
               "drop_candidate": {
                 "name": "Kirk Cousins",
-                "ppg": 14.88,
-                "recent_ppg": 10.44
+                "ppg": 17.38,
+                "recent_ppg": 13.77
               },
-              "status": "OK"
-            },
-            {
-              "player_id": "4892",
-              "name": "Baker Mayfield",
-              "position": "QB",
-              "team": "TB",
-              "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 77,
-              "weekly_points": {
-                "1": 11.64,
-                "2": 13.18,
-                "3": 12.28,
-                "7": 6.66,
-                "8": 1.4,
-                "9": 9.72,
-                "11": 19.08,
-                "12": 16.92,
-                "13": 20.36
-              },
-              "season_points": 111.24,
-              "games_played": 9,
-              "ppg": 12.36,
-              "recent_ppg": 18.79,
-              "drop_candidate": null,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -9171,6 +9221,74 @@
               "status": "OUT"
             },
             {
+              "player_id": "4195",
+              "name": "Jake Elliott",
+              "position": "K",
+              "team": "PHI",
+              "bye_week": 10,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 214,
+              "weekly_points": {
+                "1": 6.0,
+                "2": 8.0,
+                "3": 1.0,
+                "4": 10.0,
+                "5": 6.0,
+                "6": 2.0,
+                "7": 3.0,
+                "8": 4.0,
+                "9": 4.0,
+                "11": 18.0,
+                "12": 12.0,
+                "13": 8.0
+              },
+              "season_points": 82.0,
+              "games_played": 12,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
+              "drop_candidate": {
+                "name": "Jason Myers",
+                "ppg": 6.82,
+                "recent_ppg": 2.67
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "AJ Barner",
+                "ppg": 0.0,
+                "recent_ppg": 0.0
+              },
+              "status": "OK"
+            },
+            {
               "player_id": "8154",
               "name": "Brian Robinson Jr.",
               "position": "RB",
@@ -9197,40 +9315,6 @@
                 "recent_ppg": 7.25
               },
               "status": "OUT"
-            },
-            {
-              "player_id": "12473",
-              "name": "Mitchell Evans",
-              "position": "TE",
-              "team": "CAR",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 567,
-              "weekly_points": {
-                "1": 1.9,
-                "2": 2.3,
-                "3": 6.6,
-                "4": 1.8,
-                "6": 0.1,
-                "7": 5.9,
-                "8": 4.2,
-                "9": 4.0,
-                "10": 0.0,
-                "11": 15.4,
-                "12": 10.9,
-                "13": 0.0
-              },
-              "season_points": 53.1,
-              "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
-              "drop_candidate": {
-                "name": "AJ Barner",
-                "ppg": 0.0,
-                "recent_ppg": 0.0
-              },
-              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -9246,9 +9330,9 @@
             "10": 109.66,
             "11": 99.3,
             "12": 103.44,
-            "13": 76.68
+            "13": 107.78
           },
-          "season_points": 1413.44
+          "season_points": 1444.54
         },
         {
           "roster_id": 2,
@@ -9266,12 +9350,12 @@
               "injury_body_part": null,
               "search_rank": 503,
               "weekly_points": {
-                "13": 6.42
+                "13": 11.8
               },
-              "season_points": 6.42,
+              "season_points": 11.8,
               "games_played": 1,
-              "ppg": 6.42,
-              "recent_ppg": 6.42,
+              "ppg": 11.8,
+              "recent_ppg": 11.8,
               "status": "OK"
             },
             {
@@ -9297,12 +9381,12 @@
                 "10": 21.7,
                 "11": 17.2,
                 "12": 19.5,
-                "13": 1.9
+                "13": 14.3
               },
-              "season_points": 208.7,
+              "season_points": 221.1,
               "games_played": 13,
-              "ppg": 16.05,
-              "recent_ppg": 12.87,
+              "ppg": 17.01,
+              "recent_ppg": 17.0,
               "status": "OK"
             },
             {
@@ -9321,12 +9405,12 @@
                 "10": 0.0,
                 "11": 34.9,
                 "12": 15.2,
-                "13": 5.3
+                "13": 16.3
               },
-              "season_points": 94.6,
+              "season_points": 105.6,
               "games_played": 6,
-              "ppg": 15.77,
-              "recent_ppg": 18.47,
+              "ppg": 17.6,
+              "recent_ppg": 22.13,
               "status": "OK"
             },
             {
@@ -9466,12 +9550,12 @@
                 "10": 0.0,
                 "11": 9.1,
                 "12": 43.0,
-                "13": 10.9
+                "13": 16.0
               },
-              "season_points": 132.0,
+              "season_points": 137.1,
               "games_played": 13,
-              "ppg": 10.15,
-              "recent_ppg": 21.0,
+              "ppg": 10.55,
+              "recent_ppg": 22.7,
               "status": "OK"
             },
             {
@@ -9493,12 +9577,12 @@
                 "10": 12.0,
                 "11": 3.0,
                 "12": 4.0,
-                "13": 6.0
+                "13": 13.0
               },
-              "season_points": 62.0,
+              "season_points": 69.0,
               "games_played": 9,
-              "ppg": 6.89,
-              "recent_ppg": 4.33,
+              "ppg": 7.67,
+              "recent_ppg": 6.67,
               "status": "OK"
             },
             {
@@ -9522,12 +9606,12 @@
                 "10": 21.0,
                 "11": 0.0,
                 "12": 19.0,
-                "13": 11.0
+                "13": 4.0
               },
-              "season_points": 111.0,
+              "season_points": 104.0,
               "games_played": 11,
-              "ppg": 10.09,
-              "recent_ppg": 10.0,
+              "ppg": 9.45,
+              "recent_ppg": 7.67,
               "status": "OK"
             }
           ],
@@ -9584,12 +9668,12 @@
                 "10": 0.0,
                 "11": 15.4,
                 "12": 6.9,
-                "13": 0.0
+                "13": 7.9
               },
-              "season_points": 67.8,
+              "season_points": 75.7,
               "games_played": 13,
-              "ppg": 5.22,
-              "recent_ppg": 7.43,
+              "ppg": 5.82,
+              "recent_ppg": 10.07,
               "status": "OK"
             },
             {
@@ -9692,8 +9776,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -9712,10 +9796,10 @@
               "recent_ppg": 20.6,
               "drop_candidate": {
                 "name": "Joe Milton",
-                "ppg": 6.42,
-                "recent_ppg": 6.42
+                "ppg": 11.8,
+                "recent_ppg": 11.8
               },
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -9768,16 +9852,50 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Will Reichard",
-                "ppg": 6.89,
-                "recent_ppg": 4.33
+                "ppg": 7.67,
+                "recent_ppg": 6.67
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "Tucker Kraft",
+                "ppg": 7.72,
+                "recent_ppg": 2.37
               },
               "status": "OK"
             },
@@ -9803,45 +9921,11 @@
               "ppg": 8.85,
               "recent_ppg": 10.1,
               "drop_candidate": {
-                "name": "David Montgomery",
-                "ppg": 5.22,
-                "recent_ppg": 7.43
+                "name": "Chase Brown",
+                "ppg": 11.74,
+                "recent_ppg": 7.63
               },
               "status": "OUT"
-            },
-            {
-              "player_id": "12473",
-              "name": "Mitchell Evans",
-              "position": "TE",
-              "team": "CAR",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 567,
-              "weekly_points": {
-                "1": 1.9,
-                "2": 2.3,
-                "3": 6.6,
-                "4": 1.8,
-                "6": 0.1,
-                "7": 5.9,
-                "8": 4.2,
-                "9": 4.0,
-                "10": 0.0,
-                "11": 15.4,
-                "12": 10.9,
-                "13": 0.0
-              },
-              "season_points": 53.1,
-              "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
-              "drop_candidate": {
-                "name": "Tucker Kraft",
-                "ppg": 7.72,
-                "recent_ppg": 2.37
-              },
-              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -9857,9 +9941,9 @@
             "10": 187.58,
             "11": 135.54,
             "12": 164.62,
-            "13": 98.02
+            "13": 131.9
           },
-          "season_points": 1751.06
+          "season_points": 1784.94
         },
         {
           "roster_id": 8,
@@ -9951,12 +10035,12 @@
                 "10": 34.2,
                 "11": 26.0,
                 "12": 44.0,
-                "13": 4.0
+                "13": 13.2
               },
-              "season_points": 254.8,
+              "season_points": 264.0,
               "games_played": 13,
-              "ppg": 19.6,
-              "recent_ppg": 24.67,
+              "ppg": 20.31,
+              "recent_ppg": 27.73,
               "status": "OK"
             },
             {
@@ -10012,12 +10096,12 @@
                 "9": 0.0,
                 "10": 15.4,
                 "11": 1.2,
-                "13": 0.0
+                "13": 9.9
               },
-              "season_points": 94.5,
+              "season_points": 104.4,
               "games_played": 12,
-              "ppg": 7.88,
-              "recent_ppg": 5.53,
+              "ppg": 8.7,
+              "recent_ppg": 8.83,
               "status": "OK"
             },
             {
@@ -10039,12 +10123,12 @@
                 "10": 4.2,
                 "11": 0.0,
                 "12": 8.8,
-                "13": 9.5
+                "13": 11.3
               },
-              "season_points": 61.7,
+              "season_points": 63.5,
               "games_played": 9,
-              "ppg": 6.86,
-              "recent_ppg": 6.1,
+              "ppg": 7.06,
+              "recent_ppg": 6.7,
               "status": "OK"
             },
             {
@@ -10148,12 +10232,12 @@
               "weekly_points": {
                 "4": 5.0,
                 "11": 8.0,
-                "13": 3.0
+                "13": 6.0
               },
-              "season_points": 16.0,
+              "season_points": 19.0,
               "games_played": 3,
-              "ppg": 5.33,
-              "recent_ppg": 5.33,
+              "ppg": 6.33,
+              "recent_ppg": 6.33,
               "status": "OK"
             }
           ],
@@ -10314,8 +10398,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -10337,7 +10421,7 @@
                 "ppg": 19.96,
                 "recent_ppg": 17.17
               },
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -10390,16 +10474,50 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Dominic Zvada",
                 "ppg": 4.0,
                 "recent_ppg": 4.0
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "Hunter Henry",
+                "ppg": 7.06,
+                "recent_ppg": 6.7
               },
               "status": "OK"
             },
@@ -10430,40 +10548,6 @@
                 "recent_ppg": 0.0
               },
               "status": "OUT"
-            },
-            {
-              "player_id": "12473",
-              "name": "Mitchell Evans",
-              "position": "TE",
-              "team": "CAR",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 567,
-              "weekly_points": {
-                "1": 1.9,
-                "2": 2.3,
-                "3": 6.6,
-                "4": 1.8,
-                "6": 0.1,
-                "7": 5.9,
-                "8": 4.2,
-                "9": 4.0,
-                "10": 0.0,
-                "11": 15.4,
-                "12": 10.9,
-                "13": 0.0
-              },
-              "season_points": 53.1,
-              "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
-              "drop_candidate": {
-                "name": "Hunter Henry",
-                "ppg": 6.86,
-                "recent_ppg": 6.1
-              },
-              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -10479,9 +10563,9 @@
             "10": 183.06,
             "11": 140.0,
             "12": 184.6,
-            "13": 115.62
+            "13": 139.52
           },
-          "season_points": 1873.86
+          "season_points": 1897.76
         },
         {
           "roster_id": 9,
@@ -10688,32 +10772,26 @@
               "recent_ppg": 12.23,
               "status": "QUESTIONABLE",
               "suggested_swap": {
-                "player_id": "11646",
-                "name": "Jalen Coker",
-                "position": "WR",
-                "team": "CAR",
-                "bye_week": 5,
+                "player_id": "5844",
+                "name": "T.J. Hockenson",
+                "position": "TE",
+                "team": "MIN",
+                "bye_week": 6,
                 "injury_status": null,
                 "injury_body_part": null,
-                "search_rank": 132,
+                "search_rank": 128,
                 "weekly_points": {
-                  "2": 14.6,
-                  "3": 3.8,
-                  "4": 0.0,
-                  "5": 0.0,
-                  "6": 15.7,
-                  "7": 1.9,
-                  "8": 9.6,
-                  "9": 6.6,
-                  "10": 0.3,
-                  "11": 8.7,
-                  "12": 28.2,
-                  "13": 0.0
+                  "8": 15.8,
+                  "9": 7.3,
+                  "10": 0.0,
+                  "11": 11.5,
+                  "12": 18.3,
+                  "13": 10.8
                 },
-                "season_points": 89.4,
-                "games_played": 12,
-                "ppg": 7.45,
-                "recent_ppg": 12.3
+                "season_points": 63.7,
+                "games_played": 6,
+                "ppg": 10.62,
+                "recent_ppg": 13.53
               }
             },
             {
@@ -10769,12 +10847,12 @@
                 "10": 7.0,
                 "11": 6.0,
                 "12": 17.0,
-                "13": 0.0
+                "13": 3.0
               },
-              "season_points": 117.0,
+              "season_points": 120.0,
               "games_played": 12,
-              "ppg": 9.75,
-              "recent_ppg": 7.67,
+              "ppg": 10.0,
+              "recent_ppg": 8.67,
               "status": "OK"
             },
             {
@@ -10856,12 +10934,12 @@
                 "10": 0.3,
                 "11": 8.7,
                 "12": 28.2,
-                "13": 0.0
+                "13": 2.0
               },
-              "season_points": 89.4,
+              "season_points": 91.4,
               "games_played": 12,
-              "ppg": 7.45,
-              "recent_ppg": 12.3,
+              "ppg": 7.62,
+              "recent_ppg": 12.97,
               "status": "OK"
             },
             {
@@ -10909,12 +10987,12 @@
                 "10": 0.0,
                 "11": 11.5,
                 "12": 18.3,
-                "13": 5.6
+                "13": 10.8
               },
-              "season_points": 58.5,
+              "season_points": 63.7,
               "games_played": 6,
-              "ppg": 9.75,
-              "recent_ppg": 11.8,
+              "ppg": 10.62,
+              "recent_ppg": 13.53,
               "status": "OK"
             },
             {
@@ -10962,7 +11040,7 @@
               "player_name": "Jameson Williams",
               "status": "QUESTIONABLE",
               "detail": "Arm",
-              "suggested_swap": "Jalen Coker"
+              "suggested_swap": "T.J. Hockenson"
             }
           ],
           "waiver_suggestions": [
@@ -10972,8 +11050,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -10995,32 +11073,35 @@
                 "ppg": 12.58,
                 "recent_ppg": 8.52
               },
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
-              "player_id": "4892",
-              "name": "Baker Mayfield",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "TB",
-              "bye_week": 10,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 77,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 11.64,
-                "2": 13.18,
-                "3": 12.28,
-                "7": 6.66,
-                "8": 1.4,
-                "9": 9.72,
-                "11": 19.08,
-                "12": 16.92,
-                "13": 20.36
+                "1": 32.44,
+                "2": 24.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 7.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 20.16,
+                "13": 20.2
               },
-              "season_points": 111.24,
-              "games_played": 9,
-              "ppg": 12.36,
-              "recent_ppg": 18.79,
+              "season_points": 218.0,
+              "games_played": 12,
+              "ppg": 18.17,
+              "recent_ppg": 19.11,
               "drop_candidate": null,
               "status": "OK"
             },
@@ -11075,16 +11156,16 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Ka'imi Fairbairn",
-                "ppg": 9.75,
-                "recent_ppg": 7.67
+                "ppg": 10.0,
+                "recent_ppg": 8.67
               },
               "status": "OK"
             },
@@ -11130,9 +11211,9 @@
             "10": 114.56,
             "11": 149.16,
             "12": 156.1,
-            "13": 64.0
+            "13": 67.0
           },
-          "season_points": 1711.46
+          "season_points": 1714.46
         },
         {
           "roster_id": 4,
@@ -11314,12 +11395,12 @@
                 "10": 8.7,
                 "11": 14.8,
                 "12": 18.7,
-                "13": 12.3
+                "13": 13.4
               },
-              "season_points": 217.3,
+              "season_points": 218.4,
               "games_played": 13,
-              "ppg": 16.72,
-              "recent_ppg": 15.27,
+              "ppg": 16.8,
+              "recent_ppg": 15.63,
               "status": "OK"
             },
             {
@@ -11402,12 +11483,12 @@
                   "10": 0.0,
                   "11": 13.5,
                   "12": 0.7,
-                  "13": 21.5
+                  "13": 23.8
                 },
-                "season_points": 94.4,
+                "season_points": 96.7,
                 "games_played": 13,
-                "ppg": 7.26,
-                "recent_ppg": 11.9
+                "ppg": 7.44,
+                "recent_ppg": 12.67
               }
             },
             {
@@ -11427,12 +11508,12 @@
                 "10": 7.0,
                 "11": 17.0,
                 "12": 11.0,
-                "13": 1.0
+                "13": 7.0
               },
-              "season_points": 82.0,
+              "season_points": 88.0,
               "games_played": 7,
-              "ppg": 11.71,
-              "recent_ppg": 9.67,
+              "ppg": 12.57,
+              "recent_ppg": 11.67,
               "status": "OK"
             },
             {
@@ -11517,12 +11598,12 @@
               "weekly_points": {
                 "1": 2.5,
                 "8": 11.7,
-                "13": 1.3
+                "13": 5.1
               },
-              "season_points": 15.5,
+              "season_points": 19.3,
               "games_played": 3,
-              "ppg": 5.17,
-              "recent_ppg": 5.17,
+              "ppg": 6.43,
+              "recent_ppg": 6.43,
               "status": "OK"
             },
             {
@@ -11547,12 +11628,12 @@
                 "10": 0.0,
                 "11": 13.5,
                 "12": 0.7,
-                "13": 21.5
+                "13": 23.8
               },
-              "season_points": 94.4,
+              "season_points": 96.7,
               "games_played": 13,
-              "ppg": 7.26,
-              "recent_ppg": 11.9,
+              "ppg": 7.44,
+              "recent_ppg": 12.67,
               "status": "OK"
             },
             {
@@ -11603,8 +11684,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -11622,32 +11703,35 @@
               "ppg": 19.68,
               "recent_ppg": 20.6,
               "drop_candidate": null,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
-              "player_id": "4892",
-              "name": "Baker Mayfield",
+              "player_id": "9228",
+              "name": "Bryce Young",
               "position": "QB",
-              "team": "TB",
-              "bye_week": 10,
+              "team": "CAR",
+              "bye_week": 5,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 77,
+              "search_rank": 130,
               "weekly_points": {
-                "1": 11.64,
-                "2": 13.18,
-                "3": 12.28,
-                "7": 6.66,
-                "8": 1.4,
-                "9": 9.72,
-                "11": 19.08,
-                "12": 16.92,
-                "13": 20.36
+                "1": 32.44,
+                "2": 24.08,
+                "3": 14.64,
+                "4": 21.46,
+                "6": 19.84,
+                "7": 7.42,
+                "8": 11.36,
+                "9": 21.34,
+                "10": 8.1,
+                "11": 16.96,
+                "12": 20.16,
+                "13": 20.2
               },
-              "season_points": 111.24,
-              "games_played": 9,
-              "ppg": 12.36,
-              "recent_ppg": 18.79,
+              "season_points": 218.0,
+              "games_played": 12,
+              "ppg": 18.17,
+              "recent_ppg": 19.11,
               "drop_candidate": null,
               "status": "OK"
             },
@@ -11676,8 +11760,8 @@
               "recent_ppg": 16.83,
               "drop_candidate": {
                 "name": "Makai Lemon",
-                "ppg": 5.17,
-                "recent_ppg": 5.17
+                "ppg": 6.43,
+                "recent_ppg": 6.43
               },
               "status": "OUT"
             },
@@ -11702,16 +11786,16 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Tyler Bass",
-                "ppg": 11.71,
-                "recent_ppg": 9.67
+                "ppg": 12.57,
+                "recent_ppg": 11.67
               },
               "status": "OK"
             },
@@ -11757,9 +11841,9 @@
             "10": 147.22,
             "11": 139.2,
             "12": 141.64,
-            "13": 74.9
+            "13": 82.0
           },
-          "season_points": 1763.0
+          "season_points": 1770.1
         },
         {
           "roster_id": 7,
@@ -11841,12 +11925,12 @@
                 "10": 5.9,
                 "11": 4.7,
                 "12": 13.5,
-                "13": 7.5
+                "13": 11.5
               },
-              "season_points": 52.3,
+              "season_points": 56.3,
               "games_played": 12,
-              "ppg": 4.36,
-              "recent_ppg": 8.57,
+              "ppg": 4.69,
+              "recent_ppg": 9.9,
               "status": "OK"
             },
             {
@@ -11986,12 +12070,12 @@
                 "10": 16.4,
                 "11": 13.7,
                 "12": 15.4,
-                "13": 26.0
+                "13": 40.9
               },
-              "season_points": 166.7,
+              "season_points": 181.6,
               "games_played": 13,
-              "ppg": 12.82,
-              "recent_ppg": 18.37,
+              "ppg": 13.97,
+              "recent_ppg": 23.33,
               "status": "OK"
             },
             {
@@ -12047,12 +12131,12 @@
                 "10": 7.0,
                 "11": 15.0,
                 "12": 3.0,
-                "13": 0.0
+                "13": 6.0
               },
-              "season_points": 76.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.33,
-              "recent_ppg": 6.0,
+              "ppg": 6.83,
+              "recent_ppg": 8.0,
               "status": "OK"
             }
           ],
@@ -12074,12 +12158,12 @@
                 "10": 0.0,
                 "11": 12.5,
                 "12": 3.46,
-                "13": 10.9
+                "13": 22.42
               },
-              "season_points": 95.44,
+              "season_points": 106.96,
               "games_played": 8,
-              "ppg": 11.93,
-              "recent_ppg": 8.95,
+              "ppg": 13.37,
+              "recent_ppg": 12.79,
               "status": "OK"
             },
             {
@@ -12124,12 +12208,12 @@
                 "10": 1.0,
                 "11": 10.0,
                 "12": 6.8,
-                "13": 0.0
+                "13": 1.3
               },
-              "season_points": 31.5,
+              "season_points": 32.8,
               "games_played": 7,
-              "ppg": 4.5,
-              "recent_ppg": 5.6,
+              "ppg": 4.69,
+              "recent_ppg": 6.03,
               "status": "OK"
             },
             {
@@ -12154,12 +12238,12 @@
                 "10": 0.0,
                 "11": 9.1,
                 "12": 10.3,
-                "13": 10.4
+                "13": 10.6
               },
-              "season_points": 111.8,
+              "season_points": 112.0,
               "games_played": 13,
-              "ppg": 8.6,
-              "recent_ppg": 9.93,
+              "ppg": 8.62,
+              "recent_ppg": 10.0,
               "status": "OK"
             }
           ],
@@ -12180,8 +12264,8 @@
               "position": "QB",
               "team": "CHI",
               "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Finger",
               "search_rank": 22,
               "weekly_points": {
                 "1": 37.26,
@@ -12203,7 +12287,7 @@
                 "ppg": 8.21,
                 "recent_ppg": 8.21
               },
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "5872",
@@ -12230,8 +12314,8 @@
               "recent_ppg": 16.83,
               "drop_candidate": {
                 "name": "Germie Bernard",
-                "ppg": 4.5,
-                "recent_ppg": 5.6
+                "ppg": 4.69,
+                "recent_ppg": 6.03
               },
               "status": "OUT"
             },
@@ -12256,16 +12340,50 @@
                 "9": 4.0,
                 "11": 18.0,
                 "12": 12.0,
-                "13": 4.0
+                "13": 8.0
               },
-              "season_points": 78.0,
+              "season_points": 82.0,
               "games_played": 12,
-              "ppg": 6.5,
-              "recent_ppg": 11.33,
+              "ppg": 6.83,
+              "recent_ppg": 12.67,
               "drop_candidate": {
                 "name": "Brandon Aubrey",
                 "ppg": 8.38,
                 "recent_ppg": 6.33
+              },
+              "status": "OK"
+            },
+            {
+              "player_id": "12473",
+              "name": "Mitchell Evans",
+              "position": "TE",
+              "team": "CAR",
+              "bye_week": 5,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 567,
+              "weekly_points": {
+                "1": 1.9,
+                "2": 2.3,
+                "3": 6.6,
+                "4": 1.8,
+                "6": 0.1,
+                "7": 5.9,
+                "8": 4.2,
+                "9": 4.0,
+                "10": 0.0,
+                "11": 15.4,
+                "12": 10.9,
+                "13": 4.7
+              },
+              "season_points": 57.8,
+              "games_played": 12,
+              "ppg": 4.82,
+              "recent_ppg": 10.33,
+              "drop_candidate": {
+                "name": "Chig Okonkwo",
+                "ppg": 6.87,
+                "recent_ppg": 6.87
               },
               "status": "OK"
             },
@@ -12296,40 +12414,6 @@
                 "recent_ppg": 5.93
               },
               "status": "OUT"
-            },
-            {
-              "player_id": "12473",
-              "name": "Mitchell Evans",
-              "position": "TE",
-              "team": "CAR",
-              "bye_week": 5,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 567,
-              "weekly_points": {
-                "1": 1.9,
-                "2": 2.3,
-                "3": 6.6,
-                "4": 1.8,
-                "6": 0.1,
-                "7": 5.9,
-                "8": 4.2,
-                "9": 4.0,
-                "10": 0.0,
-                "11": 15.4,
-                "12": 10.9,
-                "13": 0.0
-              },
-              "season_points": 53.1,
-              "games_played": 12,
-              "ppg": 4.42,
-              "recent_ppg": 8.77,
-              "drop_candidate": {
-                "name": "Chig Okonkwo",
-                "ppg": 6.87,
-                "recent_ppg": 6.87
-              },
-              "status": "OK"
             }
           ],
           "weekly_points": {
@@ -12345,9 +12429,9 @@
             "10": 123.48,
             "11": 124.8,
             "12": 90.96,
-            "13": 77.8
+            "13": 102.7
           },
-          "season_points": 1435.58
+          "season_points": 1460.48
         }
       ]
     }
