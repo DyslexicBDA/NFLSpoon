@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:27:27.674504+00:00",
+  "generated_at": "2026-12-12T23:49:17.637508+00:00",
   "current_week": 14,
   "season": "2026",
   "leagues": [
@@ -1913,53 +1913,23 @@
             },
             {
               "slot": "RB",
-              "player_id": "12512",
-              "name": "Quinshon Judkins",
+              "player_id": "5995",
+              "name": "Justice Hill",
               "position": "RB",
-              "team": "CLE",
-              "bye_week": 11,
-              "injury_status": "Out",
-              "injury_body_part": "Concussion",
-              "search_rank": 45,
+              "team": "BAL",
+              "bye_week": 13,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 220,
               "weekly_points": {
-                "1": 7.0,
-                "2": 9.8,
-                "3": 9.9,
-                "4": 21.6,
-                "5": 8.0,
-                "6": 0.0,
-                "7": 23.4,
-                "8": 6.9,
-                "9": 5.5,
-                "10": 16.1,
-                "11": 0.0,
-                "12": 8.6,
-                "13": 10.4,
+                "10": 8.8,
                 "14": 0.0
               },
-              "season_points": 127.2,
-              "games_played": 14,
-              "ppg": 9.09,
-              "recent_ppg": 6.33,
-              "status": "OUT",
-              "suggested_swap": {
-                "player_id": "5995",
-                "name": "Justice Hill",
-                "position": "RB",
-                "team": "BAL",
-                "bye_week": 13,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 220,
-                "weekly_points": {
-                  "10": 8.8,
-                  "14": 0.0
-                },
-                "season_points": 8.8,
-                "games_played": 2,
-                "ppg": 4.4,
-                "recent_ppg": 4.4
-              }
+              "season_points": 8.8,
+              "games_played": 2,
+              "ppg": 4.4,
+              "recent_ppg": 4.4,
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -2229,6 +2199,37 @@
               "status": "OK"
             },
             {
+              "player_id": "12512",
+              "name": "Quinshon Judkins",
+              "position": "RB",
+              "team": "CLE",
+              "bye_week": 11,
+              "injury_status": "Out",
+              "injury_body_part": "Concussion",
+              "search_rank": 45,
+              "weekly_points": {
+                "1": 7.0,
+                "2": 9.8,
+                "3": 9.9,
+                "4": 21.6,
+                "5": 8.0,
+                "6": 0.0,
+                "7": 23.4,
+                "8": 6.9,
+                "9": 5.5,
+                "10": 16.1,
+                "11": 0.0,
+                "12": 8.6,
+                "13": 10.4,
+                "14": 0.0
+              },
+              "season_points": 127.2,
+              "games_played": 14,
+              "ppg": 9.09,
+              "recent_ppg": 6.33,
+              "status": "OUT"
+            },
+            {
               "player_id": "13287",
               "name": "Jeremiyah Love",
               "position": "RB",
@@ -2258,25 +2259,6 @@
               "ppg": 3.81,
               "recent_ppg": 0.0,
               "status": "BYE"
-            },
-            {
-              "player_id": "5995",
-              "name": "Justice Hill",
-              "position": "RB",
-              "team": "BAL",
-              "bye_week": 13,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 220,
-              "weekly_points": {
-                "10": 8.8,
-                "14": 0.0
-              },
-              "season_points": 8.8,
-              "games_played": 2,
-              "ppg": 4.4,
-              "recent_ppg": 4.4,
-              "status": "OK"
             },
             {
               "player_id": "7523",
@@ -2314,8 +2296,8 @@
               "position": "WR",
               "team": "JAX",
               "bye_week": 7,
-              "injury_status": "Questionable",
-              "injury_body_part": "Shoulder",
+              "injury_status": "Out",
+              "injury_body_part": "Shoulder - AC Joint",
               "search_rank": 68,
               "weekly_points": {
                 "1": 19.3,
@@ -2337,18 +2319,11 @@
               "games_played": 14,
               "ppg": 11.58,
               "recent_ppg": 0.0,
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
-            {
-              "slot": "RB",
-              "player_name": "Quinshon Judkins",
-              "status": "OUT",
-              "detail": "Concussion",
-              "suggested_swap": "Justice Hill"
-            },
             {
               "slot": "TE",
               "player_name": "Kyle Pitts Sr.",
@@ -5442,7 +5417,7 @@
               "position": "RB",
               "team": "NYG",
               "bye_week": 8,
-              "injury_status": "IR",
+              "injury_status": "Questionable",
               "injury_body_part": "Hamstring",
               "search_rank": 110,
               "weekly_points": {
@@ -5453,7 +5428,7 @@
               "games_played": 2,
               "ppg": 0.0,
               "recent_ppg": 0.0,
-              "status": "OUT"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "12490",
@@ -5901,24 +5876,30 @@
             },
             {
               "slot": "TE",
-              "player_id": "8210",
-              "name": "Chig Okonkwo",
+              "player_id": "9480",
+              "name": "Brenton Strange",
               "position": "TE",
-              "team": "WAS",
+              "team": "JAX",
               "bye_week": 7,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 137,
+              "search_rank": 104,
               "weekly_points": {
-                "11": 10.6,
-                "12": 6.8,
-                "13": 3.2,
+                "5": 13.8,
+                "6": 9.4,
+                "7": 0.0,
+                "8": 7.5,
+                "9": 4.2,
+                "10": 8.9,
+                "11": 4.6,
+                "12": 10.8,
+                "13": 0.0,
                 "14": 0.0
               },
-              "season_points": 20.6,
-              "games_played": 4,
-              "ppg": 5.15,
-              "recent_ppg": 3.33,
+              "season_points": 59.2,
+              "games_played": 10,
+              "ppg": 5.92,
+              "recent_ppg": 3.6,
               "status": "OK"
             },
             {
@@ -5942,28 +5923,25 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "12533",
-              "name": "Jacory Croskey-Merritt",
-              "position": "RB",
-              "team": "WAS",
+              "player_id": "5947",
+              "name": "Jakobi Meyers",
+              "position": "WR",
+              "team": "JAX",
               "bye_week": 7,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 95,
+              "search_rank": 77,
               "weekly_points": {
-                "1": 12.6,
-                "2": 5.8,
-                "3": 5.3,
-                "4": 7.0,
-                "11": 15.7,
-                "12": 15.7,
-                "13": 11.9,
+                "2": 3.8,
+                "4": 6.3,
+                "12": 12.0,
+                "13": 17.3,
                 "14": 0.0
               },
-              "season_points": 74.0,
-              "games_played": 8,
-              "ppg": 9.25,
-              "recent_ppg": 9.2,
+              "season_points": 39.4,
+              "games_played": 5,
+              "ppg": 7.88,
+              "recent_ppg": 9.77,
               "status": "OK"
             },
             {
@@ -6025,6 +6003,31 @@
           ],
           "bench": [
             {
+              "player_id": "12533",
+              "name": "Jacory Croskey-Merritt",
+              "position": "RB",
+              "team": "WAS",
+              "bye_week": 7,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 95,
+              "weekly_points": {
+                "1": 12.6,
+                "2": 5.8,
+                "3": 5.3,
+                "4": 7.0,
+                "11": 15.7,
+                "12": 15.7,
+                "13": 11.9,
+                "14": 0.0
+              },
+              "season_points": 74.0,
+              "games_played": 8,
+              "ppg": 9.25,
+              "recent_ppg": 9.2,
+              "status": "OK"
+            },
+            {
               "player_id": "13296",
               "name": "Caleb Douglas",
               "position": "WR",
@@ -6070,52 +6073,24 @@
               "status": "OK"
             },
             {
-              "player_id": "5947",
-              "name": "Jakobi Meyers",
-              "position": "WR",
-              "team": "JAX",
-              "bye_week": 7,
-              "injury_status": "Questionable",
-              "injury_body_part": "Ankle",
-              "search_rank": 77,
-              "weekly_points": {
-                "2": 3.8,
-                "4": 6.3,
-                "12": 12.0,
-                "13": 17.3,
-                "14": 0.0
-              },
-              "season_points": 39.4,
-              "games_played": 5,
-              "ppg": 7.88,
-              "recent_ppg": 9.77,
-              "status": "QUESTIONABLE"
-            },
-            {
-              "player_id": "9480",
-              "name": "Brenton Strange",
+              "player_id": "8210",
+              "name": "Chig Okonkwo",
               "position": "TE",
-              "team": "JAX",
+              "team": "WAS",
               "bye_week": 7,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 104,
+              "search_rank": 137,
               "weekly_points": {
-                "5": 13.8,
-                "6": 9.4,
-                "7": 0.0,
-                "8": 7.5,
-                "9": 4.2,
-                "10": 8.9,
-                "11": 4.6,
-                "12": 10.8,
-                "13": 0.0,
+                "11": 10.6,
+                "12": 6.8,
+                "13": 3.2,
                 "14": 0.0
               },
-              "season_points": 59.2,
-              "games_played": 10,
-              "ppg": 5.92,
-              "recent_ppg": 3.6,
+              "season_points": 20.6,
+              "games_played": 4,
+              "ppg": 5.15,
+              "recent_ppg": 3.33,
               "status": "OK"
             }
           ],
@@ -6542,8 +6517,8 @@
               "position": "WR",
               "team": "JAX",
               "bye_week": 7,
-              "injury_status": "Questionable",
-              "injury_body_part": "Ankle",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 77,
               "weekly_points": {
                 "1": 12.2,
@@ -6556,27 +6531,7 @@
               "games_played": 5,
               "ppg": 9.06,
               "recent_ppg": 9.77,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "11625",
-                "name": "Adonai Mitchell",
-                "position": "WR",
-                "team": "NYJ",
-                "bye_week": 13,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 162,
-                "weekly_points": {
-                  "11": 5.0,
-                  "12": 15.5,
-                  "13": 0.0,
-                  "14": 0.0
-                },
-                "season_points": 20.5,
-                "games_played": 4,
-                "ppg": 5.12,
-                "recent_ppg": 5.17
-              }
+              "status": "OK"
             },
             {
               "slot": "FLEX",
@@ -6798,7 +6753,7 @@
               "status": "BYE"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
             {
               "slot": "TE",
@@ -6806,13 +6761,6 @@
               "status": "QUESTIONABLE",
               "detail": "Ankle",
               "suggested_swap": "Dalton Kincaid"
-            },
-            {
-              "slot": "FLEX",
-              "player_name": "Jakobi Meyers",
-              "status": "QUESTIONABLE",
-              "detail": "Ankle",
-              "suggested_swap": "Adonai Mitchell"
             }
           ],
           "waiver_suggestions": [
@@ -10211,8 +10159,8 @@
               "position": "WR",
               "team": "JAX",
               "bye_week": 7,
-              "injury_status": "Questionable",
-              "injury_body_part": "Shoulder",
+              "injury_status": "Out",
+              "injury_body_part": "Shoulder - AC Joint",
               "search_rank": 68,
               "weekly_points": {
                 "1": 19.3,
@@ -10234,7 +10182,7 @@
               "games_played": 14,
               "ppg": 11.15,
               "recent_ppg": 0.0,
-              "status": "QUESTIONABLE",
+              "status": "OUT",
               "suggested_swap": {
                 "player_id": "1479",
                 "name": "Keenan Allen",
@@ -10538,8 +10486,8 @@
             {
               "slot": "WR",
               "player_name": "Parker Washington",
-              "status": "QUESTIONABLE",
-              "detail": "Shoulder",
+              "status": "OUT",
+              "detail": "Shoulder - AC Joint",
               "suggested_swap": "Keenan Allen"
             }
           ],
@@ -11704,7 +11652,7 @@
               "position": "RB",
               "team": "NYG",
               "bye_week": 8,
-              "injury_status": "IR",
+              "injury_status": "Questionable",
               "injury_body_part": "Hamstring",
               "search_rank": 110,
               "weekly_points": {
@@ -11715,7 +11663,7 @@
               "games_played": 2,
               "ppg": 0.0,
               "recent_ppg": 0.0,
-              "status": "OUT"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "12490",
