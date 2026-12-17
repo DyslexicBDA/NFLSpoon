@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:56:43.895577+00:00",
+  "generated_at": "2026-12-17T20:23:23.981739+00:00",
   "current_week": 15,
   "season": "2026",
   "leagues": [
@@ -5371,8 +5371,8 @@
               "position": "WR",
               "team": "GB",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Undisclosed",
               "search_rank": 64,
               "weekly_points": {
                 "1": 35.7,
@@ -5394,7 +5394,37 @@
               "games_played": 14,
               "ppg": 17.66,
               "recent_ppg": 18.87,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "12514",
+                "name": "Emeka Egbuka",
+                "position": "WR",
+                "team": "TB",
+                "bye_week": 10,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 38,
+                "weekly_points": {
+                  "1": 11.3,
+                  "2": 10.3,
+                  "3": 11.2,
+                  "4": 3.3,
+                  "5": 17.2,
+                  "6": 17.8,
+                  "7": 0.0,
+                  "8": 0.0,
+                  "9": 6.9,
+                  "10": 0.0,
+                  "11": 3.8,
+                  "12": 20.4,
+                  "13": 10.7,
+                  "14": 8.9
+                },
+                "season_points": 121.8,
+                "games_played": 14,
+                "ppg": 8.7,
+                "recent_ppg": 13.33
+              }
             },
             {
               "slot": "WR",
@@ -5760,7 +5790,7 @@
               "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 3,
           "alerts": [
             {
               "slot": "QB",
@@ -5768,6 +5798,13 @@
               "status": "QUESTIONABLE",
               "detail": "Hamstring",
               "suggested_swap": null
+            },
+            {
+              "slot": "WR",
+              "player_name": "Christian Watson",
+              "status": "QUESTIONABLE",
+              "detail": "Undisclosed",
+              "suggested_swap": "Emeka Egbuka"
             },
             {
               "slot": "FLEX",
@@ -7438,8 +7475,8 @@
               "position": "WR",
               "team": "GB",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Undisclosed",
               "search_rank": 64,
               "weekly_points": {
                 "1": 32.7,
@@ -7461,7 +7498,37 @@
               "games_played": 14,
               "ppg": 16.94,
               "recent_ppg": 17.87,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "12481",
+                "name": "Cam Skattebo",
+                "position": "RB",
+                "team": "NYG",
+                "bye_week": 8,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 37,
+                "weekly_points": {
+                  "1": 14.1,
+                  "2": 9.5,
+                  "3": 13.0,
+                  "4": 7.6,
+                  "5": 7.1,
+                  "6": 0.0,
+                  "7": 19.1,
+                  "8": 0.0,
+                  "9": 0.0,
+                  "10": 27.2,
+                  "11": 5.8,
+                  "12": 7.3,
+                  "13": 0.0,
+                  "14": 6.2
+                },
+                "season_points": 116.9,
+                "games_played": 14,
+                "ppg": 8.35,
+                "recent_ppg": 4.5
+              }
             },
             {
               "slot": "K",
@@ -7616,13 +7683,20 @@
               "status": "OK"
             }
           ],
-          "alert_count": 1,
+          "alert_count": 2,
           "alerts": [
             {
               "slot": "RB",
               "player_name": "Jahmyr Gibbs",
               "status": "QUESTIONABLE",
               "detail": "Ankle",
+              "suggested_swap": "Cam Skattebo"
+            },
+            {
+              "slot": "FLEX",
+              "player_name": "Christian Watson",
+              "status": "QUESTIONABLE",
+              "detail": "Undisclosed",
               "suggested_swap": "Cam Skattebo"
             }
           ],
