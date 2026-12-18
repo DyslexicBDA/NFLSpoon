@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:47:13.744760+00:00",
+  "generated_at": "2026-12-18T20:23:36.191260+00:00",
   "current_week": 15,
   "season": "2026",
   "leagues": [
@@ -479,7 +479,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -506,7 +506,7 @@
                 "ppg": 0.0,
                 "recent_ppg": 0.0
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -641,8 +641,8 @@
               "position": "QB",
               "team": "CIN",
               "bye_week": 6,
-              "injury_status": "Questionable",
-              "injury_body_part": "Ribs",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 15,
               "weekly_points": {
                 "1": 13.16,
@@ -665,33 +665,7 @@
               "games_played": 15,
               "ppg": 20.95,
               "recent_ppg": 8.64,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "9758",
-                "name": "C.J. Stroud",
-                "position": "QB",
-                "team": "HOU",
-                "bye_week": 8,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 102,
-                "weekly_points": {
-                  "6": 25.98,
-                  "7": 17.52,
-                  "8": 0.0,
-                  "9": 48.36,
-                  "10": 21.44,
-                  "11": 24.46,
-                  "12": 24.54,
-                  "13": 13.82,
-                  "14": 14.26,
-                  "15": 0.0
-                },
-                "season_points": 190.38,
-                "games_played": 10,
-                "ppg": 19.04,
-                "recent_ppg": 9.36
-              }
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -1173,15 +1147,8 @@
               "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
-            {
-              "slot": "QB",
-              "player_name": "Joe Burrow",
-              "status": "QUESTIONABLE",
-              "detail": "Ribs",
-              "suggested_swap": "C.J. Stroud"
-            },
             {
               "slot": "TE",
               "player_name": "Harold Fannin Jr.",
@@ -1232,7 +1199,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -1259,7 +1226,7 @@
                 "ppg": 2.25,
                 "recent_ppg": 0.0
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -1892,7 +1859,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -1919,7 +1886,7 @@
                 "ppg": 13.23,
                 "recent_ppg": 1.17
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -2368,7 +2335,7 @@
               "position": "RB",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Concussion",
               "search_rank": 45,
               "weekly_points": {
@@ -2392,7 +2359,7 @@
               "games_played": 15,
               "ppg": 8.48,
               "recent_ppg": 3.47,
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "13287",
@@ -2432,7 +2399,7 @@
               "position": "QB",
               "team": "JAX",
               "bye_week": 7,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Concussion",
               "search_rank": 42,
               "weekly_points": {
@@ -2455,7 +2422,7 @@
               "games_played": 14,
               "ppg": 15.77,
               "recent_ppg": 7.25,
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "7553",
@@ -2463,8 +2430,8 @@
               "position": "TE",
               "team": "ATL",
               "bye_week": 11,
-              "injury_status": "Questionable",
-              "injury_body_part": "Foot",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 67,
               "weekly_points": {
                 "1": 0.0,
@@ -2480,7 +2447,7 @@
               "games_played": 8,
               "ppg": 3.26,
               "recent_ppg": 4.73,
-              "status": "QUESTIONABLE"
+              "status": "OK"
             }
           ],
           "alert_count": 0,
@@ -2527,7 +2494,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -2554,7 +2521,7 @@
                 "ppg": 0.0,
                 "recent_ppg": 0.0
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -3176,7 +3143,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -3203,7 +3170,7 @@
                 "ppg": 13.79,
                 "recent_ppg": 4.17
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -3895,7 +3862,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -3922,7 +3889,7 @@
                 "ppg": 9.96,
                 "recent_ppg": 2.77
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -4575,7 +4542,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -4602,7 +4569,7 @@
                 "ppg": 7.79,
                 "recent_ppg": 2.07
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -5280,7 +5247,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -5307,7 +5274,7 @@
                 "ppg": 4.9,
                 "recent_ppg": 7.5
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -6022,7 +5989,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -6049,7 +6016,7 @@
                 "ppg": 9.38,
                 "recent_ppg": 1.87
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -6232,22 +6199,23 @@
               "recent_ppg": 14.47,
               "status": "QUESTIONABLE",
               "suggested_swap": {
-                "player_id": "12469",
-                "name": "Dylan Sampson",
+                "player_id": "5995",
+                "name": "Justice Hill",
                 "position": "RB",
-                "team": "CLE",
-                "bye_week": 11,
+                "team": "BAL",
+                "bye_week": 13,
                 "injury_status": null,
                 "injury_body_part": null,
-                "search_rank": 129,
+                "search_rank": 220,
                 "weekly_points": {
-                  "14": 16.1,
+                  "10": 8.8,
+                  "14": 12.9,
                   "15": 0.0
                 },
-                "season_points": 16.1,
-                "games_played": 2,
-                "ppg": 8.05,
-                "recent_ppg": 8.05
+                "season_points": 21.7,
+                "games_played": 3,
+                "ppg": 7.23,
+                "recent_ppg": 7.23
               }
             },
             {
@@ -6310,57 +6278,41 @@
             },
             {
               "slot": "TE",
-              "player_id": "9480",
-              "name": "Brenton Strange",
+              "player_id": "12498",
+              "name": "Mason Taylor",
               "position": "TE",
-              "team": "JAX",
-              "bye_week": 7,
+              "team": "NYJ",
+              "bye_week": 13,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 104,
+              "search_rank": 138,
               "weekly_points": {
-                "5": 13.8,
-                "6": 9.4,
-                "7": 0.0,
-                "8": 7.5,
-                "9": 4.2,
-                "10": 8.9,
-                "11": 4.6,
-                "12": 10.8,
-                "13": 0.0,
-                "14": 0.0,
                 "15": 0.0
               },
-              "season_points": 59.2,
-              "games_played": 11,
-              "ppg": 5.38,
+              "season_points": 0.0,
+              "games_played": 1,
+              "ppg": 0.0,
               "recent_ppg": 0.0,
               "status": "OK"
             },
             {
               "slot": "FLEX",
-              "player_id": "12474",
-              "name": "Woody Marks",
+              "player_id": "12469",
+              "name": "Dylan Sampson",
               "position": "RB",
-              "team": "HOU",
-              "bye_week": 8,
+              "team": "CLE",
+              "bye_week": 11,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 105,
+              "search_rank": 129,
               "weekly_points": {
-                "5": 12.5,
-                "6": 10.1,
-                "7": 9.1,
-                "8": 0.0,
-                "9": 8.4,
-                "10": 7.5,
-                "14": 8.5,
+                "14": 16.1,
                 "15": 0.0
               },
-              "season_points": 56.1,
-              "games_played": 8,
-              "ppg": 7.01,
-              "recent_ppg": 5.33,
+              "season_points": 16.1,
+              "games_played": 2,
+              "ppg": 8.05,
+              "recent_ppg": 8.05,
               "status": "OK"
             },
             {
@@ -6468,22 +6420,28 @@
           ],
           "bench": [
             {
-              "player_id": "12469",
-              "name": "Dylan Sampson",
+              "player_id": "12474",
+              "name": "Woody Marks",
               "position": "RB",
-              "team": "CLE",
-              "bye_week": 11,
+              "team": "HOU",
+              "bye_week": 8,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 129,
+              "search_rank": 105,
               "weekly_points": {
-                "14": 16.1,
+                "5": 12.5,
+                "6": 10.1,
+                "7": 9.1,
+                "8": 0.0,
+                "9": 8.4,
+                "10": 7.5,
+                "14": 8.5,
                 "15": 0.0
               },
-              "season_points": 16.1,
-              "games_played": 2,
-              "ppg": 8.05,
-              "recent_ppg": 8.05,
+              "season_points": 56.1,
+              "games_played": 8,
+              "ppg": 7.01,
+              "recent_ppg": 5.33,
               "status": "OK"
             },
             {
@@ -6510,25 +6468,23 @@
               "status": "OK"
             },
             {
-              "player_id": "8210",
-              "name": "Chig Okonkwo",
-              "position": "TE",
-              "team": "WAS",
-              "bye_week": 7,
+              "player_id": "5995",
+              "name": "Justice Hill",
+              "position": "RB",
+              "team": "BAL",
+              "bye_week": 13,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 137,
+              "search_rank": 220,
               "weekly_points": {
-                "11": 10.6,
-                "12": 6.8,
-                "13": 3.2,
-                "14": 4.2,
+                "10": 8.8,
+                "14": 12.9,
                 "15": 0.0
               },
-              "season_points": 24.8,
-              "games_played": 5,
-              "ppg": 4.96,
-              "recent_ppg": 2.47,
+              "season_points": 21.7,
+              "games_played": 3,
+              "ppg": 7.23,
+              "recent_ppg": 7.23,
               "status": "OK"
             },
             {
@@ -6565,7 +6521,7 @@
               "player_name": "Zach Charbonnet",
               "status": "QUESTIONABLE",
               "detail": "Knee",
-              "suggested_swap": "Dylan Sampson"
+              "suggested_swap": "Justice Hill"
             },
             {
               "slot": "FLEX",
@@ -6617,7 +6573,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -6644,7 +6600,7 @@
                 "ppg": 3.8,
                 "recent_ppg": 2.93
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -6741,8 +6697,8 @@
               "ppg": 6.57,
               "recent_ppg": 9.73,
               "drop_candidate": {
-                "name": "Brenton Strange",
-                "ppg": 5.38,
+                "name": "Mason Taylor",
+                "ppg": 0.0,
                 "recent_ppg": 0.0
               },
               "status": "QUESTIONABLE"
@@ -8096,8 +8052,8 @@
               "position": "QB",
               "team": "CIN",
               "bye_week": 6,
-              "injury_status": "Questionable",
-              "injury_body_part": "Ribs",
+              "injury_status": null,
+              "injury_body_part": null,
               "search_rank": 15,
               "weekly_points": {
                 "1": 15.16,
@@ -8120,36 +8076,7 @@
               "games_played": 15,
               "ppg": 20.22,
               "recent_ppg": 8.64,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "3163",
-                "name": "Jared Goff",
-                "position": "QB",
-                "team": "DET",
-                "bye_week": 6,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 62,
-                "weekly_points": {
-                  "3": 19.36,
-                  "4": 20.48,
-                  "5": 28.94,
-                  "6": 0.0,
-                  "7": 18.02,
-                  "8": 10.04,
-                  "9": 6.3,
-                  "10": 22.42,
-                  "11": 20.36,
-                  "12": 16.82,
-                  "13": 15.32,
-                  "14": 25.84,
-                  "15": 0.0
-                },
-                "season_points": 203.9,
-                "games_played": 13,
-                "ppg": 15.68,
-                "recent_ppg": 13.72
-              }
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -8576,15 +8503,8 @@
               "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 1,
           "alerts": [
-            {
-              "slot": "QB",
-              "player_name": "Joe Burrow",
-              "status": "QUESTIONABLE",
-              "detail": "Ribs",
-              "suggested_swap": "Jared Goff"
-            },
             {
               "slot": "TE",
               "player_name": "Harold Fannin Jr.",
@@ -10412,7 +10332,7 @@
               "position": "QB",
               "team": "JAX",
               "bye_week": 7,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Concussion",
               "search_rank": 42,
               "weekly_points": {
@@ -10436,7 +10356,7 @@
               "games_played": 15,
               "ppg": 15.46,
               "recent_ppg": 7.25,
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "7525",
@@ -10691,7 +10611,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Ankle",
               "search_rank": 32,
               "weekly_points": {
@@ -10715,7 +10635,7 @@
               "games_played": 15,
               "ppg": 15.89,
               "recent_ppg": 10.2,
-              "status": "QUESTIONABLE",
+              "status": "OUT",
               "suggested_swap": null
             },
             {
@@ -11128,7 +11048,7 @@
             {
               "slot": "RB",
               "player_name": "Bucky Irving",
-              "status": "QUESTIONABLE",
+              "status": "OUT",
               "detail": "Ankle",
               "suggested_swap": null
             }
@@ -12725,7 +12645,7 @@
               "position": "RB",
               "team": "CLE",
               "bye_week": 11,
-              "injury_status": "Questionable",
+              "injury_status": "Out",
               "injury_body_part": "Concussion",
               "search_rank": 45,
               "weekly_points": {
@@ -12749,7 +12669,7 @@
               "games_played": 15,
               "ppg": 8.48,
               "recent_ppg": 3.47,
-              "status": "QUESTIONABLE",
+              "status": "OUT",
               "suggested_swap": {
                 "player_id": "11576",
                 "name": "Braelon Allen",
@@ -13182,7 +13102,7 @@
             {
               "slot": "RB",
               "player_name": "Quinshon Judkins",
-              "status": "QUESTIONABLE",
+              "status": "OUT",
               "detail": "Concussion",
               "suggested_swap": "Braelon Allen"
             },
