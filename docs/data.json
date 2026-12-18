@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:34:26.434906+00:00",
+  "generated_at": "2026-12-18T14:47:13.744760+00:00",
   "current_week": 15,
   "season": "2026",
   "leagues": [
@@ -3579,8 +3579,8 @@
               "position": "WR",
               "team": "SF",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Shoulder",
               "search_rank": 130,
               "weekly_points": {
                 "1": 18.0,
@@ -3603,7 +3603,31 @@
               "games_played": 15,
               "ppg": 9.37,
               "recent_ppg": 7.9,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "12489",
+                "name": "RJ Harvey",
+                "position": "RB",
+                "team": "DEN",
+                "bye_week": 10,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 56,
+                "weekly_points": {
+                  "1": 8.1,
+                  "2": 0.0,
+                  "4": 19.3,
+                  "5": 0.7,
+                  "7": 17.0,
+                  "13": 17.6,
+                  "14": 15.1,
+                  "15": 0.0
+                },
+                "season_points": 77.8,
+                "games_played": 8,
+                "ppg": 9.72,
+                "recent_ppg": 10.9
+              }
             },
             {
               "slot": "K",
@@ -3812,7 +3836,7 @@
               "status": "OK"
             }
           ],
-          "alert_count": 1,
+          "alert_count": 2,
           "alerts": [
             {
               "slot": "WR",
@@ -3820,6 +3844,13 @@
               "status": "QUESTIONABLE",
               "detail": "Foot",
               "suggested_swap": "Jordan Addison"
+            },
+            {
+              "slot": "FLEX",
+              "player_name": "Deebo Samuel Sr.",
+              "status": "QUESTIONABLE",
+              "detail": "Shoulder",
+              "suggested_swap": "RJ Harvey"
             }
           ],
           "waiver_suggestions": [
@@ -11014,8 +11045,8 @@
               "position": "WR",
               "team": "SF",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Shoulder",
               "search_rank": 130,
               "weekly_points": {
                 "2": 6.5,
@@ -11032,7 +11063,7 @@
               "games_played": 9,
               "ppg": 11.38,
               "recent_ppg": 11.37,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "7600",
