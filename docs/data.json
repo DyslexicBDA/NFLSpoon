@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:08:36.481131+00:00",
+  "generated_at": "2026-12-22T18:55:47.419143+00:00",
   "current_week": 16,
   "season": "2026",
   "leagues": [
@@ -615,8 +615,8 @@
               "position": "QB",
               "team": "CIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Undisclosed",
               "search_rank": 15,
               "weekly_points": {
                 "1": 13.16,
@@ -639,7 +639,33 @@
               "games_played": 15,
               "ppg": 22.36,
               "recent_ppg": 15.7,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "9758",
+                "name": "C.J. Stroud",
+                "position": "QB",
+                "team": "HOU",
+                "bye_week": 8,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 102,
+                "weekly_points": {
+                  "6": 25.98,
+                  "7": 17.52,
+                  "8": 0.0,
+                  "9": 48.36,
+                  "10": 21.44,
+                  "11": 24.46,
+                  "12": 24.54,
+                  "13": 13.82,
+                  "14": 14.26,
+                  "15": 10.9
+                },
+                "season_points": 201.28,
+                "games_played": 10,
+                "ppg": 20.13,
+                "recent_ppg": 12.99
+              }
             },
             {
               "slot": "RB",
@@ -1175,8 +1201,15 @@
               "status": "OK"
             }
           ],
-          "alert_count": 3,
+          "alert_count": 4,
           "alerts": [
+            {
+              "slot": "QB",
+              "player_name": "Joe Burrow",
+              "status": "QUESTIONABLE",
+              "detail": "Undisclosed",
+              "suggested_swap": "C.J. Stroud"
+            },
             {
               "slot": "RB",
               "player_name": "Saquon Barkley",
@@ -7948,8 +7981,8 @@
               "position": "QB",
               "team": "CIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Undisclosed",
               "search_rank": 15,
               "weekly_points": {
                 "1": 15.16,
@@ -7972,7 +8005,36 @@
               "games_played": 15,
               "ppg": 21.36,
               "recent_ppg": 14.37,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "3163",
+                "name": "Jared Goff",
+                "position": "QB",
+                "team": "DET",
+                "bye_week": 6,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 62,
+                "weekly_points": {
+                  "3": 19.36,
+                  "4": 20.48,
+                  "5": 28.94,
+                  "6": 0.0,
+                  "7": 18.02,
+                  "8": 10.04,
+                  "9": 6.3,
+                  "10": 22.42,
+                  "11": 20.36,
+                  "12": 16.82,
+                  "13": 15.32,
+                  "14": 25.84,
+                  "15": 6.58
+                },
+                "season_points": 210.48,
+                "games_played": 13,
+                "ppg": 16.19,
+                "recent_ppg": 15.91
+              }
             },
             {
               "slot": "RB",
@@ -8369,8 +8431,15 @@
               "status": "OK"
             }
           ],
-          "alert_count": 1,
+          "alert_count": 2,
           "alerts": [
+            {
+              "slot": "QB",
+              "player_name": "Joe Burrow",
+              "status": "QUESTIONABLE",
+              "detail": "Undisclosed",
+              "suggested_swap": "Jared Goff"
+            },
             {
               "slot": "RB",
               "player_name": "Bijan Robinson",
