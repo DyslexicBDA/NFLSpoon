@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:55:47.419143+00:00",
+  "generated_at": "2026-12-23T00:13:58.157283+00:00",
   "current_week": 16,
   "season": "2026",
   "leagues": [
@@ -177,8 +177,8 @@
               "position": "TE",
               "team": "MIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Chest",
               "search_rank": 128,
               "weekly_points": {
                 "5": 1.7,
@@ -195,7 +195,38 @@
               "games_played": 9,
               "ppg": 10.04,
               "recent_ppg": 11.93,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "10859",
+                "name": "Sam LaPorta",
+                "position": "TE",
+                "team": "DET",
+                "bye_week": 6,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 58,
+                "weekly_points": {
+                  "1": 9.8,
+                  "2": 17.2,
+                  "3": 7.4,
+                  "4": 22.4,
+                  "5": 19.8,
+                  "6": 0.0,
+                  "7": 2.8,
+                  "8": 6.5,
+                  "9": 7.2,
+                  "10": 2.6,
+                  "11": 9.2,
+                  "12": 14.4,
+                  "13": 5.3,
+                  "14": 5.8,
+                  "15": 6.3
+                },
+                "season_points": 136.7,
+                "games_played": 15,
+                "ppg": 9.11,
+                "recent_ppg": 5.8
+              }
             },
             {
               "slot": "FLEX",
@@ -237,8 +268,8 @@
               "position": "WR",
               "team": "WAS",
               "bye_week": 7,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Knee",
               "search_rank": 105,
               "weekly_points": {
                 "1": 15.5,
@@ -260,7 +291,24 @@
               "games_played": 14,
               "ppg": 10.25,
               "recent_ppg": 9.07,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "12787",
+                "name": "Josh Williams",
+                "position": "RB",
+                "team": "TB",
+                "bye_week": 10,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 655,
+                "weekly_points": {
+                  "15": 8.2
+                },
+                "season_points": 8.2,
+                "games_played": 1,
+                "ppg": 8.2,
+                "recent_ppg": 8.2
+              }
             },
             {
               "slot": "K",
@@ -398,8 +446,22 @@
               "status": "OUT"
             }
           ],
-          "alert_count": 1,
+          "alert_count": 3,
           "alerts": [
+            {
+              "slot": "TE",
+              "player_name": "T.J. Hockenson",
+              "status": "QUESTIONABLE",
+              "detail": "Chest",
+              "suggested_swap": "Sam LaPorta"
+            },
+            {
+              "slot": "FLEX",
+              "player_name": "Stefon Diggs",
+              "status": "QUESTIONABLE",
+              "detail": "Knee",
+              "suggested_swap": "Josh Williams"
+            },
             {
               "slot": "K",
               "player_name": "Drew Stevens",
@@ -1467,8 +1529,8 @@
               "position": "RB",
               "team": "MIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Knee",
               "search_rank": 85,
               "weekly_points": {
                 "2": 10.5,
@@ -1490,7 +1552,38 @@
               "games_played": 14,
               "ppg": 10.46,
               "recent_ppg": 11.93,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "8150",
+                "name": "Kyren Williams",
+                "position": "RB",
+                "team": "LAR",
+                "bye_week": 11,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 13,
+                "weekly_points": {
+                  "1": 15.5,
+                  "2": 15.7,
+                  "3": 21.8,
+                  "4": 36.7,
+                  "5": 19.6,
+                  "6": 9.7,
+                  "7": 18.1,
+                  "8": 12.9,
+                  "9": 9.1,
+                  "10": 5.2,
+                  "11": 0.0,
+                  "12": 16.5,
+                  "13": 2.5,
+                  "14": 3.5,
+                  "15": 13.9
+                },
+                "season_points": 200.7,
+                "games_played": 15,
+                "ppg": 13.38,
+                "recent_ppg": 6.63
+              }
             },
             {
               "slot": "RB",
@@ -1855,8 +1948,16 @@
               "status": "OK"
             }
           ],
-          "alert_count": 0,
-          "alerts": [],
+          "alert_count": 1,
+          "alerts": [
+            {
+              "slot": "RB",
+              "player_name": "Aaron Jones Sr.",
+              "status": "QUESTIONABLE",
+              "detail": "Knee",
+              "suggested_swap": "Kyren Williams"
+            }
+          ],
           "waiver_suggestions": [
             {
               "player_id": "12522",
@@ -5517,8 +5618,8 @@
               "position": "WR",
               "team": "GB",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Quadriceps",
               "search_rank": 64,
               "weekly_points": {
                 "1": 35.7,
@@ -5541,7 +5642,38 @@
               "games_played": 15,
               "ppg": 17.65,
               "recent_ppg": 19.23,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "12514",
+                "name": "Emeka Egbuka",
+                "position": "WR",
+                "team": "TB",
+                "bye_week": 10,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 38,
+                "weekly_points": {
+                  "1": 11.3,
+                  "2": 10.3,
+                  "3": 11.2,
+                  "4": 3.3,
+                  "5": 17.2,
+                  "6": 17.8,
+                  "7": 0.0,
+                  "8": 0.0,
+                  "9": 6.9,
+                  "10": 0.0,
+                  "11": 3.8,
+                  "12": 20.4,
+                  "13": 10.7,
+                  "14": 8.9,
+                  "15": 4.1
+                },
+                "season_points": 125.9,
+                "games_played": 15,
+                "ppg": 8.39,
+                "recent_ppg": 7.9
+              }
             },
             {
               "slot": "WR",
@@ -5888,8 +6020,16 @@
               "status": "OK"
             }
           ],
-          "alert_count": 0,
-          "alerts": [],
+          "alert_count": 1,
+          "alerts": [
+            {
+              "slot": "WR",
+              "player_name": "Christian Watson",
+              "status": "QUESTIONABLE",
+              "detail": "Quadriceps",
+              "suggested_swap": "Emeka Egbuka"
+            }
+          ],
           "waiver_suggestions": [
             {
               "player_id": "12522",
@@ -6176,8 +6316,8 @@
               "position": "RB",
               "team": "CIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Hip",
               "search_rank": 456,
               "weekly_points": {
                 "12": 6.4,
@@ -6189,7 +6329,31 @@
               "games_played": 4,
               "ppg": 4.7,
               "recent_ppg": 4.13,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "12474",
+                "name": "Woody Marks",
+                "position": "RB",
+                "team": "HOU",
+                "bye_week": 8,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 105,
+                "weekly_points": {
+                  "5": 12.5,
+                  "6": 10.1,
+                  "7": 9.1,
+                  "8": 0.0,
+                  "9": 8.4,
+                  "10": 7.5,
+                  "14": 8.5,
+                  "15": 4.6
+                },
+                "season_points": 60.7,
+                "games_played": 8,
+                "ppg": 7.59,
+                "recent_ppg": 6.87
+              }
             },
             {
               "slot": "WR",
@@ -6495,13 +6659,20 @@
               "status": "OK"
             }
           ],
-          "alert_count": 2,
+          "alert_count": 3,
           "alerts": [
             {
               "slot": "RB",
               "player_name": "Jacory Croskey-Merritt",
               "status": "QUESTIONABLE",
               "detail": "Undisclosed",
+              "suggested_swap": "Woody Marks"
+            },
+            {
+              "slot": "RB",
+              "player_name": "Samaje Perine",
+              "status": "QUESTIONABLE",
+              "detail": "Hip",
               "suggested_swap": "Woody Marks"
             },
             {
@@ -7587,8 +7758,8 @@
               "position": "WR",
               "team": "GB",
               "bye_week": 11,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Quadriceps",
               "search_rank": 64,
               "weekly_points": {
                 "1": 32.7,
@@ -7611,7 +7782,38 @@
               "games_played": 15,
               "ppg": 16.99,
               "recent_ppg": 18.23,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "12481",
+                "name": "Cam Skattebo",
+                "position": "RB",
+                "team": "NYG",
+                "bye_week": 8,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 37,
+                "weekly_points": {
+                  "1": 14.1,
+                  "2": 9.5,
+                  "3": 13.0,
+                  "4": 7.6,
+                  "5": 7.1,
+                  "6": 0.0,
+                  "7": 19.1,
+                  "8": 0.0,
+                  "9": 0.0,
+                  "10": 27.2,
+                  "11": 5.8,
+                  "12": 7.3,
+                  "13": 0.0,
+                  "14": 6.2,
+                  "15": 19.2
+                },
+                "season_points": 136.1,
+                "games_played": 15,
+                "ppg": 9.07,
+                "recent_ppg": 8.47
+              }
             },
             {
               "slot": "K",
@@ -7775,7 +7977,7 @@
               "status": "OK"
             }
           ],
-          "alert_count": 1,
+          "alert_count": 2,
           "alerts": [
             {
               "slot": "WR",
@@ -7783,6 +7985,13 @@
               "status": "OUT",
               "detail": "Ankle",
               "suggested_swap": "Quentin Johnston"
+            },
+            {
+              "slot": "FLEX",
+              "player_name": "Christian Watson",
+              "status": "QUESTIONABLE",
+              "detail": "Quadriceps",
+              "suggested_swap": "Cam Skattebo"
             }
           ],
           "waiver_suggestions": [
@@ -9351,8 +9560,8 @@
               "position": "RB",
               "team": "MIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Knee",
               "search_rank": 85,
               "weekly_points": {
                 "1": 10.0,
@@ -9375,7 +9584,8 @@
               "games_played": 15,
               "ppg": 10.43,
               "recent_ppg": 11.93,
-              "status": "OK"
+              "status": "QUESTIONABLE",
+              "suggested_swap": null
             },
             {
               "slot": "WR",
@@ -9739,8 +9949,15 @@
               "status": "QUESTIONABLE"
             }
           ],
-          "alert_count": 1,
+          "alert_count": 2,
           "alerts": [
+            {
+              "slot": "RB",
+              "player_name": "Aaron Jones Sr.",
+              "status": "QUESTIONABLE",
+              "detail": "Knee",
+              "suggested_swap": null
+            },
             {
               "slot": "WR",
               "player_name": "Drake London",
@@ -9994,21 +10211,28 @@
             },
             {
               "slot": "RB",
-              "player_id": "9506",
-              "name": "Sean Tucker",
+              "player_id": "13345",
+              "name": "Jonah Coleman",
               "position": "RB",
-              "team": "TB",
+              "team": "DEN",
               "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 155,
+              "search_rank": 118,
               "weekly_points": {
-                "15": 21.3
+                "8": 20.4,
+                "9": 18.8,
+                "10": 0.0,
+                "11": 34.9,
+                "12": 15.2,
+                "13": 16.3,
+                "14": 10.9,
+                "15": 18.2
               },
-              "season_points": 21.3,
-              "games_played": 1,
-              "ppg": 21.3,
-              "recent_ppg": 21.3,
+              "season_points": 134.7,
+              "games_played": 8,
+              "ppg": 16.84,
+              "recent_ppg": 15.13,
               "status": "OK"
             },
             {
@@ -10111,35 +10335,35 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "7525",
-              "name": "DeVonta Smith",
-              "position": "WR",
-              "team": "PHI",
-              "bye_week": 10,
+              "player_id": "9224",
+              "name": "Chase Brown",
+              "position": "RB",
+              "team": "CIN",
+              "bye_week": 6,
               "injury_status": "Questionable",
-              "injury_body_part": "Back",
-              "search_rank": 33,
+              "injury_body_part": "Ankle",
+              "search_rank": 14,
               "weekly_points": {
-                "1": 8.3,
-                "2": 27.7,
-                "3": 12.5,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 20.5,
-                "7": 0.0,
-                "8": 0.0,
-                "9": 0.0,
-                "10": 0.0,
-                "11": 9.1,
-                "12": 43.0,
-                "13": 16.0,
-                "14": 0.0,
-                "15": 19.9
+                "1": 18.8,
+                "2": 11.2,
+                "3": 8.9,
+                "4": 19.1,
+                "5": 7.0,
+                "6": 0.0,
+                "7": 9.8,
+                "8": 16.1,
+                "9": 10.5,
+                "10": 28.3,
+                "11": 8.6,
+                "12": 4.0,
+                "13": 10.3,
+                "14": 21.0,
+                "15": 11.1
               },
-              "season_points": 157.0,
+              "season_points": 184.7,
               "games_played": 15,
-              "ppg": 10.47,
-              "recent_ppg": 11.97,
+              "ppg": 12.31,
+              "recent_ppg": 14.13,
               "status": "QUESTIONABLE",
               "suggested_swap": {
                 "player_id": "12469",
@@ -10162,28 +10386,21 @@
             },
             {
               "slot": "FLEX",
-              "player_id": "13345",
-              "name": "Jonah Coleman",
+              "player_id": "9506",
+              "name": "Sean Tucker",
               "position": "RB",
-              "team": "DEN",
+              "team": "TB",
               "bye_week": 10,
               "injury_status": null,
               "injury_body_part": null,
-              "search_rank": 118,
+              "search_rank": 155,
               "weekly_points": {
-                "8": 20.4,
-                "9": 18.8,
-                "10": 0.0,
-                "11": 34.9,
-                "12": 15.2,
-                "13": 16.3,
-                "14": 10.9,
-                "15": 18.2
+                "15": 21.3
               },
-              "season_points": 134.7,
-              "games_played": 8,
-              "ppg": 16.84,
-              "recent_ppg": 15.13,
+              "season_points": 21.3,
+              "games_played": 1,
+              "ppg": 21.3,
+              "recent_ppg": 21.3,
               "status": "OK"
             },
             {
@@ -10355,35 +10572,35 @@
               "status": "OUT"
             },
             {
-              "player_id": "9224",
-              "name": "Chase Brown",
-              "position": "RB",
-              "team": "CIN",
-              "bye_week": 6,
+              "player_id": "7525",
+              "name": "DeVonta Smith",
+              "position": "WR",
+              "team": "PHI",
+              "bye_week": 10,
               "injury_status": "Questionable",
-              "injury_body_part": "Ankle",
-              "search_rank": 14,
+              "injury_body_part": "Back",
+              "search_rank": 33,
               "weekly_points": {
-                "1": 18.8,
-                "2": 11.2,
-                "3": 8.9,
-                "4": 19.1,
-                "5": 7.0,
-                "6": 0.0,
-                "7": 9.8,
-                "8": 16.1,
-                "9": 10.5,
-                "10": 28.3,
-                "11": 8.6,
-                "12": 4.0,
-                "13": 10.3,
-                "14": 21.0,
-                "15": 11.1
+                "1": 8.3,
+                "2": 27.7,
+                "3": 12.5,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 20.5,
+                "7": 0.0,
+                "8": 0.0,
+                "9": 0.0,
+                "10": 0.0,
+                "11": 9.1,
+                "12": 43.0,
+                "13": 16.0,
+                "14": 0.0,
+                "15": 19.9
               },
-              "season_points": 184.7,
+              "season_points": 157.0,
               "games_played": 15,
-              "ppg": 12.31,
-              "recent_ppg": 14.13,
+              "ppg": 10.47,
+              "recent_ppg": 11.97,
               "status": "QUESTIONABLE"
             }
           ],
@@ -10391,9 +10608,9 @@
           "alerts": [
             {
               "slot": "FLEX",
-              "player_name": "DeVonta Smith",
+              "player_name": "Chase Brown",
               "status": "QUESTIONABLE",
-              "detail": "Back",
+              "detail": "Ankle",
               "suggested_swap": "Dylan Sampson"
             }
           ],
@@ -11655,8 +11872,8 @@
               "position": "TE",
               "team": "MIN",
               "bye_week": 6,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Chest",
               "search_rank": 128,
               "weekly_points": {
                 "8": 15.8,
@@ -11672,7 +11889,7 @@
               "games_played": 8,
               "ppg": 11.09,
               "recent_ppg": 11.93,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "8155",
@@ -12286,8 +12503,8 @@
               "position": "WR",
               "team": "WAS",
               "bye_week": 7,
-              "injury_status": null,
-              "injury_body_part": null,
+              "injury_status": "Questionable",
+              "injury_body_part": "Knee",
               "search_rank": 105,
               "weekly_points": {
                 "1": 15.5,
@@ -12310,7 +12527,7 @@
               "games_played": 15,
               "ppg": 10.66,
               "recent_ppg": 9.07,
-              "status": "OK"
+              "status": "QUESTIONABLE"
             },
             {
               "player_id": "4866",
