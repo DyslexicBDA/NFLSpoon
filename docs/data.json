@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:15:41.884151+00:00",
+  "generated_at": "2026-12-23T18:48:53.371557+00:00",
   "current_week": 16,
   "season": "2026",
   "leagues": [
@@ -471,7 +471,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -498,7 +498,7 @@
                 "ppg": 3.2,
                 "recent_ppg": 3.2
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -1313,7 +1313,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -1340,7 +1340,7 @@
                 "ppg": 2.25,
                 "recent_ppg": 0.0
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -1464,66 +1464,36 @@
             },
             {
               "slot": "RB",
-              "player_id": "4199",
-              "name": "Aaron Jones Sr.",
+              "player_id": "6790",
+              "name": "D'Andre Swift",
               "position": "RB",
-              "team": "MIN",
-              "bye_week": 6,
-              "injury_status": "Questionable",
-              "injury_body_part": "Knee",
-              "search_rank": 85,
+              "team": "CHI",
+              "bye_week": 10,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 46,
               "weekly_points": {
-                "2": 10.5,
-                "3": 14.2,
-                "4": 16.8,
-                "5": 18.7,
-                "6": 0.0,
-                "7": 3.6,
-                "8": 6.0,
+                "1": 32.4,
+                "2": 12.9,
+                "3": 10.8,
+                "4": 7.4,
+                "5": 17.3,
+                "6": 23.0,
+                "7": 19.0,
+                "8": 27.9,
                 "9": 3.1,
-                "10": 12.5,
-                "11": 11.3,
-                "12": 14.0,
-                "13": 16.8,
-                "14": 9.7,
-                "15": 9.3
+                "10": 0.0,
+                "11": 11.9,
+                "12": 29.2,
+                "13": 3.5,
+                "14": 0.0,
+                "15": 16.5
               },
-              "season_points": 146.5,
-              "games_played": 14,
-              "ppg": 10.46,
-              "recent_ppg": 11.93,
-              "status": "QUESTIONABLE",
-              "suggested_swap": {
-                "player_id": "8150",
-                "name": "Kyren Williams",
-                "position": "RB",
-                "team": "LAR",
-                "bye_week": 11,
-                "injury_status": null,
-                "injury_body_part": null,
-                "search_rank": 13,
-                "weekly_points": {
-                  "1": 15.5,
-                  "2": 15.7,
-                  "3": 21.8,
-                  "4": 36.7,
-                  "5": 19.6,
-                  "6": 9.7,
-                  "7": 18.1,
-                  "8": 12.9,
-                  "9": 9.1,
-                  "10": 5.2,
-                  "11": 0.0,
-                  "12": 16.5,
-                  "13": 2.5,
-                  "14": 3.5,
-                  "15": 13.9
-                },
-                "season_points": 200.7,
-                "games_played": 15,
-                "ppg": 13.38,
-                "recent_ppg": 6.63
-              }
+              "season_points": 214.9,
+              "games_played": 15,
+              "ppg": 14.33,
+              "recent_ppg": 6.67,
+              "status": "OK"
             },
             {
               "slot": "RB",
@@ -1560,36 +1530,64 @@
             },
             {
               "slot": "WR",
-              "player_id": "7569",
-              "name": "Nico Collins",
+              "player_id": "2216",
+              "name": "Mike Evans",
               "position": "WR",
-              "team": "HOU",
+              "team": "SF",
               "bye_week": 8,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 23,
+              "injury_status": "Questionable",
+              "injury_body_part": "Achilles",
+              "search_rank": 60,
               "weekly_points": {
-                "1": 21.2,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 30.8,
-                "5": 10.6,
-                "6": 10.9,
-                "7": 2.6,
+                "1": 16.9,
+                "2": 8.4,
+                "3": 12.4,
+                "4": 12.6,
+                "5": 26.3,
+                "6": 12.4,
+                "7": 0.0,
                 "8": 0.0,
-                "9": 15.5,
-                "10": 24.4,
-                "11": 15.8,
-                "12": 16.2,
-                "13": 4.5,
-                "14": 15.3,
-                "15": 8.7
+                "9": 0.0,
+                "10": 0.0,
+                "11": 22.9,
+                "12": 5.9,
+                "13": 9.4,
+                "14": 2.8,
+                "15": 15.6
               },
-              "season_points": 176.5,
+              "season_points": 145.6,
               "games_played": 15,
-              "ppg": 11.77,
-              "recent_ppg": 9.5,
-              "status": "OK"
+              "ppg": 9.71,
+              "recent_ppg": 9.27,
+              "status": "QUESTIONABLE",
+              "suggested_swap": {
+                "player_id": "5846",
+                "name": "DK Metcalf",
+                "position": "WR",
+                "team": "PIT",
+                "bye_week": 9,
+                "injury_status": null,
+                "injury_body_part": null,
+                "search_rank": 73,
+                "weekly_points": {
+                  "1": 8.0,
+                  "2": 6.7,
+                  "5": 5.3,
+                  "6": 20.3,
+                  "7": 7.6,
+                  "8": 1.4,
+                  "10": 15.4,
+                  "11": 1.2,
+                  "12": 12.6,
+                  "13": 9.9,
+                  "14": 12.1,
+                  "15": 12.7
+                },
+                "season_points": 113.2,
+                "games_played": 12,
+                "ppg": 9.43,
+                "recent_ppg": 11.57
+              }
             },
             {
               "slot": "WR",
@@ -1659,6 +1657,39 @@
             },
             {
               "slot": "FLEX",
+              "player_id": "7569",
+              "name": "Nico Collins",
+              "position": "WR",
+              "team": "HOU",
+              "bye_week": 8,
+              "injury_status": null,
+              "injury_body_part": null,
+              "search_rank": 23,
+              "weekly_points": {
+                "1": 21.2,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 30.8,
+                "5": 10.6,
+                "6": 10.9,
+                "7": 2.6,
+                "8": 0.0,
+                "9": 15.5,
+                "10": 24.4,
+                "11": 15.8,
+                "12": 16.2,
+                "13": 4.5,
+                "14": 15.3,
+                "15": 8.7
+              },
+              "season_points": 176.5,
+              "games_played": 15,
+              "ppg": 11.77,
+              "recent_ppg": 9.5,
+              "status": "OK"
+            },
+            {
+              "slot": "FLEX",
               "player_id": "8134",
               "name": "Khalil Shakir",
               "position": "WR",
@@ -1687,39 +1718,6 @@
               "games_played": 14,
               "ppg": 11.83,
               "recent_ppg": 23.1,
-              "status": "OK"
-            },
-            {
-              "slot": "FLEX",
-              "player_id": "6790",
-              "name": "D'Andre Swift",
-              "position": "RB",
-              "team": "CHI",
-              "bye_week": 10,
-              "injury_status": null,
-              "injury_body_part": null,
-              "search_rank": 46,
-              "weekly_points": {
-                "1": 32.4,
-                "2": 12.9,
-                "3": 10.8,
-                "4": 7.4,
-                "5": 17.3,
-                "6": 23.0,
-                "7": 19.0,
-                "8": 27.9,
-                "9": 3.1,
-                "10": 0.0,
-                "11": 11.9,
-                "12": 29.2,
-                "13": 3.5,
-                "14": 0.0,
-                "15": 16.5
-              },
-              "season_points": 214.9,
-              "games_played": 15,
-              "ppg": 14.33,
-              "recent_ppg": 6.67,
               "status": "OK"
             },
             {
@@ -1799,35 +1797,34 @@
               "status": "OK"
             },
             {
-              "player_id": "2216",
-              "name": "Mike Evans",
-              "position": "WR",
-              "team": "SF",
-              "bye_week": 8,
+              "player_id": "4199",
+              "name": "Aaron Jones Sr.",
+              "position": "RB",
+              "team": "MIN",
+              "bye_week": 6,
               "injury_status": "Questionable",
-              "injury_body_part": "Achilles",
-              "search_rank": 60,
+              "injury_body_part": "Knee",
+              "search_rank": 85,
               "weekly_points": {
-                "1": 16.9,
-                "2": 8.4,
-                "3": 12.4,
-                "4": 12.6,
-                "5": 26.3,
-                "6": 12.4,
-                "7": 0.0,
-                "8": 0.0,
-                "9": 0.0,
-                "10": 0.0,
-                "11": 22.9,
-                "12": 5.9,
-                "13": 9.4,
-                "14": 2.8,
-                "15": 15.6
+                "2": 10.5,
+                "3": 14.2,
+                "4": 16.8,
+                "5": 18.7,
+                "6": 0.0,
+                "7": 3.6,
+                "8": 6.0,
+                "9": 3.1,
+                "10": 12.5,
+                "11": 11.3,
+                "12": 14.0,
+                "13": 16.8,
+                "14": 9.7,
+                "15": 9.3
               },
-              "season_points": 145.6,
-              "games_played": 15,
-              "ppg": 9.71,
-              "recent_ppg": 9.27,
+              "season_points": 146.5,
+              "games_played": 14,
+              "ppg": 10.46,
+              "recent_ppg": 11.93,
               "status": "QUESTIONABLE"
             },
             {
@@ -1895,11 +1892,11 @@
           "alert_count": 1,
           "alerts": [
             {
-              "slot": "RB",
-              "player_name": "Aaron Jones Sr.",
+              "slot": "WR",
+              "player_name": "Mike Evans",
               "status": "QUESTIONABLE",
-              "detail": "Knee",
-              "suggested_swap": "Kyren Williams"
+              "detail": "Achilles",
+              "suggested_swap": "DK Metcalf"
             }
           ],
           "waiver_suggestions": [
@@ -1936,7 +1933,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -1963,7 +1960,7 @@
                 "ppg": 16.14,
                 "recent_ppg": 5.8
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -2565,7 +2562,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -2592,7 +2589,7 @@
                 "ppg": 3.56,
                 "recent_ppg": 0.0
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -3209,7 +3206,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -3236,7 +3233,7 @@
                 "ppg": 15.29,
                 "recent_ppg": 11.67
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -3888,7 +3885,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -3915,7 +3912,7 @@
                 "ppg": 14.13,
                 "recent_ppg": 7.33
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -4577,7 +4574,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -4604,7 +4601,7 @@
                 "ppg": 9.07,
                 "recent_ppg": 8.47
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -5199,7 +5196,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -5226,7 +5223,7 @@
                 "ppg": 5.15,
                 "recent_ppg": 8.77
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -5917,7 +5914,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -5944,7 +5941,7 @@
                 "ppg": 9.38,
                 "recent_ppg": 1.87
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -6478,7 +6475,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -6505,7 +6502,7 @@
                 "ppg": 4.7,
                 "recent_ppg": 4.13
               },
-              "status": "QUESTIONABLE"
+              "status": "OUT"
             },
             {
               "player_id": "10232",
@@ -10585,7 +10582,7 @@
               "position": "RB",
               "team": "TB",
               "bye_week": 10,
-              "injury_status": "Questionable",
+              "injury_status": "Doubtful",
               "injury_body_part": "Personal",
               "search_rank": 32,
               "weekly_points": {
@@ -10609,7 +10606,7 @@
               "games_played": 15,
               "ppg": 15.89,
               "recent_ppg": 10.2,
-              "status": "QUESTIONABLE",
+              "status": "OUT",
               "suggested_swap": null
             },
             {
@@ -11006,7 +11003,7 @@
             {
               "slot": "RB",
               "player_name": "Bucky Irving",
-              "status": "QUESTIONABLE",
+              "status": "OUT",
               "detail": "Personal",
               "suggested_swap": null
             }
